@@ -1,0 +1,460 @@
+{
+ "episode": 11,
+ "title": "Beyond the Loan Application — When Credit Becomes Invisible",
+ "paragraphs": [
+  {
+   "t": 0,
+   "speaker": "Eslam",
+   "text": "Imagine you're a business owner and for the last two, three years you had a really good run rate. And uh however, for the last quarter or two, you've been having problems with your cash flows. And you decided it's time to get a loan. You went you went into the bank and all of a sudden you're hit by a 50 page form that you need to manually complete. Of course, you're lucky by digitally, but you're right now faced a loan officer who's asking you question after question, asking you for more and more documents. What a broken and a completely broken experience. That's what we're going to speaking about today, the lending experience for the SMEs. Welcome to another episode of the CX Algorithm Podcast. I'm Dr Eslam Afifi and welcome to the show. Today my guest is uh someone that I cannot introduce enough. Um I went across my entire network to find who's the best person to the to kind of talk to us about the lending experience. And I couldn't find any more more qualified than Jeyhun. I'm gonna give him to himself, but all I wanna say is he spent more than 15 years in the lending space. between different banks, but he had an amazing experience, global experience, not only in the emerging markets, but also in Europe as well. He also holds an MBA and he leads one of the digital one of the leading banks in Azerbaijan, in Baku, and he's gonna be telling us all about it today. So Jeyhun, welcome to the show."
+  },
+  {
+   "t": 77,
+   "speaker": "Jeyhun",
+   "text": "Thank you for having me. Hello."
+  },
+  {
+   "t": 79,
+   "speaker": "Eslam",
+   "text": "Awesome. That's in your title and we would love to know if explain to in in layman terms what does it actually mean."
+  },
+  {
+   "t": 90,
+   "speaker": "Jeyhun",
+   "text": "Hm well um in in a nutshell it is um credit application stops being something that you come to the bank for uh and become something that uh for the trade to happen at a spot at that time uh retailer buying a stock or supplier waiting on a uh invoice to be paid or a contractor who needs a guarantee to bid in a tender uh none of them wants a loan they want the deal to close they want the deal to happen they don't want a loan they don't want to go through the application the to all the questions uh different guys uh They just want the deal to be closed. So the trade enablement uh and our job is here is to put the financing or the guarantee uh right at that point where the business happens."
+  },
+  {
+   "t": 144,
+   "speaker": "Eslam",
+   "text": "Right. I I must uh start from the end and I would love to know. Could people could sometimes don't underst people think when they say credit, it's it's all to to do with your credit card, uh on a personal level, on a personal loan. We're really keen to understand what's the biggest misconception when we think about how banks decide who gets the credit and why."
+  },
+  {
+   "t": 163,
+   "speaker": "Jeyhun",
+   "text": "Uh um It's it's it's not about um who you are uh or who who you know. It's uh mostly it's about the what banks can see in your business. Uh we say yes when we understand how the money comes back, how how the money works in the business, how the cash is converted in within the within the cycle from receivable to stock to from stock to uh payable and from the there to cash. So uh Make cash flow visible through order and invoice data and the decision changes for the bank to be faster and easier. So uh it's about visibility for the bank of your business."
+  },
+  {
+   "t": 210,
+   "speaker": "Eslam",
+   "text": "I love this. Great. So let's kind of set the scene. Again, this is where I started with and I would to know more. Why do so many small businesses struggle to get credit in the first place?"
+  },
+  {
+   "t": 223,
+   "speaker": "Jeyhun",
+   "text": "Uh well Typically banks are built to read the audited accounts, tax filings, and uh to check the property, what do you have in your assets to take and to be taken as a collateral. Um many sound small businesses run informally on cash and typically in emerging markets it's it's the it's a larger portion of the small businesses act that way, uh with m simple records. Uh but um they aren't visible uh for the banks. That's why banks consider them very risky. So their uh their their business it doesn't mean that their business is bad, it's just their business story is written in a language banks don't read. We we live in a different worlds in in that manner."
+  },
+  {
+   "t": 278,
+   "speaker": "Eslam",
+   "text": "Right. And and and I would love to dig deep in deeper into that. So are we talking about that there are different systems, different ERPs, or is it to do with a completely different language that the SMEs cannot speak the same language as a bank, as a any"
+  },
+  {
+   "t": 286,
+   "speaker": "Jeyhun",
+   "text": "Mm. Mm-hmm."
+  },
+  {
+   "t": 291,
+   "speaker": "Eslam",
+   "text": "Bank does?"
+  },
+  {
+   "t": 294,
+   "speaker": "Jeyhun",
+   "text": "Uh well If if the small business has ERP, it's a big win for us already. Typically they don't. Uh typically they will have it uh in their books or uh in in the in the numbers or in the in the manner that they only they do understand it. And when the uh credit analyst or the credit officer of the banks comes in and asks that what is your uh standard receivable days on your balance sheet, the business owner goes wrong. Like it it's not the same language for them. Like you need to speak in the same language. uh That's why the the the gap is there. That's why the small business owners think that uh banks are not willing to help them. Uh on on the contrary banks are looking for small businesses because the small businesses are uh it's a good business for a bank."
+  },
+  {
+   "t": 329,
+   "speaker": "Eslam",
+   "text": "Yeah. That's a great way because you have on one side the bank with all its legacy but also with advanced uh systems and the right uh terminology. And on one side you have let's say SMEs or maybe even startups among those SMEs who are trying to get some cash flow to even grow bigger, which as you said the right fit. But you say you use the word invisible. Is that because only the language or do you think the system doesn't fit?"
+  },
+  {
+   "t": 374,
+   "speaker": "Jeyhun",
+   "text": "Uh well when the uh w well it it's uh all of the above, I think. It's all of the above because uh well while banks are trying to increase their portfolio and uh when we see that there is a gaps we try to make make up something from our okay, I think that this is this business is doing good because I look at the numbers and we start assuming that those numbers whatever they we want them to mean for us, so we place we put in wrong product or wrong type of loan uh for them. And uh the i i i the result might be very dangerous, not only for the bank as a non performing loan, but for the businesses to go down at all. Like with a bad decision we can put the business down uh 'cause they won't be able to pay back the loan and uh it goes bust."
+  },
+  {
+   "t": 432,
+   "speaker": "Eslam",
+   "text": "So this is gonna be the biggest challenge then. So how how does a bank then build uh a an ecosystem for all these SMEs to be able to to have that lending experience and and to be able to kind of as you said mitigate that risk that it's associated with them?"
+  },
+  {
+   "t": 444,
+   "speaker": "Jeyhun",
+   "text": "Yeah. That's a fun part. Uh so uh while there are small businesses, there are also large corporates. Uh uh In Azerbaijan, uh uh PASHA Bank uh is is the we we are considered as a large corporate bank and uh uh within the large corporate organizations uh we work with the network around those uh large companies. Uh it is suppliers on one side and its buyers on the other side, uh instead of one client at a time. Uh We build a one partnership and uh one integration let us serve hundreds of small businesses through how they trade. Uh so there's a big supermarket, it has uh suppliers, and then there's let's say uh big distributor such as uh Coca-Cola everywhere in the world, and they distribute within the country everywhere, every village you will go to, you will you you can find Coca-Cola and it's the network of distribution and you need to Go along with that network of distribution to work with that because for me as a largest bank in the country it is impossible to measure the credit worthiness of that small store in the in the village. But through this network of the distribution it is possible now."
+  },
+  {
+   "t": 529,
+   "speaker": "Eslam",
+   "text": "That's amazing. So in in a nutshell, so instead of you relying on the small businesses with their f uh I would say fragmented reporting, with a lack of information, hard to with no enough tracking, you rely on the suppliers and it's a supply chain working with a bigger supplier to be able to use their data to track the inventory and that's that's a gr that's great way. So Jeyhun, is there a term to explain this ecosystem? What is that actually called in your world?"
+  },
+  {
+   "t": 549,
+   "speaker": "Jeyhun",
+   "text": "Mm-hmm. Uh well uh for there are two parts, uh supply chain and then distribution chain. Uh if we go with the latter one distribution chain, um let's imagine a neighborhood shop uh who buys from a big food. Or the beverage distributor every week because those are fast-moving products."
+  },
+  {
+   "t": 580,
+   "speaker": "Eslam",
+   "text": "Yeah. What's it?"
+  },
+  {
+   "t": 582,
+   "speaker": "Jeyhun",
+   "text": "With distribution chain finance, the shop places its order and the bank pays the distributor straight away. So they don't have to wait while the small shop sells the goods within the week. So the shop repays the bank a few weeks later and once it's once it has sold the goods, actually. And nobody fills in the loan application. or meets with the credit officers who are not so liked around the world. But uh another big Another big uh step is uh for big why well we know why for small uh shops it is good, but it also needs to have a big incentive for the big distributor as well. Uh and uh and the the the one of the biggest ones is uh we actually provide the cash collection for that business. So they don't have to go the other week and collect the cash from that shop because usually they pay in c they work in cash and But this way uh we have a lot of distribution uh of uh network of uh there are uh even from the state uh postal agency where you can go and uh cash in to your card. And so we we take those cash, we collect th that cash and uh uh for this for on the on the on the benefit of the big distributor. So they minimize the risk of cash collection. It is also a cost, it is also a risk to"
+  },
+  {
+   "t": 634,
+   "speaker": "Eslam",
+   "text": "Absolutely. Okay."
+  },
+  {
+   "t": 682,
+   "speaker": "Jeyhun",
+   "text": "Walk around that cash and for the small businesses uh they get to sell their goods freely, easily and the without worrying with the payment."
+  },
+  {
+   "t": 694,
+   "speaker": "Eslam",
+   "text": "That's great. That's that's a great way that to create a win win situation for all the three parties involved. So let me ask you a question then. When it gets to the underwriting process, how did you guys mitigate the risk then? Because do does all the risk then go all of a sudden to the distributor rather than the retailer?"
+  },
+  {
+   "t": 712,
+   "speaker": "Jeyhun",
+   "text": "Uh well it is it is built if it's built right uh if it's built right, uh partners data can be incomplete and partner has an interest in making its customer looks good. Uh so it is the system. Like you need to uh the main questions are how often they buy, how uh how much they buy, uh in like how and how often they pay. Uh but you need to have a track record, at least six months. For us for us uh it's at least six months of partnership with the big distributor for us to come in and propose any kind of let's say uh for example overdraft or something like that."
+  },
+  {
+   "t": 755,
+   "speaker": "Eslam",
+   "text": "That's great way. Jeyhun, I I'm really interested to know and and I hope you don't mind that I'm gonna be a bush a bit further on that. So what happens when a retailer or actually if a retailer defaults or struggles to repay, then who carries the risk?"
+  },
+  {
+   "t": 766,
+   "speaker": "Jeyhun",
+   "text": "Uh the the the upside is in this type of business we see it very early. Uh because the missed activity shows up within days. You don't have to wait uh a few weeks to see that uh it's a bad debt. So we start talking to the retailer uh and the distributor often knows that what's going on with first as well. And with with the partnership with the right partnership, uh we of feedback with the distributor so uh we can pause the limit uh the credit decision decision is ours but the distribution has a stake too uh but uh main problem main challenge here is to support the business because businesses usually do have the uh cash flow issues small businesses typically they don't have different budgets for their families and their businesses it's usually mixed up and life happens in the small business. So for us is to move on and support and move on 'cause the business works. You just need to just push it."
+  },
+  {
+   "t": 835,
+   "speaker": "Eslam",
+   "text": "Absolutely. I love that. So what what about from a distributor perspective? What does he need to have in place for this kind of programme to work?"
+  },
+  {
+   "t": 845,
+   "speaker": "Jeyhun",
+   "text": "Uh a year or more of a clean day uh digital customer data, uh at least. So the systems we can connect to. Uh so that that's how we start the partnership. Uh we send in our IT teams to uh start integrating the ERP with the bank. Uh so uh the that's a real reason to grow credit sales. Uh and uh they d well it Mm it i as I said it needs to have the incentive for the big distributor as well. Uh 'cause without incentive i it is impossible. And uh with the right incentive, it needs to be uh it needs to be beneficiary for all three for all three parties, for the bank, for the shop and for the distributor. Uh it is that or nothing."
+  },
+  {
+   "t": 898,
+   "speaker": "Eslam",
+   "text": "I love that. So the my final question when I on DCF, I under one through to understand from you where does it not work? Where does that kind of program you say, ah, this is not we should not go there. This is not designed for this, especially in an emerging market when there's a lot complexities are involving involved in the environment."
+  },
+  {
+   "t": 918,
+   "speaker": "Jeyhun",
+   "text": "Uh well as you said all the about the complexity and what solves the complex complexity is uh first of all is data. So uh when does it not work when there is no data?"
+  },
+  {
+   "t": 933,
+   "speaker": "Eslam",
+   "text": "Absolutely."
+  },
+  {
+   "t": 933,
+   "speaker": "Jeyhun",
+   "text": "Uh w uh where the margins are too thin. Uh well if if we look into the business you need to have at least uh some margin because it needs to be shared with three parties. Uh or where the network is concentrated within a few big buyers, uh it also doesn't f fix the weak retailers. So it makes a good business visible uh it doesn't make a uh it doesn't make a weak ones strong."
+  },
+  {
+   "t": 963,
+   "speaker": "Eslam",
+   "text": "Right, I love that. So to sum it up, basically what you did on the distribution side, you took a problem that all the risk was carried by one retailer. You actually make sure that there is incentives for all three, the uh the distributor, the retailer, and also of course the bank. You streamlined the entire process, you make sure that there is entire, I would say, ecosystem in terms of data all the way in. So this"
+  },
+  {
+   "t": 972,
+   "speaker": "Jeyhun",
+   "text": "Mm-hmm. Yes."
+  },
+  {
+   "t": 985,
+   "speaker": "Eslam",
+   "text": "Is from the distribution side. What about the supply side?"
+  },
+  {
+   "t": 990,
+   "speaker": "Jeyhun",
+   "text": "That is also well another side of the moon. Uh so on the supply side uh Let's see, how does it work simply? uh when a large buyer we trust let's say Coca-Cola again uh confirms that okay I owe this supplier this amount of on this date, let's say for the for the bottles, glass bottles or the stickers. Uh that's worth more than uh most of what supplier could show us actually. Let's let's say that glassmaker they have to go and show the balance sheets, the profit and loss statements for past few years, their stocks and they're typically manufacturing or uh service businesses, a lot of questions. So but if they show us that uh invoice from that big uh uh distributor big company we finance against that uh we call them anchors uh anchors promise to pay for me that promise to pay because I already know that big company I I've been working with them we've been working with them for many years we know inside and outside so it is easier for me to rely on that single invoice"
+  },
+  {
+   "t": 1062,
+   "speaker": "Eslam",
+   "text": "That's a great way of of thinking about it. So my first question is, and I'm really interested to to understand, how does it differ from DCF in that format? Is it still 'cause it I can see there's a lot of trust built. You have that, you still have the access, of course, of the data, you still have a visibility of the invoice and the process and the early payment. So it does differ in the mechanism in any way."
+  },
+  {
+   "t": 1066,
+   "speaker": "Jeyhun",
+   "text": "Uh Uh well in here uh If in DCF uh in for distributors you're typically uh while you still rely on the businesses, you end up taking the risk of the small shop actually, uh eventually. But in supply chain financing actually you're you end up be taking the risk of the large corporate. Because it is them that uh it's it's it's their promise to pay. It's not the uh it's it's not the promise to pay from the shop in distribution chain finance. In here it's their promise. And the and this business is all based on the trust and promise."
+  },
+  {
+   "t": 1085,
+   "speaker": "Eslam",
+   "text": "From DCF. Love that. But but the same question remains then. Then in that case from this side, from the supply side, why a large buyer wants to take a part in this program?"
+  },
+  {
+   "t": 1131,
+   "speaker": "Jeyhun",
+   "text": "Uh well uh its supply chain is only as strong as its uh weakest supplier. Uh suppliers get paid early at a price based on the anchors cred like the big buyers credit. Uh while the anchor keeps its terms and its cash and uh what typically happens actually in life is let's say uh they've been paying their suppliers within sixty days. Uh with this they're able to increase their payable days to ninety days. Uh so they get their payable so they get their cash flow, uh easy on cash flow the they're able even they they can what they can do is uh put it for overnight or invest it for that period or uh provide much more uh I don't I don't know b by other businesses."
+  },
+  {
+   "t": 1184,
+   "speaker": "Eslam",
+   "text": "That's a fantastic way. Same same question again. Risky. What happens if the anchor itself then runs into difficulty?"
+  },
+  {
+   "t": 1193,
+   "speaker": "Jeyhun",
+   "text": "Uh Well, that is the core risk here. That is the big risk here. While while uh it is easier for us to measure the risk compared to distribution chain finance, in here when that happens it is the core risk. So we treat each uh uh big, large corporate uh anchor like any large uh credit exposure, limits, monitorings, early warnings, diversification most importantly. If an anchor weakens, we slow the limits, we slow the new finance. while existing invoices run off. Suppliers we've already paid are protected and the banks carries that risk. So ah we're pretty much like the uh partners with that big anchors because uh we're we're we're we're in the business we're in the same business. oh"
+  },
+  {
+   "t": 1241,
+   "speaker": "Eslam",
+   "text": "Right. I love how you explain things in a very simple way way, but I would love to know more. How if and now l imagine I'm the SME. I'm the small"
+  },
+  {
+   "t": 1249,
+   "speaker": "Jeyhun",
+   "text": "Yeah. Mm-hmm."
+  },
+  {
+   "t": 1254,
+   "speaker": "Eslam",
+   "text": "Uh a business owner, for example. And now how d how do I fade between the two programs? How does actually the two programs work together hand in hand from a supply and from a distribution side?"
+  },
+  {
+   "t": 1264,
+   "speaker": "Jeyhun",
+   "text": "Okay. Uh well there are two sides of the company. Uh supply chain supports the business selling to it, businesses that sell to it, and distribution chain supports those buying from it. And uh for the business, business itself is sell and buy. And uh so connected to both sides we see the whole flow of goods and money. Uh a far better picture of uh risk than any single long file actually. So you see the flow and you're able to uh control uh in good terms."
+  },
+  {
+   "t": 1303,
+   "speaker": "Eslam",
+   "text": "That's a great way. So again, this is great in theory, but again, the biggest challenge, is when do you put this into uh practice? We're talking about completely different beasts here. From a bank side, you have a legacy systems, you have the money, you have the power. However, from the SMEs, they don't have that much. How do you actually build on your side? How do you build a product that an ecosystem that covers all of these aspects from product, risk, sales and even technology?"
+  },
+  {
+   "t": 1332,
+   "speaker": "Jeyhun",
+   "text": "Well uh uh you need to compete those with those fintechs, no. Uh so with uh with typical uh credit officers and uh underwrit credit underwriters you won't be able to do that. Uh so uh uh we're actually uh we're a tribe of squads. Um ac my official actual position is tribe lead. Uh so we have the squads each owning a product line, end-to-end, uh the DCF, SCF and the uh trade finance for guarantees. And uh end-to-end means each squad answers for the portfolio uh and the customer experience, not just for uh uh features and also for collection. It it is end-to-end. Whatever client has any issues or uh positives or negatives, it is the product owner. And the it is not your typical credit officers and underwriters within the squad. It is the engineers, it is the data teams, uh data engineers, data scientists uh who build into models and the most importantly also uh uh our customer excellence uh people and uh designers. Without them"
+  },
+  {
+   "t": 1405,
+   "speaker": "Eslam",
+   "text": "That's an amazing that's an amazing collection"
+  },
+  {
+   "t": 1406,
+   "speaker": "Jeyhun",
+   "text": "It is impossible."
+  },
+  {
+   "t": 1407,
+   "speaker": "Eslam",
+   "text": "Team. I uh that's gonna be uh that's gonna be wondering how you amazingly you have to be really agile to be able to run such a diverse squad. you mentioned something about negative and positive feedback. I'm really interested, where does that come from? Uh you guys collect that? Do you have a program for it or how does that look like?"
+  },
+  {
+   "t": 1424,
+   "speaker": "Jeyhun",
+   "text": "Um well uh it comes from wherever wherever and whenever we possibly can collect it from. As uh more is better here. And um it comes from relationship managers, from partners who tells us uh fast uh when their customers are frustrated, uh the from data on drop-offs uh limit usage and how quickly quickly invoices get financed and the data shows where the problem is and uh when we have the conversation we start to understand why the problem is there and then the rest is just taking it to the backlog and fixing it."
+  },
+  {
+   "t": 1467,
+   "speaker": "Eslam",
+   "text": "That's amazing. Can you share an example when some of that feedback had been shared and you had to decide to to drop or to rebuild a new function or feature?"
+  },
+  {
+   "t": 1477,
+   "speaker": "Jeyhun",
+   "text": "Uh it yeah, it happened. Uh well some products worked, uh but uh s uh they weren't so central to the ecosystem, uh 'cause uh I don't know. Well we we we ended up ha handing them hand to business as usual uh support teams um folks the squad where the partners were pulling us actually. But uh it it happened when we decided as a bank that okay, let's say uh there's no enough data and we ended up thinking of as a hybrid something uh you know as a context. Uh i it it it didn't end up being successful because uh we thought as like okay, I'll have two features in one product but no client wants one feature one product like they want to know like okay this will fix my problem um I don't care about the rest of it so we just we just dropped whatever client does not deem necessary"
+  },
+  {
+   "t": 1526,
+   "speaker": "Eslam",
+   "text": "Yeah. Love the idea of being customer centric there. I have to ask you though, in terms of AI and machine learning, in the credit decisions that in this eco ecosystem, what kind of role do they play?"
+  },
+  {
+   "t": 1548,
+   "speaker": "Jeyhun",
+   "text": "Uh data is central, as I said. Uh scorings, uh partners data, uh they all the public uh credit bureau data. Uh they tried the preset the limits, pre approved limits, uh when we when our sales team calls in uh and offers they need to know for sure that uh if I am telling you this number you will get this number of the limit. Not well what usually used to happen is uh here at this bank you will get this amount of bank and when you start applying oh it's not this amount actually it's less than that because this and that this and that it's frustrating."
+  },
+  {
+   "t": 1586,
+   "speaker": "Eslam",
+   "text": "Yeah. Yeah. Absolutely."
+  },
+  {
+   "t": 1589,
+   "speaker": "Jeyhun",
+   "text": "And uh so it it needs to have simple decisions uh uh to it it needs to have yeah it needs to be simple for the clients."
+  },
+  {
+   "t": 1600,
+   "speaker": "Eslam",
+   "text": "Absolutely. I love that."
+  },
+  {
+   "t": 1600,
+   "speaker": "Jeyhun",
+   "text": "And for that AI is uh starting to help with reading the documents, morning early warning signs and credit models must be explainable. Uh if we can't uh well if we can't explain a decline uh in the model, we shouldn't use that model."
+  },
+  {
+   "t": 1620,
+   "speaker": "Eslam",
+   "text": "So you're actually using both human judgment still with AI to be able to get you the decision that you need."
+  },
+  {
+   "t": 1625,
+   "speaker": "Jeyhun",
+   "text": "Well yeah, uh there are some large and unusual cases. Uh choosing partners, setting the rules, um the models that apply and uh helping clients in difficulty. Uh that's where the human judgment matters. Well machines bring the consistency but people do bring the context, no."
+  },
+  {
+   "t": 1647,
+   "speaker": "Eslam",
+   "text": "I love that. That's a great that's a great line. Hey, d so you mentioned you to work closely with your partners. So does that mean actually you bring your partners from either distributor or suppliers into that process to get A B testing or to actually uh get their feedback?"
+  },
+  {
+   "t": 1662,
+   "speaker": "Jeyhun",
+   "text": "Uh w we still have a lot of room to work on, but each launch uh is a joint project. Yeah. Uh it typically"
+  },
+  {
+   "t": 1669,
+   "speaker": "Eslam",
+   "text": "Oh fantastic yeah."
+  },
+  {
+   "t": 1670,
+   "speaker": "Jeyhun",
+   "text": "Requires at least two WhatsApp group teams uh with IT teams and product teams, uh with one plan and name people on both sites. Their IT team works with our engineers, their sales team explains the product 'cause the retailers trust their distributors more than a bank. And after launch we we'll review the numbers together and uh if there's necessary change in the product we do it together."
+  },
+  {
+   "t": 1695,
+   "speaker": "Eslam",
+   "text": "Yeah. Love that. I do have to ask you and again you don't have to answer this, but really interested in usually in the banking uh space there is a l there is a lot of legacy everywhere. So when you implement such a large project, what do you see bigger as the challenge? Was it that how too easy to change the technology or and the process of it or the culture itself?"
+  },
+  {
+   "t": 1706,
+   "speaker": "Jeyhun",
+   "text": "Mm-hmm. Uh culture, easy. Uh the the technology is solvable and processes can be redrawn. Uh the hard part is a cautious bank learning that the risk can be managed through the data and design. Uh not more documents, sign offs, collaterals. Uh every program that performs well makes the next conversation easier for sure. Uh but it is the mindset, it is the culture. That you need to change uh well there is a CRO. Uh uh you need to be lucky with CRO. No, if your CRO is no no guy, like the central bank requires this regulation requires this, okay. You're uh we're lucky in that manner that our CRO says that okay, let's write a letter to regulator and change the law, change the change the regulation because it's old. So you need to be bold to go against the regulator as well. That okay, look. These papers are from 1990s, we need to adjust them."
+  },
+  {
+   "t": 1756,
+   "speaker": "Eslam",
+   "text": "Yeah, absolutely. That's a fantastic way. That's a great lesson as well. Is not to be reactive, it's actually be how to be more for proactive. So Jeyhun, this has been an amazing conversation so far. But one of the things I were really keen to to ask you is what actually should leaders, CX leaders and other leaders outside the banking take away from this amazing experience that you just built and the amazing ecosystem product that you have built in the l lending space?"
+  },
+  {
+   "t": 1807,
+   "speaker": "Jeyhun",
+   "text": "Uh well what what we understood first is uh the information you need may already exist, just not in your building, in your nice office. Uh it's uh before you design a new kind of form or uh ask who already knows this customer better. It will give you better answers. Uh a partnership can be a data strategy mainly. Uh I don't know, insurance, logistics, telecoms, utilities, uh all those, anyone who sits inside a network of a small business, uh it can benefit as well outside the outside the banking. Well, public programs as well, since they struggle to reach firms, uh these networks already m do reach each each other."
+  },
+  {
+   "t": 1863,
+   "speaker": "Eslam",
+   "text": "Fantastic. I have to ask you though, in your eyes, the ecosystem of finance, where is it head heading in the next uh two to three years, I would say, even with all this AI advancement with the idea of open banking? Where are we heading as an ecosystem, especially in the emerging markets?"
+  },
+  {
+   "t": 1865,
+   "speaker": "Jeyhun",
+   "text": "Mm-hmm. Uh well here is off um It is more connected world, no? Uh and it it is more real time. Uh and next generation requires it to be more precise in real in in terms of real time. Uh it is only possible through open banking and e invoicing uh for the businesses with AI reading data faster. Um well with with with AI and uh with all the technological advancements, the risk is moving faster than the We've seen this with Bitcoin uh as well and what happened to Binance a few weeks ago. And the winners will keep the decision explainable and fair. uh So I think that's"
+  },
+  {
+   "t": 1929,
+   "speaker": "Eslam",
+   "text": "That's an amazing way of saying it. Great, great way. But uh last question that I usually ask all of my guests on the show. If there is one idea you would like l our listeners to remember, one idea, one takeaway, what would that be?"
+  },
+  {
+   "t": 1943,
+   "speaker": "Jeyhun",
+   "text": "Uh Well in banking in my business I would say uh the the best kind the best kind of credit experience for a client is the one that customer barely notices, uh, because it is built into what they were already doing. They don't need to do extra steps applications, files, I don't know, visits. Uh it th that needs to happen uh if banks want to be competitive and successful."
+  },
+  {
+   "t": 1976,
+   "speaker": "Eslam",
+   "text": "Jeyhun, it has been an absolute pleasure. Thank you so much for such a great walkthrough."
+  },
+  {
+   "t": 1979,
+   "speaker": "Jeyhun",
+   "text": "Pleasure is all mine."
+  },
+  {
+   "t": 1979,
+   "speaker": "Eslam",
+   "text": "And we has been we're I'm uh I'm sure you're gonna be happy to connect with everyone. So it's for everyone on the show, we're gonna be leaving uh Jeyhun bio and LinkedIn. Please feel free to connect."
+  },
+  {
+   "t": 1989,
+   "speaker": "Jeyhun",
+   "text": "Thank you."
+  },
+  {
+   "t": 1990,
+   "speaker": "Eslam",
+   "text": "He's an amazing guy and he's more than happy to take all of your questions. But Jeyhun, thank you and hope we talk to you soon."
+  },
+  {
+   "t": 1995,
+   "speaker": "Jeyhun",
+   "text": "Thank you. Thank you very much for the opportunity and hope to see you soon."
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "The broken SME lending experience"
+  },
+  {
+   "t": 82,
+   "title": "Introducing Jeyhun Baloghlanov"
+  },
+  {
+   "t": 167,
+   "title": "How banks decide who gets credit"
+  },
+  {
+   "t": 227,
+   "title": "Why small businesses struggle to get credit"
+  },
+  {
+   "t": 442,
+   "title": "Lending through the network around large companies"
+  },
+  {
+   "t": 552,
+   "title": "Distribution chain finance, explained"
+  },
+  {
+   "t": 903,
+   "title": "Where ecosystem finance doesn't work"
+  },
+  {
+   "t": 973,
+   "title": "Supply chain finance and the anchor's promise"
+  },
+  {
+   "t": 1311,
+   "title": "Squads that own the product end to end"
+  },
+  {
+   "t": 1523,
+   "title": "AI, explainable models and human judgment"
+  },
+  {
+   "t": 1690,
+   "title": "Culture: the hardest part of change"
+  },
+  {
+   "t": 1775,
+   "title": "Lessons for leaders outside banking"
+  },
+  {
+   "t": 1908,
+   "title": "One idea: credit the customer barely notices"
+  }
+ ]
+}

@@ -925,12 +925,21 @@
 .x-eyebrow{font-family:var(--x-mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--x-gold)}
 .x-mono{font-family:var(--x-mono);text-transform:uppercase;letter-spacing:.16em;font-size:11px}
 
-/* on-air strip */
-.x-onair{background:#04061A;border-bottom:1px solid rgba(233,163,61,.18);color:var(--x-muted)}
-.x-onair .x-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:10px;padding-bottom:10px}
-.x-live{display:inline-flex;align-items:center;gap:8px;color:#FF5A4E;font-weight:500}
+/* on-air card (broadcast lower-third) */
+.x-live-pill{align-self:flex-start;display:inline-flex;align-items:center;gap:14px;max-width:100%;padding:7px 8px 7px 7px;border-radius:18px;background:linear-gradient(100deg,rgba(24,35,90,.75),rgba(12,17,40,.6));border:1px solid rgba(233,163,61,.32);box-shadow:0 18px 40px -20px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.06);color:var(--x-text)!important;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.x-live-pill:hover{transform:translateY(-2px);border-color:rgba(233,163,61,.7)}
+.x-tally{white-space:nowrap;flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 12px;border-radius:12px;background:#C4231B;color:#fff;font-family:var(--x-mono);font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 0 22px rgba(255,59,48,.45)}
+.x-tally .x-dot{background:#fff;box-shadow:0 0 8px #fff}
+.x-eq{display:inline-flex;align-items:flex-end;gap:3px;height:20px}
+.x-eq i{width:3px;height:100%;border-radius:2px;background:var(--x-gold);transform-origin:bottom;animation:x-eq 1.1s ease-in-out infinite alternate}
+.x-eq i:nth-child(2){animation-delay:-.4s}.x-eq i:nth-child(3){animation-delay:-.8s}.x-eq i:nth-child(4){animation-delay:-.2s}.x-eq i:nth-child(5){animation-delay:-.6s}
+@keyframes x-eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.x-pill-thumb{width:70px;height:40px;border-radius:8px;object-fit:cover;flex:0 0 auto;border:1px solid rgba(233,163,61,.35)}
+.x-pill-text{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.x-pill-text small{white-space:nowrap;font-family:var(--x-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--x-gold)}
+.x-pill-text b{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:520px}.x-pill-text b span{font-weight:400;color:var(--x-muted)}
+.x-pill-go{width:36px;height:36px;border-radius:50%;background:var(--x-gold);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;margin-left:2px}
 .x-dot{width:8px;height:8px;border-radius:50%;background:#FF3B30;box-shadow:0 0 12px #FF3B30;animation:x-pulse 1.6s ease-in-out infinite}
-.x-onair-text{flex:1 1 320px;min-width:0}
 @keyframes x-pulse{50%{opacity:.25}}
 
 /* hero */
@@ -1089,10 +1098,13 @@
   .x-bar.on{flex-grow:9}
   .x-hide-sm{display:none!important}
   .x-stage{right:-10px;bottom:-20px;width:38%}
-  .x-hero .x-wrap{padding-top:36px}
+  .x-hero .x-wrap{padding-top:28px}
+  .x-eq,.x-pill-thumb{display:none}
+  .x-pill-text b{max-width:170px}
+  .x-pill-text b span{display:none}
 }
 @media (prefers-reduced-motion:reduce){
-  .x-dot,.x-marq,.x-speaking em i{animation:none}
+  .x-dot,.x-marq,.x-speaking em i,.x-eq i{animation:none}
   .x-bar:not(.on){animation:none}
   .x-bar,.x-bar img,.x-tick{transition:none}
 }
@@ -1132,22 +1144,19 @@
 
 <main id="top" class="x-page">
 
-  <!-- ============ ON AIR ============ -->
-  <div class="x-onair x-mono">
-    <div class="x-wrap">
-      <span class="x-live"><i class="x-dot" aria-hidden="true"></i>On air</span>
-      <span class="x-onair-text" id="xOnAir">New episode out now — <a href="/episodes">listen now</a></span>
-      <span class="x-hide-sm" style="color:#6F7AA6">TC <span id="xTc">03:12:41</span></span>
-    </div>
-  </div>
-
   <!-- ============ HERO ============ -->
   <section class="x-hero" id="hero">
     <div class="x-glow b" aria-hidden="true"></div>
     <div class="x-glow g" aria-hidden="true"></div>
     <div class="x-wrap">
       <div class="x-hero-copy">
-        <div class="x-eyebrow" id="xEyebrow">Season 2 · Now streaming</div>
+        <a class="x-live-pill" id="xOnAir" href="/episodes" aria-label="Latest episode">
+          <span class="x-tally"><i class="x-dot" aria-hidden="true"></i>On air</span>
+          <span class="x-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <img class="x-pill-thumb" id="xPillImg" src="/assets/logo.png" alt="" />
+          <span class="x-pill-text"><small id="xPillKicker">New episode · Out now</small><b id="xPillTitle">Listen to the latest episode</b></span>
+          <span class="x-pill-go" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 7h8M7.5 3.5 11 7l-3.5 3.5" stroke="#0C1128" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
         <h1 class="x-h1"><span class="l1" id="xH1a">Great experiences,</span><span class="l2" id="xH1b">decoded.</span></h1>
         <p class="x-lede" id="xLede"><strong>The CX Algorithm</strong> is the podcast where Dr Eslam Afifi talks with the leaders reshaping customer experience, data and AI.</p>
         <a class="x-play" id="xPlay" href="/episodes"><i aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="#E9A33D"/></svg></i><span id="xPlayText">Watch the latest episode</span></a>
@@ -1427,8 +1436,11 @@
     var watch = e.video || href;
     var n = num(e), season = +n > 10 ? 'Season 2 · Episode ' + (+n - 10) : 'Episode ' + n;
     var t = split(e.title);
-    $('xOnAir').innerHTML = esc(season) + ' out now — <a href="' + esc(href) + '">' + esc(t[0]) + (e.guest ? ' with ' + esc(e.guest) : '') + '</a>';
-    $('xEyebrow').textContent = (+n > 10 ? 'Season 2' : 'Latest episode') + ' · Now streaming';
+    $('xOnAir').href = href;
+    $('xOnAir').setAttribute('aria-label', 'On air: ' + season + ', ' + t[0]);
+    $('xPillImg').src = img(e.image || '/assets/logo.png', 128);
+    $('xPillKicker').textContent = (+n > 10 ? 'S2 · E' + (+n - 10) : 'EP ' + n) + ' · Out now' + '';
+    $('xPillTitle').innerHTML = esc(t[0]) + (e.guest ? '<span> · ' + esc(e.guest) + '</span>' : '');
     $('xPlay').href = watch;
     if (/^https?:/.test(watch)) { $('xPlay').target = '_blank'; $('xPlay').rel = 'noopener'; }
     $('xPlayText').textContent = 'Watch ' + season.replace(' · ', ', ');
@@ -1547,7 +1559,6 @@
   // Footer blocks fade in with the shared .reveal class
   try { var rv = document.querySelectorAll('.reveal'); for (var r = 0; r < rv.length; r++) rv[r].classList.add('in'); } catch (e) {}
   wireWave();
-  startClock();
   hydrate();
 
   var toggle = $('navToggle'), nav = $('siteNav');

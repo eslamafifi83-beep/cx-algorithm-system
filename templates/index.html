@@ -910,6 +910,193 @@
   }
 </style>
 <script src="/assets/img.js"></script>
+<style>
+/* Season 2 homepage (Dec 2026). Every class starts with x- so nothing here touches the shared header/footer styles. */
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-serif-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-serif-400-italic-latin.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/jetbrains-mono-400-latin.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/jetbrains-mono-500-latin.woff2) format('woff2')}
+@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/allura-latin.woff2) format('woff2')}
+.x-page{--x-ink:#070B1E;--x-navy:#0C1128;--x-navy2:#18235A;--x-gold:#E9A33D;--x-gold-hi:#F5C26B;--x-text:#EEF1FA;--x-soft:#C3CAE4;--x-muted:#A9B3D6;--x-dim:#8E98C2;--x-cream:#F4EFE6;
+  --x-osw:'Oswald','Poppins Fallback',sans-serif;--x-serif:'Instrument Serif',Georgia,serif;--x-mono:'JetBrains Mono',ui-monospace,monospace;
+  background:var(--x-ink);color:var(--x-text);line-height:1.5}
+.x-page a{color:var(--x-gold);text-decoration:none}.x-page a:hover{color:var(--x-gold-hi)}
+.x-wrap{max-width:1320px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+.x-eyebrow{font-family:var(--x-mono);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--x-gold)}
+.x-mono{font-family:var(--x-mono);text-transform:uppercase;letter-spacing:.16em;font-size:11px}
+
+/* on-air strip */
+.x-onair{background:#04061A;border-bottom:1px solid rgba(233,163,61,.18);color:var(--x-muted)}
+.x-onair .x-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding-top:10px;padding-bottom:10px}
+.x-live{display:inline-flex;align-items:center;gap:8px;color:#FF5A4E;font-weight:500}
+.x-dot{width:8px;height:8px;border-radius:50%;background:#FF3B30;box-shadow:0 0 12px #FF3B30;animation:x-pulse 1.6s ease-in-out infinite}
+.x-onair-text{flex:1 1 320px;min-width:0}
+@keyframes x-pulse{50%{opacity:.25}}
+
+/* hero */
+.x-hero{position:relative;overflow:hidden}
+.x-hero .x-wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding-top:56px;padding-bottom:72px}
+.x-glow{position:absolute;pointer-events:none}
+.x-glow.b{left:-20%;top:-10%;width:70%;height:90%;background:radial-gradient(closest-side,rgba(47,155,255,.16),rgba(7,11,30,0))}
+.x-glow.g{right:-10%;bottom:0;width:60%;height:80%;background:radial-gradient(closest-side,rgba(233,163,61,.13),rgba(7,11,30,0))}
+.x-hero-copy{position:relative;flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.x-h1{margin:0;display:flex;flex-direction:column}
+.x-h1 .l1{font-family:var(--x-osw);font-weight:600;text-transform:uppercase;font-size:clamp(40px,4.5vw,74px);white-space:nowrap;line-height:.92;color:#F4F6FC}
+.x-h1 .l2{font-family:var(--x-serif);font-style:italic;font-weight:400;font-size:clamp(66px,8.4vw,136px);line-height:.9;color:var(--x-gold);margin-top:4px}
+.x-lede{max-width:520px;font-size:18px;line-height:1.65;color:var(--x-soft);font-weight:400}
+.x-lede strong{color:var(--x-text);font-weight:600}
+.x-play{align-self:flex-start;display:inline-flex;align-items:center;gap:12px;padding:12px 26px 12px 12px;border-radius:999px;background:var(--x-gold);color:var(--x-navy)!important;font-weight:600;font-size:15px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.x-play:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(233,163,61,.4)}
+.x-play i{width:34px;height:34px;border-radius:50%;background:var(--x-navy);display:inline-flex;align-items:center;justify-content:center}
+.x-listen{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.x-listen small{font-family:var(--x-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--x-dim);margin-right:10px}
+.x-plat{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 12px;border-radius:12px;color:#F4F6FC!important;font-size:15px;font-weight:500;transition:background .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.x-plat:hover{background:rgba(255,255,255,.06);transform:translateY(-2px)}
+.x-stats{display:flex;flex-wrap:wrap;gap:36px;padding-top:22px;border-top:1px solid rgba(169,179,214,.16)}
+.x-stat b{display:block;font-family:var(--x-osw);font-weight:500;font-size:38px;color:var(--x-gold);line-height:1}
+.x-stat span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-muted);margin-top:6px}
+
+/* the soundwave of guests */
+.x-wave-box{position:relative;flex:1.15 1 540px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.x-wave{height:600px;display:flex;align-items:center;gap:10px}
+.x-bar{position:relative;flex:1 1 0;min-width:0;border-radius:84px;overflow:hidden;cursor:pointer;padding:0;border:0;background:var(--x-navy2);transition:flex-grow .9s cubic-bezier(.2,.8,.2,1),height .9s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
+.x-bar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.16;filter:grayscale(1) contrast(1.3);transition:opacity .8s cubic-bezier(.2,.8,.2,1),filter .8s}
+.x-bar .x-shade,.x-bar .x-cap{opacity:0;transition:opacity .8s cubic-bezier(.2,.8,.2,1)}
+.x-bar .x-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,30,0) 50%,rgba(7,11,30,.88))}
+.x-bar .x-cap{position:absolute;left:10px;right:10px;bottom:26px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.x-cap span{font-family:var(--x-mono);font-size:10px;letter-spacing:.16em;color:var(--x-gold);white-space:nowrap}
+.x-cap b{font-size:13px;font-weight:600;line-height:1.25;color:#fff}
+.x-bar:not(.on){animation:x-breathe 4.8s ease-in-out infinite alternate}
+.x-bar.on{flex-grow:7;height:64%!important;box-shadow:0 0 0 2px var(--x-gold),0 30px 80px -20px var(--x-tint)}
+.x-bar.on img{opacity:1;filter:none}.x-bar.on .x-shade,.x-bar.on .x-cap{opacity:1}
+.x-bar.host:not(.on){box-shadow:inset 0 0 0 2px rgba(233,163,61,.8)}
+@keyframes x-breathe{from{clip-path:inset(6% 0 6% 0 round 84px)}to{clip-path:inset(0 0 0 0 round 84px)}}
+.x-speaking{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;color:#6F7AA6}
+.x-speaking em{font-style:normal;display:inline-flex;align-items:center;gap:8px;color:var(--x-gold)}
+.x-speaking em i{width:6px;height:6px;border-radius:50%;background:var(--x-gold);animation:x-pulse 1.6s ease-in-out infinite}
+.x-speaking strong{font-weight:400;color:#DDE2F3}
+
+/* guest logos */
+.x-logos{border-top:1px solid rgba(169,179,214,.1);border-bottom:1px solid rgba(169,179,214,.1);padding:30px 0;overflow:hidden}
+.x-logos p{text-align:center;color:var(--x-dim);margin-bottom:22px;letter-spacing:.24em}
+.x-marq{display:flex;gap:16px;width:max-content;animation:x-marq 46s linear infinite}
+.x-chip{width:150px;height:66px;flex:0 0 auto;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;padding:12px 18px}
+.x-chip img{max-width:100%;max-height:100%;object-fit:contain}
+@keyframes x-marq{to{transform:translateX(-50%)}}
+
+/* now showing */
+.x-now{padding-top:80px;padding-bottom:40px}
+.x-now-card{display:flex;flex-wrap:wrap;gap:36px;align-items:center;padding:22px;border-radius:26px;background:linear-gradient(120deg,rgba(24,35,90,.6),rgba(12,17,40,.6));border:1px solid rgba(169,179,214,.14)}
+.x-shot{position:relative;flex:0 1 470px;min-width:0;max-width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid rgba(233,163,61,.35);display:block}
+.x-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.x-shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,6,26,0) 50%,rgba(4,6,26,.75))}
+.x-corner{position:absolute;width:18px;height:18px;z-index:1;border-color:var(--x-gold);border-style:solid;border-width:0}
+.x-corner.tl{top:12px;left:12px;border-top-width:2px;border-left-width:2px}.x-corner.tr{top:12px;right:12px;border-top-width:2px;border-right-width:2px}
+.x-corner.bl{bottom:12px;left:12px;border-bottom-width:2px;border-left-width:2px}.x-corner.br{bottom:12px;right:12px;border-bottom-width:2px;border-right-width:2px}
+.x-shot-play{position:absolute;z-index:1;left:22px;bottom:20px;display:flex;align-items:center;gap:12px;color:#fff;font-family:var(--x-mono);font-size:11px;letter-spacing:.16em}
+.x-shot-play i{width:50px;height:50px;border-radius:50%;background:var(--x-gold);display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(233,163,61,.18)}
+.x-now-info{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.x-now-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-family:var(--x-mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.x-now-title{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.x-now-title .t{font-family:var(--x-osw);font-weight:500;font-size:clamp(28px,3vw,42px);line-height:1.04;text-transform:uppercase}
+.x-now-title .s{font-family:var(--x-serif);font-style:italic;font-weight:400;font-size:clamp(23px,2.3vw,30px);line-height:1.1;color:var(--x-gold)}
+.x-guestline{display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.4}
+.x-guestline img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid var(--x-gold);flex:0 0 auto}
+.x-guestline span{color:var(--x-muted)}
+.x-track{position:relative;height:30px}
+.x-track::before{content:"";position:absolute;left:0;right:0;top:14px;height:2px;background:rgba(169,179,214,.22)}
+.x-tick{position:absolute;top:15px;width:4px;height:18px;border-radius:2px;background:rgba(233,163,61,.55);transform:translate(-2px,-50%);transition:height .3s,background .3s}
+.x-tick:hover,.x-tick:focus-visible,.x-tick.on{height:30px;background:var(--x-gold-hi)}
+.x-chap{color:var(--x-muted);min-height:16px;letter-spacing:.12em}
+.x-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.x-watch{display:inline-flex;align-items:center;gap:10px;padding:8px 20px 8px 8px;border-radius:999px;background:var(--x-gold);color:var(--x-navy)!important;font-weight:600;font-size:14px}
+.x-watch i{width:28px;height:28px;border-radius:50%;background:var(--x-navy);display:inline-flex;align-items:center;justify-content:center}
+.x-round{width:44px;height:44px;border-radius:50%;border:1px solid rgba(238,241,250,.16);background:rgba(255,255,255,.03);display:inline-flex;align-items:center;justify-content:center;transition:transform .35s,background .35s}
+.x-round:hover{transform:translateY(-2px);background:rgba(255,255,255,.08)}
+
+/* season 1 reel */
+.x-s1{background:linear-gradient(180deg,#070B1E,#0B1130 40%,#070B1E);padding:70px 0 60px}
+.x-s1 .x-wrap{display:flex;flex-direction:column;gap:30px}
+.x-s1-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 36px}
+.x-s1n{font-family:var(--x-osw);font-weight:600;font-size:clamp(96px,10vw,150px);line-height:.78;letter-spacing:-.02em;-webkit-text-stroke:1.5px rgba(233,163,61,.75);color:transparent}
+.x-s1-copy{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.x-h2{margin:0;font-family:var(--x-osw);font-weight:500;text-transform:uppercase;font-size:clamp(28px,3vw,42px);line-height:1.04;color:var(--x-text)}
+.x-h2 em{font-family:var(--x-serif);font-style:italic;text-transform:none;color:var(--x-gold);font-weight:400}
+.x-reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:rgba(233,163,61,.5) transparent}
+.x-card{flex:0 0 216px;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;color:var(--x-text)!important}
+.x-card-img{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--x-navy2)}
+.x-card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1);transition:filter .7s,transform 1s cubic-bezier(.2,.8,.2,1)}
+.x-duo{position:absolute;inset:0;background:linear-gradient(160deg,#2F9BFF,#0C1128 55%,#E9A33D);mix-blend-mode:color;opacity:.75;transition:opacity .7s}
+.x-card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,30,0) 50%,rgba(7,11,30,.92))}
+.x-card:hover .x-card-img img{filter:none;transform:scale(1.05)}.x-card:hover .x-duo{opacity:0}
+.x-pill{position:absolute;z-index:1;top:12px;left:12px;padding:4px 9px;border-radius:999px;background:rgba(4,6,26,.7);border:1px solid rgba(233,163,61,.45);font-family:var(--x-mono);font-size:10px;letter-spacing:.18em;color:var(--x-gold)}
+.x-who{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;display:flex;flex-direction:column;gap:2px}
+.x-who b{font-weight:600;font-size:15px;line-height:1.25}.x-who span{font-size:11px;line-height:1.35;color:var(--x-soft)}
+.x-card-t{font-family:var(--x-serif);font-style:italic;font-size:18px;line-height:1.22;color:#E4E8F5}
+
+/* quotes */
+.x-quotes{padding-top:50px;padding-bottom:70px}
+.x-quote-card{display:flex;flex-wrap:wrap;align-items:center;gap:24px 48px;padding:36px clamp(22px,4vw,56px);border-radius:24px;border:1px solid rgba(169,179,214,.12);background:radial-gradient(120% 140% at 0% 0%,rgba(47,155,255,.14),rgba(12,17,40,0) 55%),radial-gradient(100% 120% at 100% 100%,rgba(233,163,61,.14),rgba(12,17,40,0) 50%),#0C1128}
+.x-quote-l{flex:3 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.x-quote-l blockquote{margin:0;min-height:118px;font-family:var(--x-serif);font-size:clamp(24px,2.6vw,36px);line-height:1.18;color:#F4F6FC;text-wrap:balance}
+.x-quote-r{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.x-quote-who{display:flex;align-items:center;gap:12px}
+.x-quote-who img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid var(--x-gold)}
+.x-quote-who b{display:block;font-weight:600;font-size:15px}.x-quote-who span{font-size:12px;color:var(--x-muted)}
+.x-dots{display:flex;gap:2px}
+.x-dots button{width:30px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center}
+.x-dots button i{display:block;width:100%;height:3px;border-radius:2px;background:rgba(169,179,214,.3)}
+.x-dots button.on i{background:var(--x-gold)}
+
+/* host */
+.x-host{background:var(--x-cream);color:var(--x-navy)}
+.x-host .x-wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:72px;padding-bottom:72px}
+.x-host-pic{position:relative;flex:0 1 400px;min-width:0;max-width:100%}
+.x-host-pic>img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;border-radius:24px;display:block}
+.x-stage{position:absolute;right:-36px;bottom:-30px;width:42%;border-radius:14px;overflow:hidden;border:5px solid var(--x-cream);box-shadow:0 24px 50px -18px rgba(12,17,40,.45)}
+.x-stage img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.x-stage span{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(180deg,rgba(4,6,26,0),rgba(4,6,26,.85));font-family:var(--x-mono);font-size:9px;letter-spacing:.14em;color:#fff}
+.x-host-copy{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.x-host-name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px}
+.x-host-name .x-eyebrow{flex-basis:100%;color:#A86C16}
+.x-host-name h2{margin:0;font-family:var(--x-osw);font-weight:600;text-transform:uppercase;font-size:clamp(40px,4.4vw,62px);line-height:.98}
+.x-sig{font-family:'Allura',cursive;font-size:44px;line-height:1;color:var(--x-gold-deep,#C9862A)}
+.x-host-copy p{font-size:16px;line-height:1.65;color:#2A3354;max-width:600px}
+.x-host-copy blockquote{margin:0;padding:4px 0 4px 20px;border-left:3px solid var(--x-gold);font-family:var(--x-serif);font-size:23px;line-height:1.3;color:var(--x-navy)}
+.x-host-copy blockquote em{color:#A86C16}
+.x-creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.x-creds div{display:flex;flex-direction:column;gap:3px;padding-top:12px;border-top:1px solid rgba(12,17,40,.2)}
+.x-creds b{font-weight:600;font-size:14px}.x-creds span{font-size:12px;line-height:1.5;color:#4A5373}
+.x-host-more{font-weight:600;font-size:14px;color:#A86C16!important}
+
+/* season 2 call to action */
+.x-join{position:relative;overflow:hidden}
+.x-join::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 90% at 20% 0%,rgba(233,163,61,.14),rgba(7,11,30,0));pointer-events:none}
+.x-join .x-wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:28px 56px;padding-top:64px;padding-bottom:64px}
+.x-join-l{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.x-rec{display:inline-flex;align-items:center;gap:10px;color:#FF6A5E}
+.x-join h2{margin:0;font-family:var(--x-osw);font-weight:600;text-transform:uppercase;font-size:clamp(36px,4.2vw,60px);line-height:.98;color:var(--x-text)}
+.x-join h2 em{font-family:var(--x-serif);font-style:italic;text-transform:none;font-weight:400;color:var(--x-gold)}
+.x-join-links{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;font-weight:500;padding-top:4px}
+.x-news{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:20px;background:var(--x-gold);color:var(--x-navy)}
+.x-news b{font-family:var(--x-osw);font-weight:500;font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.x-news p{font-size:15px;line-height:1.5}
+.x-news a{align-self:flex-start;display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:999px;background:var(--x-navy);color:#F4F6FC!important;font-weight:600;font-size:14px;transition:transform .35s}
+.x-news a:hover{transform:translateY(-2px)}
+
+@media (max-width:760px){
+  .x-wave{height:420px;gap:6px}
+  .x-bar.on{flex-grow:9}
+  .x-hide-sm{display:none!important}
+  .x-stage{right:-10px;bottom:-20px;width:38%}
+  .x-hero .x-wrap{padding-top:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  .x-dot,.x-marq,.x-speaking em i{animation:none}
+  .x-bar:not(.on){animation:none}
+  .x-bar,.x-bar img,.x-tick{transition:none}
+}
+</style>
 </head>
 <body>
 
@@ -943,259 +1130,130 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" class="x-page">
+
+  <!-- ============ ON AIR ============ -->
+  <div class="x-onair x-mono">
+    <div class="x-wrap">
+      <span class="x-live"><i class="x-dot" aria-hidden="true"></i>On air</span>
+      <span class="x-onair-text" id="xOnAir">New episode out now — <a href="/episodes">listen now</a></span>
+      <span class="x-hide-sm" style="color:#6F7AA6">TC <span id="xTc">03:12:41</span></span>
+    </div>
+  </div>
 
   <!-- ============ HERO ============ -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-
-      <div class="hero-copy reveal">
-        <p class="onair"><i aria-hidden="true"></i>On air <span aria-hidden="true">·</span> <b id="heroOnAir">New episode available</b></p>
-        <h1 id="heroHeadline"><span class="l">Great experiences,</span> <span class="l"><em class="decode"><span class="final">decoded.</span><span class="scramble" aria-hidden="true"></span></em></span></h1>
-        <p class="lede" id="heroLede"><strong>The CX Algorithm</strong> is the podcast where Dr Eslam Afifi talks with the leaders reshaping customer experience, data and AI.</p>
-        <div class="hero-actions">
-          <a class="btn btn-gold btn-play" id="heroPlay" href="/episodes">
-            <span class="ic" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 12 14" fill="currentColor"><path d="M1 0.6 L11.4 7 L1 13.4 Z"/></svg></span>
-            Play the latest episode
-          </a>
-          <div class="listen" id="heroListen"><small>Listen on</small></div>
-        </div>
-        <div class="hero-stats" id="heroStats" aria-label="The CX Algorithm in numbers">
-          <div class="hstat"><b><span data-count="40">40</span><i>K+</i></b><small>Listeners</small></div>
-          <div class="hstat"><b><span data-count="7">7</span></b><small>Countries</small></div>
-          <div class="hstat"><b><span data-count="7">7</span><i>+</i></b><small>Industries</small></div>
-        </div>
+  <section class="x-hero" id="hero">
+    <div class="x-glow b" aria-hidden="true"></div>
+    <div class="x-glow g" aria-hidden="true"></div>
+    <div class="x-wrap">
+      <div class="x-hero-copy">
+        <div class="x-eyebrow" id="xEyebrow">Season 2 · Now streaming</div>
+        <h1 class="x-h1"><span class="l1" id="xH1a">Great experiences,</span><span class="l2" id="xH1b">decoded.</span></h1>
+        <p class="x-lede" id="xLede"><strong>The CX Algorithm</strong> is the podcast where Dr Eslam Afifi talks with the leaders reshaping customer experience, data and AI.</p>
+        <a class="x-play" id="xPlay" href="/episodes"><i aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="#E9A33D"/></svg></i><span id="xPlayText">Watch the latest episode</span></a>
+        <div class="x-listen" id="xListen"><small>Listen on</small></div>
+        <div class="x-stats" id="xStats" aria-label="The CX Algorithm in numbers"></div>
       </div>
-
-      <div class="hero-stage-cell reveal">
-        <div class="hero-stage">
-          <div class="signal-viz" role="img" aria-label="A live audio signal radiating around the host, Dr Eslam Afifi">
-            <canvas id="signal" aria-hidden="true"></canvas>
-            <div class="host-ph"><img id="heroPortrait" src="/_vercel/image?url=%2Fassets%2Fdr-eslam-afifi.png&amp;w=256&amp;q=75" alt="" /></div>
-            <div class="orbit" aria-hidden="true">
-              <div class="orbit-chip" style="--a: 20deg"><div class="spin"><b>AI &amp; Data</b></div></div>
-              <div class="orbit-chip warm" style="--a: 80deg"><div class="spin"><b>Loyalty</b></div></div>
-              <div class="orbit-chip" style="--a: 140deg"><div class="spin"><b>Journeys</b></div></div>
-              <div class="orbit-chip warm" style="--a: 200deg"><div class="spin"><b>Trust</b></div></div>
-              <div class="orbit-chip" style="--a: 260deg"><div class="spin"><b>Service design</b></div></div>
-              <div class="orbit-chip warm" style="--a: 320deg"><div class="spin"><b>Growth</b></div></div>
-            </div>
-          </div>
-
-          <div class="host-tag">
-            <small>Your host</small>
-            <strong id="heroHostName">Dr Eslam Afifi</strong>
-            <a href="/about">Meet your host &rarr;</a>
-          </div>
-
-          <a class="hero-now" id="heroNow" href="/episodes">
-            <img id="heroNowImg" src="/_vercel/image?url=https%3A%2F%2Ffuuuhcvwlrfenjfpcymy.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fuploads%2F1790947565327-ChatGPT-Image-29-Sept-2026-22_28_28--updated.png&amp;w=128&amp;q=75" alt="" />
-            <div class="meta">
-              <p class="k"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="heroNowLabel">Latest episode · EP 08</span></p>
-              <h2 id="heroNowTitle">Before You Think, the Room Has Already Spoken — The Psychology of Space in Customer Experience</h2>
-              <p class="g" id="heroNowGuest">with Dr Jacqueline Baker, Head of Research at COX Architecture</p>
-            </div>
-            <span class="hero-now-play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2 L14 8 L4 14 Z"/></svg></span>
-            <span class="track-bar" aria-hidden="true"><i id="heroTrackFill"></i></span>
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-dock reveal">
-        <p class="marquee-label" id="marqueeLabel">Featuring guests from</p>
-        <div class="marquee">
-          <div class="marquee-track" id="marqueeTrack" aria-hidden="true">
-            <span class="logo-tile"><img src="/assets/companies/ie-university.svg" alt="" /></span>
-            <span class="logo-tile"><img src="/assets/companies/samsung.svg" alt="" /></span>
-            <span class="logo-tile is-text">Mastercard</span>
-            <span class="logo-tile is-text">Openbank</span>
-            <span class="logo-tile is-text">COX Architecture</span>
-            <span class="logo-tile is-text">Energy Exemplar</span>
-            <span class="logo-tile"><img src="/assets/companies/ie-university.svg" alt="" /></span>
-            <span class="logo-tile"><img src="/assets/companies/samsung.svg" alt="" /></span>
-            <span class="logo-tile is-text">Mastercard</span>
-            <span class="logo-tile is-text">Openbank</span>
-            <span class="logo-tile is-text">COX Architecture</span>
-            <span class="logo-tile is-text">Energy Exemplar</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============ TOPICS ============ -->
-  <section class="band" id="topics">
-    <div class="container">
-      <div class="band-title reveal"><h2>What Every Episode Decodes</h2></div>
-
-      <div class="topics-grid">
-        <article class="topic reveal">
-          <span class="topic-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6FA8DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="20" x2="5" y2="12"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="19" y1="20" x2="19" y2="3"/><circle cx="5" cy="9" r="1.4" fill="#6FA8DC" stroke="none"/><circle cx="12" cy="4" r="1.4" fill="#F0A63C" stroke="none"/></svg>
-          </span>
-          <h3>Data, AI &amp; Insights</h3>
-          <p>Explore how data strategists and AI pioneers are unlocking smarter, more connected experiences.</p>
-          <a class="learn-more" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">&rarr;</span></a>
-        </article>
-
-        <article class="topic reveal">
-          <span class="topic-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#79B9DE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1-2 4-2 4s3-.5 4-2c.6-.9.5-2 0-2.6-.6-.5-1.5-.5-2 .6z"/><path d="M9 13l-2-2c1-4 4-7 9-8-1 5-4 8-8 9z"/><circle cx="14.5" cy="9.5" r="1.4"/></svg>
-          </span>
-          <h3>Digital Transformation &amp; Innovation</h3>
-          <p>Learn from transformation experts and CX innovators redefining how technology and design deliver lasting value.</p>
-          <a class="learn-more" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">&rarr;</span></a>
-        </article>
-
-        <article class="topic reveal">
-          <span class="topic-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F0A63C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l6 4V6l-6 4H4z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.5 6a8 8 0 0 1 0 12"/></svg>
-          </span>
-          <h3>Marketing, Growth &amp; Retention</h3>
-          <p>Hear from marketing and growth leaders on how personalization, storytelling and innovation fuel loyalty.</p>
-          <a class="learn-more" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">&rarr;</span></a>
-        </article>
-
-        <article class="topic reveal">
-          <span class="topic-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6FA8DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2A3 3 0 0 1 16 12M20.5 19c0-2.4-1.6-4.2-3.8-4.8"/></svg>
-          </span>
-          <h3>People, Leadership &amp; Culture</h3>
-          <p>Discover how visionary leaders build cultures that strengthen every customer and employee experience.</p>
-          <a class="learn-more" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">&rarr;</span></a>
-        </article>
-
-        <article class="topic reveal">
-          <span class="topic-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#F0A63C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
-          </span>
-          <h3>Featuring Industry Leaders</h3>
-          <p>Real conversations with industry leaders and innovators shaping the future of customer experience.</p>
-          <a class="learn-more" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener noreferrer">Learn more <span aria-hidden="true">&rarr;</span></a>
-        </article>
+      <div class="x-wave-box">
+        <div class="x-wave" id="xWave" role="group" aria-label="Guests of The CX Algorithm"></div>
+        <div class="x-speaking x-mono" aria-live="polite"><em><i aria-hidden="true"></i>Now speaking</em><strong id="xSpeaking"></strong></div>
       </div>
     </div>
   </section>
 
-  <!-- ============ EPISODES ============ -->
-  <section class="band episodes" id="episodes">
-    <div class="container">
-      <div class="band-title reveal"><h2>Fresh This Season</h2></div>
-
-      <div class="episodes-grid" id="episodesGrid">
-        <article class="episode-card reveal">
-          <div class="episode-art-wrap"><svg class="episode-art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Episode 1 artwork: a chess king">
-            <defs>
-              <linearGradient id="art1" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#1B2452"/><stop offset="1" stop-color="#0D1330"/>
-              </linearGradient>
-            </defs>
-            <rect width="320" height="200" fill="url(#art1)"/>
-            <circle cx="160" cy="105" r="62" fill="none" stroke="rgba(233,163,61,0.25)" stroke-width="1" stroke-dasharray="3 5"/>
-            <g stroke="#E9A33D" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M160 46 V38 M154 42 H166"/>
-              <path d="M148 58 C148 52 153 49 160 49 C167 49 172 52 172 58 C172 63 168 66 166 70 H154 C152 66 148 63 148 58 Z"/>
-              <path d="M154 70 L150 122 H170 L166 70"/>
-              <path d="M144 132 H176 M140 144 H180" />
-            </g>
-            <g fill="rgba(159,196,232,0.5)">
-              <circle cx="70" cy="50" r="2"/><circle cx="252" cy="62" r="2"/><circle cx="240" cy="150" r="2"/><circle cx="82" cy="156" r="2"/>
-            </g>
-          </svg></div>
-          <div class="episode-body">
-            <span class="ep-eyebrow">EPISODE 01</span>
-            <h3>Branding Excellence</h3>
-            <p>Crafting identities that stand out and connect with purpose.</p>
-            <button class="ep-play" aria-label="Play episode 1: Branding Excellence">
-              <svg width="14" height="16" viewBox="0 0 12 14" fill="currentColor"><path d="M0 0 L12 7 L0 14 Z"/></svg>
-            </button>
-          </div>
-        </article>
-
-        <article class="episode-card reveal">
-          <div class="episode-art-wrap"><svg class="episode-art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Episode 2 artwork: rising data bars">
-            <defs>
-              <linearGradient id="art2" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#14204E"/><stop offset="1" stop-color="#0C1128"/>
-              </linearGradient>
-            </defs>
-            <rect width="320" height="200" fill="url(#art2)"/>
-            <g stroke="rgba(159,196,232,0.25)" stroke-width="1">
-              <line x1="60" y1="150" x2="260" y2="150"/><line x1="60" y1="110" x2="260" y2="110"/><line x1="60" y1="70" x2="260" y2="70"/>
-            </g>
-            <g fill="#6FA8DC">
-              <rect x="84" y="112" width="22" height="38" rx="3"/>
-              <rect x="149" y="92" width="22" height="58" rx="3" fill="#E9A33D"/>
-              <rect x="214" y="64" width="22" height="86" rx="3" fill="#F4C069"/>
-            </g>
-            <path d="M74 122 L138 96 L204 66 L248 44" fill="none" stroke="#9CC4E8" stroke-width="2" stroke-linecap="round"/>
-            <path d="M240 44 L250 42 L248 52" fill="none" stroke="#9CC4E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg></div>
-          <div class="episode-body">
-            <span class="ep-eyebrow">EPISODE 02</span>
-            <h3>Digital Innovation</h3>
-            <p>Designing seamless digital experiences that inspire action.</p>
-            <button class="ep-play" aria-label="Play episode 2: Digital Innovation">
-              <svg width="14" height="16" viewBox="0 0 12 14" fill="currentColor"><path d="M0 0 L12 7 L0 14 Z"/></svg>
-            </button>
-          </div>
-        </article>
-
-        <article class="episode-card reveal">
-          <div class="episode-art-wrap"><svg class="episode-art" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Episode 3 artwork: a glowing lightbulb">
-            <defs>
-              <linearGradient id="art3" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#181F4B"/><stop offset="1" stop-color="#0C1128"/>
-              </linearGradient>
-              <radialGradient id="glow3" cx="0.5" cy="0.42" r="0.5">
-                <stop offset="0" stop-color="rgba(244,192,105,0.35)"/><stop offset="1" stop-color="rgba(244,192,105,0)"/>
-              </radialGradient>
-            </defs>
-            <rect width="320" height="200" fill="url(#art3)"/>
-            <rect width="320" height="200" fill="url(#glow3)"/>
-            <g stroke="#F4C069" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M160 44 C140 44 128 58 128 74 C128 86 136 92 141 100 C144 105 145 110 145 116 H175 C175 110 176 105 179 100 C184 92 192 86 192 74 C192 58 180 44 160 44 Z"/>
-              <path d="M148 126 H172 M151 136 H169"/>
-            </g>
-            <g stroke="rgba(159,196,232,0.6)" stroke-width="1.6" stroke-linecap="round">
-              <path d="M160 24 V32 M120 34 L126 41 M200 34 L194 41 M106 74 H114 M206 74 H214"/>
-            </g>
-          </svg></div>
-          <div class="episode-body">
-            <span class="ep-eyebrow">EPISODE 03</span>
-            <h3>Creative Impact</h3>
-            <p>Transforming ideas into designs that leave a lasting impression.</p>
-            <button class="ep-play" aria-label="Play episode 3: Creative Impact">
-              <svg width="14" height="16" viewBox="0 0 12 14" fill="currentColor"><path d="M0 0 L12 7 L0 14 Z"/></svg>
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <div class="episodes-cta reveal">
-        <a class="btn btn-gold" href="/episodes">View All Episodes</a>
-      </div>
-    </div>
+  <!-- ============ GUEST LOGOS ============ -->
+  <section class="x-logos" aria-label="Guests have joined from">
+    <p class="x-mono" id="xLogosLabel">In conversation with leaders from</p>
+    <div class="x-marq" id="xMarq" aria-hidden="true"></div>
   </section>
 
-  <!-- ============ PRESS & MEDIA KIT ============ -->
-  <section class="band presskit" id="press-kit">
-    <div class="container">
-      <div class="pk-card reveal">
-        <div>
-          <span class="pk-eyebrow">Press &amp; media</span>
-          <h2>The CX Algorithm press kit</h2>
-          <p>Everything journalists, event organisers and partners need in one PDF: the show, the host, audience numbers, past guests and brand assets.</p>
-          <ul class="pk-list"><li>Host bio &amp; headshot</li><li>Show facts &amp; audience</li><li>Guest line-up</li><li>Logos &amp; brand</li></ul>
-          <div class="pk-actions">
-            <a class="btn btn-gold" href="/press-kit" target="_blank" rel="noopener">Download press kit (PDF)</a>
-            <a class="btn btn-outline" href="/contact#press">Media enquiries</a>
-          </div>
-        </div>
-        <a class="pk-cover" href="/press-kit" target="_blank" rel="noopener" aria-label="Open the press kit PDF">
-          <img src="/assets/press-kit-cover.jpg" alt="Cover of The CX Algorithm Podcast press kit" width="560" height="793" loading="lazy" />
+  <!-- ============ LATEST EPISODE ============ -->
+  <section class="x-now" id="episodes">
+    <div class="x-wrap">
+      <div class="x-now-card">
+        <a class="x-shot" id="xShot" href="/episodes" aria-label="Watch the latest episode">
+          <img id="xShotImg" src="/assets/logo.png" alt="" />
+          <i class="x-corner tl" aria-hidden="true"></i><i class="x-corner tr" aria-hidden="true"></i><i class="x-corner bl" aria-hidden="true"></i><i class="x-corner br" aria-hidden="true"></i>
+          <span class="x-shot-play"><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="#0C1128"/></svg></i><span id="xShotLen">PLAY</span></span>
         </a>
+        <div class="x-now-info">
+          <div class="x-now-top"><span style="color:#E9A33D" id="xNowLabel">Now showing</span><a href="/episodes" style="letter-spacing:.16em">All episodes →</a></div>
+          <h2 class="x-now-title"><span class="t" id="xNowT">Latest episode</span><span class="s" id="xNowS"></span></h2>
+          <div class="x-guestline" id="xGuestLine"></div>
+          <div>
+            <div class="x-track" id="xTrack" role="group" aria-label="Chapters"></div>
+            <div class="x-chap x-mono" id="xChap"></div>
+          </div>
+          <div class="x-actions" id="xActions"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEASON 1 ============ -->
+  <section class="x-s1" id="season-1">
+    <div class="x-wrap">
+      <div class="x-s1-head">
+        <div class="x-s1n" aria-hidden="true">S1</div>
+        <div class="x-s1-copy">
+          <div class="x-eyebrow" id="xS1Label">Season 1 · The complete collection</div>
+          <h2 class="x-h2">Conversations with the people building <em>better experiences.</em></h2>
+        </div>
+        <div class="x-mono x-hide-sm" style="color:#8E98C2;padding-bottom:6px">Scroll the reel →</div>
+      </div>
+      <div class="x-reel" id="xReel"></div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTES ============ -->
+  <section class="x-quotes" aria-label="Heard on the show">
+    <div class="x-wrap">
+      <div class="x-quote-card">
+        <div class="x-quote-l">
+          <div class="x-eyebrow" style="font-size:11px">Heard on the show</div>
+          <blockquote id="xQuote"></blockquote>
+        </div>
+        <div class="x-quote-r">
+          <div class="x-quote-who" id="xQuoteWho"></div>
+          <div class="x-dots" id="xDots" role="group" aria-label="Choose a quote"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOST ============ -->
+  <section class="x-host" id="host">
+    <div class="x-wrap">
+      <div class="x-host-pic">
+        <img src="/assets/wave/host-portrait.jpg" alt="Dr Eslam Afifi" loading="lazy" />
+        <div class="x-stage x-hide-sm"><img src="/assets/stage/hx-sydney.jpg" alt="Dr Eslam Afifi on stage at HX Forum Sydney" loading="lazy" /><span>HX FORUM SYDNEY</span></div>
+      </div>
+      <div class="x-host-copy">
+        <div class="x-host-name"><div class="x-eyebrow">Your host</div><h2>Dr Eslam Afifi</h2><div class="x-sig" aria-hidden="true">Eslam Afifi</div></div>
+        <p>A customer experience, data and insights leader with over 15 years helping organisations across Australia, Europe and the GCC. He created The CX Algorithm to bring together the innovators, leaders and storytellers who each add something unique to the formula.</p>
+        <blockquote>“The best CX leaders don't chase technology. They fall in love with customer problems <em>— and let the right solution emerge.</em>”</blockquote>
+        <div class="x-creds">
+          <div><b>PhD, Monash University</b><span>CX and marketing strategy using AI and machine learning</span></div>
+          <div><b>Executive MBA, IE Business School</b><span>Blue Torch Award</span></div>
+          <div><b>3× Australian CX Awards</b><span>Customer Data and Insights · CX Transformation (2022, 2023)</span></div>
+        </div>
+        <a class="x-host-more" href="/about">More about the host →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEASON 2 CALL TO ACTION ============ -->
+  <section class="x-join" id="press-kit">
+    <div class="x-wrap">
+      <div class="x-join-l">
+        <div class="x-rec x-mono"><i class="x-dot" aria-hidden="true"></i>Rec · Season 2 in production</div>
+        <h2>The next chair <em>could be yours.</em></h2>
+        <div class="x-join-links"><a href="/contact">Be a guest →</a><a href="/press-kit" target="_blank" rel="noopener">Partner with the show: press kit →</a></div>
+      </div>
+      <div class="x-news">
+        <b>The newsletter</b>
+        <p>Episode notes and the ideas behind them, straight to your inbox.</p>
+        <a id="xNews" href="https://www.linkedin.com/newsletters/the-cx-algorithim-podcast-7413940175195570176/" target="_blank" rel="noopener">Subscribe on LinkedIn</a>
       </div>
     </div>
   </section>
@@ -1229,574 +1287,272 @@
 
 </main>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="/assets/links.js"></script>
 <script src="/assets/platforms.js"></script>
 <script>
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // The hero intro waits for two things: the loader to finish and the content to load
-  let heroGate = 0, heroIntroDone = false;
+/* Season 2 homepage (Dec 2026). Everything below fills itself from /api/content (admin), so a new episode,
+   guest, quote, stat or platform shows here without a code change. The server runs this same script to
+   prerender the page (lib/prerender.js), so it must never throw: every step is guarded. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); };
+  var img = function (src, w) { return window.CXImg ? CXImg(src, w) : src; };
+  var slug = function (s) { return window.CXLinks ? CXLinks.slugify(s) : String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); };
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+  // Markdown-lite used by the admin: *word* = emphasis
+  var md = function (s, tag) { return esc(s).replace(/\*([^*]+)\*/g, '<' + tag + '>$1</' + tag + '>'); };
+  var plain = function (s) { return String(s || '').replace(/\*/g, ''); };
+  var num = function (ep) { var m = String((ep && ep.eyebrow) || '').match(/\d+/); return m ? m[0].padStart(2, '0') : ''; };
+  var mins = function (ep) { var m = String((ep && ep.duration) || '').match(/\d+/); return m ? +m[0] : 0; };
+  var split = function (t) { t = String(t || ''); var i = t.indexOf(' — '); return i > 0 ? [t.slice(0, i), t.slice(i + 3)] : [t, '']; };
+  // Hand-framed soundwave portraits (assets/wave/<name>.jpg, built by scripts/wave/norm.py). A guest without one uses the admin photo.
+  var WAVE_FILES = { 'prof-kiron-ravindran': 1, 'david-carro': 1, 'ana-herranz': 1, 'kate-couling': 1, 'mohamed-soliman': 1, 'oleksandr-sasha-zablotskyi': 1, 'alexei-krasnov': 1, 'dr-jacqueline-baker': 1, 'jonathan-rabiei': 1, 'linda-trusler': 1, 'jeyhun-baloghlanov': 1, 'dr-eslam-afifi': 1 };
+  var portrait = function (name, fallback) { var s = slug(name); return WAVE_FILES[s] ? '/assets/wave/' + s + '.jpg' : fallback; };
+  var TINT = ['#2F9BFF', '#3A92FF', '#5287FF', '#6E7EF2', '#8C78DA', '#B98BB4', '#D9955F', '#E9A043', '#EE9338', '#F18631', '#F07A2B', '#EB6F26'];
+  var HEIGHTS = [64, 76, 86, 70, 92, 80, 90, 74, 84, 68, 80, 72];
 
-  // Visibility is always owned by CSS transitions (robust even when rAF is throttled).
-  // The hero cascade plays via transition-delays the moment .in lands.
-  let ioDelivered = false;
-  const observer = new IntersectionObserver((entries) => {
-    ioDelivered = true;
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('in'), (i % 4) * 90);
-        observer.unobserve(entry.target);
-      }
+  var state = { eps: [], wave: [], sp: 0, quotes: [], q: 0 };
+  var timers = [];
+
+  /* ---------- hero copy ---------- */
+  function renderHero(c) {
+    var h = c.hero || {};
+    var legacy = /where\s*\*?creativity|meets\s*\*?innovation|^explore how the world's leading brands/i;
+    if (h.headlineLine1 && h.headlineLine2 && !legacy.test(h.headlineLine1 + ' ' + h.headlineLine2)) {
+      $('xH1a').textContent = plain(h.headlineLine1);
+      $('xH1b').textContent = plain(h.headlineLine2);
+    }
+    if (h.lede && !legacy.test(h.lede)) $('xLede').innerHTML = md(h.lede, 'strong');
+  }
+
+  function renderStats(c, eps) {
+    var list = ((c.hero && c.hero.stats) || []).filter(function (s) { return s && s.value; });
+    var out = [];
+    list.forEach(function (s, i) {
+      out.push(s);
+      if (i === 0 && eps.length) out.push({ value: String(eps.length), label: 'Episodes' });
     });
-  }, { threshold: 0.12 });
-  let revealsStarted = false;
-  function startReveals() {
-    if (revealsStarted) return;
-    revealsStarted = true;
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    // Safety nets: never leave content hidden if IntersectionObserver delivery
-    // is delayed or suppressed (embedded webviews, prerendering).
-    setTimeout(() => {
-      document.querySelectorAll('.reveal:not(.in)').forEach(el => {
-        if (el.getBoundingClientRect().top < window.innerHeight * 1.2) el.classList.add('in');
-      });
-    }, 900);
-    setTimeout(() => {
-      if (!ioDelivered) document.querySelectorAll('.reveal:not(.in)').forEach(el => el.classList.add('in'));
-    }, 4000);
-    heroReady();
-    setTimeout(heroIntro, 3000); // if the content is slow, play the intro anyway
+    if (!list.length && eps.length) out.push({ value: String(eps.length), label: 'Episodes' });
+    $('xStats').innerHTML = out.map(function (s) { return '<div class="x-stat"><b>' + esc(s.value) + '</b><span>' + esc(s.label) + '</span></div>'; }).join('');
   }
 
-  // Start the entrance reveals once the shared loading screen (assets/loader.js) fades
-  if (window.__cxLoaderDone || !document.getElementById('loading-screen')) startReveals();
-  else window.addEventListener('cx-loader-done', startReveals);
-
-  // GSAP adds progressive scroll-scrub polish only; if it can't run, the page is fully usable.
-  function initScrubs() {
-    if (!(window.gsap && window.ScrollTrigger) || prefersReduced) return;
-    gsap.registerPlugin(ScrollTrigger);
-    ScrollTrigger.getAll().forEach(t => t.kill());
-
-    // Episode artwork: grows and brightens as it enters the viewport
-    gsap.utils.toArray('.episode-art-wrap').forEach((wrap) => {
-      gsap.fromTo(wrap,
-        { scale: 0.97, opacity: 0.82 },
-        { scale: 1, opacity: 1, ease: 'none',
-          scrollTrigger: { trigger: wrap, start: 'top 96%', end: 'top 55%', scrub: true } }
-      );
-    });
-  }
-  initScrubs();
-
-  /* ============ HERO SIGNAL: the logo's soundwave bent into a circle, pulsing like speech ============ */
-  (function () {
-    const cv = document.getElementById('signal');
-    const ctx = cv && cv.getContext('2d');
-    if (!ctx) return;
-    let S = 0, R = 0, dpr = 1;
-
-    // Colour by angle, like the logo: blue bars on the left, white at the top, orange on the right
-    const N = 132, HALF = N / 2;
-    const STOPS = [[-1, [79, 150, 222]], [-0.45, [111, 168, 220]], [0, [236, 240, 248]], [0.45, [240, 166, 60]], [1, [232, 105, 43]]];
-    const mix = x => {
-      for (let i = 1; i < STOPS.length; i++) {
-        if (x <= STOPS[i][0]) {
-          const [x0, c0] = STOPS[i - 1], [x1, c1] = STOPS[i];
-          const t = (x - x0) / (x1 - x0);
-          return c0.map((v, k) => Math.round(v + (c1[k] - v) * t)).join(',');
-        }
-      }
-      return STOPS[STOPS.length - 1][1].join(',');
-    };
-    const bars = Array.from({ length: N }, (_, i) => {
-      const th = (i / N) * Math.PI * 2;
-      const k = i <= HALF ? i : N - i; // mirrored, so the shape is symmetric like the logo
-      return { s: Math.sin(th), c: -Math.cos(th), k, u: k / HALF, rgb: mix(Math.sin(th)) };
-    });
-    const profile = u => 0.42 + 0.58 * Math.pow(1 - u, 1.25); // tallest at the top, like the logo's centre bar
-    const shape = new Float32Array(HALF + 1), shapeT = new Float32Array(HALF + 1);
-    for (let k = 0; k <= HALF; k++) shape[k] = shapeT[k] = profile(k / HALF) * (0.55 + 0.45 * Math.random());
-
-    // A simple speech envelope: syllable bursts inside phrases, with short pauses between phrases
-    let env = 0.6, envT = 0.6, nextSyl = 0, phraseEnd = 2.5, pauseEnd = 0, prog = 0.32, lastRipple = 0;
-    const ripples = [];
-    function syllable(a, t) {
-      for (let k = 0; k <= HALF; k++) shapeT[k] = profile(k / HALF) * (0.45 + 0.55 * Math.random());
-      if (a > 0.86 && t - lastRipple > 0.55) { ripples.push({ t0: t, c: ripples.length % 2 ? '111,168,220' : '240,166,60' }); lastRipple = t; }
-    }
-    function step(t, dt) {
-      if (t < pauseEnd) envT = 0.1;
-      else if (t > phraseEnd) { pauseEnd = t + 0.25 + Math.random() * 0.6; phraseEnd = pauseEnd + 1.8 + Math.random() * 2.6; }
-      else if (t > nextSyl) { envT = 0.55 + Math.random() * 0.45; nextSyl = t + 0.1 + Math.random() * 0.17; syllable(envT, t); }
-      env += (envT - env) * (1 - Math.exp(-dt * (envT > env ? 26 : 7)));
-      if (t >= pauseEnd) envT += (0.24 - envT) * (1 - Math.exp(-dt * 6));
-      for (let k = 0; k <= HALF; k++) shape[k] += (shapeT[k] - shape[k]) * (1 - Math.exp(-dt * 14));
-      prog = (prog + dt / 240) % 1;
-    }
-
-    const ring = r => { ctx.beginPath(); ctx.arc(R, R, r, 0, Math.PI * 2); ctx.stroke(); };
-    const fill = document.getElementById('heroTrackFill');
-    let last = performance.now();
-
-    function draw(now) {
-      const t = now / 1000;
-      const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
-      last = now;
-      if (!prefersReduced) step(t, dt);
-      if (!S) return;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.clearRect(0, 0, S, S);
-
-      const glow = ctx.createRadialGradient(R, R, R * 0.2, R, R, R * 0.98);
-      glow.addColorStop(0, `rgba(240,166,60,${0.10 + 0.22 * env})`);
-      glow.addColorStop(0.55, `rgba(111,168,220,${0.05 + 0.08 * env})`);
-      glow.addColorStop(1, 'rgba(12,17,40,0)');
-      ctx.fillStyle = glow;
-      ctx.fillRect(0, 0, S, S);
-
-      ctx.lineWidth = 1;
-      ctx.strokeStyle = 'rgba(150,180,220,0.10)';
-      ring(R * 0.80);
-      ring(R * 0.62);
-
-      ctx.save();
-      ctx.setLineDash([1.5, 9]);
-      ctx.lineDashOffset = -t * 10;
-      ctx.lineCap = 'round';
-      ctx.lineWidth = 2;
-      ctx.strokeStyle = 'rgba(240,166,60,0.42)';
-      ring(R * 0.90);
-      ctx.restore();
-
-      for (let i = ripples.length - 1; i >= 0; i--) {
-        const p = (t - ripples[i].t0) / 1.7;
-        if (p >= 1 || p < 0) { ripples.splice(i, 1); continue; }
-        ctx.strokeStyle = `rgba(${ripples[i].c},${0.32 * (1 - p) * (1 - p)})`;
-        ctx.lineWidth = 1.6;
-        ring(R * (0.56 + 0.32 * (1 - Math.pow(1 - p, 3))));
-      }
-
-      const b0 = R * 0.42, bmax = R * 0.33, minL = R * 0.03, w = Math.max(2, S / 170);
-      ctx.lineCap = 'round';
-      for (const b of bars) {
-        const amb = 0.08 * (0.5 + 0.5 * Math.sin(b.u * 9 + t * 2.2));
-        const v = Math.min(1, env * shape[b.k] * 1.35 + amb * env + 0.02);
-        const L = minL + bmax * v;
-        const x0 = R + b.s * b0, y0 = R + b.c * b0, x1 = R + b.s * (b0 + L), y1 = R + b.c * (b0 + L);
-        ctx.strokeStyle = `rgba(${b.rgb},0.16)`;
-        ctx.lineWidth = w * 3.2;
-        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
-        ctx.strokeStyle = `rgba(${b.rgb},${0.55 + 0.45 * v})`;
-        ctx.lineWidth = w;
-        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
-      }
-
-      // Episode progress ring around the host, mirrored by the bar on the latest-episode card
-      ctx.lineWidth = Math.max(2, S / 220);
-      ctx.strokeStyle = 'rgba(255,255,255,0.10)';
-      ring(R * 0.37);
-      const ag = ctx.createLinearGradient(0, 0, S, S);
-      ag.addColorStop(0, '#6FA8DC');
-      ag.addColorStop(1, '#F4C069');
-      ctx.strokeStyle = ag;
-      ctx.beginPath();
-      ctx.arc(R, R, R * 0.37, -Math.PI / 2, -Math.PI / 2 + prog * Math.PI * 2);
-      ctx.stroke();
-      if (fill) fill.style.transform = `scaleX(${prog.toFixed(4)})`;
-    }
-
-    let raf = 0, onScreen = true;
-    const loop = now => { draw(now); raf = requestAnimationFrame(loop); };
-    const start = () => {
-      cancelAnimationFrame(raf);
-      if (prefersReduced || !onScreen || document.hidden) return;
-      last = performance.now();
-      raf = requestAnimationFrame(loop);
-    };
-    function fit() {
-      const r = cv.getBoundingClientRect();
-      S = r.width; R = S / 2;
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      cv.width = Math.max(1, Math.round(S * dpr));
-      cv.height = Math.max(1, Math.round(S * dpr));
-      draw(performance.now());
-    }
-    fit();
-    new ResizeObserver(fit).observe(cv);
-    // Only animate while the hero is on screen and the tab is visible
-    new IntersectionObserver(entries => {
-      onScreen = entries[0].isIntersecting;
-      if (onScreen) start(); else cancelAnimationFrame(raf);
-    }, { threshold: 0.02 }).observe(cv);
-    document.addEventListener('visibilitychange', start);
-    start();
-  })();
-
-  /* Hero intro: once the loader is gone and the content has arrived, "decoded"
-     resolves out of signal noise and the key numbers count up. Runs once. */
-  function heroReady() { heroGate += 1; if (heroGate === 2) setTimeout(heroIntro, 250); }
-  function heroIntro() {
-    if (heroIntroDone || prefersReduced) return;
-    heroIntroDone = true;
-    const dec = document.querySelector('#heroHeadline .decode');
-    const finalEl = dec && dec.querySelector('.final');
-    const sc = dec && dec.querySelector('.scramble');
-    if (finalEl && sc) {
-      const word = finalEl.textContent;
-      const glyphs = '01<>/{}[]#%+=*';
-      let f = 0;
-      dec.classList.add('running');
-      const iv = setInterval(() => {
-        f++;
-        let out = '';
-        for (let i = 0; i < word.length; i++) out += (f > 6 + i * 3 || word[i] === ' ') ? word[i] : glyphs[(Math.random() * glyphs.length) | 0];
-        sc.textContent = out;
-        if (f > 6 + word.length * 3) { clearInterval(iv); dec.classList.remove('running'); sc.textContent = ''; }
-      }, 45);
-    }
-    document.querySelectorAll('#heroStats [data-count]').forEach((el, n) => {
-      const raw = el.dataset.count;
-      const end = parseFloat(raw);
-      const places = (raw.split('.')[1] || '').length;
-      const t0 = performance.now() + n * 120;
-      const tick = now => {
-        const p = Math.max(0, Math.min(1, (now - t0) / 1500));
-        el.textContent = (end * (1 - Math.pow(2, -10 * p))).toFixed(places);
-        if (p < 1) requestAnimationFrame(tick); else el.textContent = raw;
-      };
-      requestAnimationFrame(tick);
-    });
-  }
-
-  /* ============ CMS HYDRATION (content.json, edited via /admin) ============ */
-  const defaultArts = Array.from(document.querySelectorAll('.episode-art')).map(s => s.cloneNode(true));
-
-  const esc = s => { const d = document.createElement('div'); d.textContent = String(s); return d.innerHTML; };
-
-  // *asterisks* in admin text mark highlighted words
-  const marked = (text, tag) => esc(String(text).trim()).replace(/\*([^*]+)\*/g, `<${tag}>$1</${tag}>`);
-
-  function renderHeadline(line1, line2) {
-    const h = document.getElementById('heroHeadline');
-    h.innerHTML = `<span class="l">${marked(line1, 'em')}</span> <span class="l">${marked(line2, 'em')}</span>`;
-    // The last gold word is the one that "decodes" in on load
-    const ems = h.querySelectorAll('em');
-    const last = ems[ems.length - 1];
-    if (last) {
-      last.className = 'decode';
-      last.innerHTML = `<span class="final">${last.innerHTML}</span><span class="scramble" aria-hidden="true"></span>`;
-    }
-  }
-
-  function renderLede(text) {
-    document.getElementById('heroLede').innerHTML = marked(text, 'strong');
-  }
-
-  // Key numbers: "40K+" counts up to 40 and keeps "K+" in gold. An explicitly empty list hides the row.
-  function renderStats(stats) {
-    if (!Array.isArray(stats)) return;
-    const box = document.getElementById('heroStats');
-    const list = stats.filter(s => s && String(s.value || '').trim()).slice(0, 4);
-    box.hidden = !list.length;
-    if (!list.length) return;
-    box.style.setProperty('--n', list.length);
-    box.innerHTML = list.map(s => {
-      const value = String(s.value).trim();
-      const m = value.match(/^(\d+(?:\.\d+)?)(.*)$/);
-      const num = m ? `<span data-count="${esc(m[1])}">${esc(m[1])}</span>${m[2] ? `<i>${esc(m[2])}</i>` : ''}` : esc(value);
-      return `<div class="hstat"><b>${num}</b><small>${esc(s.label || '')}</small></div>`;
+  function renderPlatforms(c) {
+    if (!window.CXPlatforms) return;
+    var list = CXPlatforms.resolve(c);
+    var top = list.filter(function (p) { return /spotify|apple|youtube|amazon|pocketcasts/.test(p.key); });
+    $('xListen').innerHTML = '<small>Listen on</small>' + top.map(function (p) {
+      return '<a class="x-plat" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">' + CXPlatforms.icon(p, 26) + '<span>' + esc(p.name) + '</span></a>';
+    }).join('');
+    $('xListen').hidden = !top.length;
+    var foot = $('footerPlatforms');
+    if (foot) foot.innerHTML = list.map(function (p) {
+      return '<a class="platform" href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Listen on ' + esc(p.name) + '">' + CXPlatforms.icon(p, 28) + '<span>' + esc(p.name) + '</span></a>';
     }).join('');
   }
 
-  // The card under the signal always shows the newest episode (the last one in the admin list)
-  function renderLatest(eps) {
-    const list = eps.map((e, i) => ({ e, i })).filter(x => x.e && x.e.title);
-    if (!list.length) return;
-    const { e, i } = list[list.length - 1];
-    const href = window.CXLinks ? CXLinks.episodeUrl(eps, i) : '/episodes';
-    document.getElementById('heroNow').href = href;
-    document.getElementById('heroPlay').href = href;
-    const num = String(e.eyebrow || '').match(/\d+/);
-    document.getElementById('heroNowLabel').textContent = 'Latest episode' + (num ? ' · EP ' + num[0].padStart(2, '0') : '');
-    document.getElementById('heroNowTitle').textContent = e.title;
-    document.getElementById('heroNowGuest').textContent = e.guest ? 'with ' + e.guest + (e.role ? ', ' + e.role : '') : 'Hosted by Dr Eslam Afifi';
-    const img = document.getElementById('heroNowImg');
-    CXImg.set(img, e.image || '/assets/logo.png', 72);
+  /* ---------- the soundwave of guests ---------- */
+  function renderWave(c, eps) {
+    var guests = ((c.guests && c.guests.items) || []).filter(function (g) { return g && g.name; });
+    var byNum = {};
+    eps.forEach(function (e, i) { byNum[num(e)] = i; });
+    var items = guests.map(function (g) {
+      var n = (String(g.episodeLabel || '').match(/\d+/) || [''])[0].padStart(2, '0');
+      return { name: g.name, sub: g.company || '', label: n ? 'EP' + n : 'GUEST', n: +n || 99, photo: portrait(g.name, g.photo), epIdx: byNum[n] };
+    }).sort(function (a, b) { return a.n - b.n; });
+    var host = c.host || {};
+    var hostItem = { name: 'Dr Eslam Afifi', sub: 'Your host', label: 'HOST', photo: portrait('Dr Eslam Afifi', host.photo || '/assets/dr-eslam-afifi.png'), host: true };
+    items.splice(Math.min(5, items.length), 0, hostItem);
+    state.wave = items;
+    var last = 0;
+    items.forEach(function (it, i) { if (!it.host) last = i; });
+    state.sp = last;
+    $('xWave').innerHTML = items.map(function (it, i) {
+      var tint = TINT[i % TINT.length];
+      return '<button type="button" class="x-bar' + (it.host ? ' host' : '') + '" data-i="' + i + '" aria-label="' + esc(it.name + (it.sub ? ', ' + it.sub : '')) + '" style="height:' + HEIGHTS[i % HEIGHTS.length] + '%;--x-tint:' + tint + ';background:linear-gradient(180deg,' + tint + '33,' + tint + '0d);animation-delay:-' + ((i * 0.6) % 4.8).toFixed(1) + 's">' +
+        '<img src="' + esc(img(it.photo, 384)) + '" alt="" loading="' + (i === last ? 'eager' : 'lazy') + '" />' +
+        '<span class="x-shade"></span><span class="x-cap"><span>' + esc(it.label) + '</span><b>' + esc(it.name) + '</b></span></button>';
+    }).join('');
+    setSpeaker(state.sp);
   }
 
-  // Listen-on icons (hero) and the footer platform list follow admin → Links (assets/platforms.js)
-  function renderPlatforms(content) {
-    if (!window.CXPlatforms) return;
-    const list = CXPlatforms.resolve(content);
-    const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-    const hero = document.getElementById('heroListen');
-    if (hero) {
-      hero.innerHTML = '<small>Listen on</small>' + list.map(p =>
-        `<a class="plat" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on ${esc(p.name)}" title="${esc(p.name)}">${CXPlatforms.icon(p)}</a>`).join('');
-      hero.hidden = !list.length;
-    }
-    const foot = document.getElementById('footerPlatforms');
-    if (foot) foot.innerHTML = list.map(p =>
-      `<a class="platform" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="Listen on ${esc(p.name)}">${CXPlatforms.icon(p, 28)}<span>${esc(p.name)}</span></a>`).join('');
+  function setSpeaker(i) {
+    var it = state.wave[i];
+    if (!it) return;
+    state.sp = i;
+    var bars = $('xWave').querySelectorAll('.x-bar');
+    for (var k = 0; k < bars.length; k++) bars[k].classList.toggle('on', k === i);
+    $('xSpeaking').textContent = [it.label === 'HOST' ? 'Host' : it.label, it.name, it.sub].filter(Boolean).join(' · ');
   }
-  renderPlatforms(null);
 
-  // Logo files arrive with wildly different margins baked in, which makes some
-  // marks look tiny inside their tile. Trim the uniform background border off
-  // each raster logo (transparent or solid — sampled from the corners) so every
-  // brand fills its tile equally. Falls back to the original on any failure.
-  // Resolves to the trimmed image (a data URL), or null when the original should stay.
-  const trimmedLogos = {};
-  function trimLogo(src) {
-    if (/\.svg(\?|$)/i.test(src)) return Promise.resolve(null); // vectors are already tightly cropped
-    if (!trimmedLogos[src]) trimmedLogos[src] = new Promise(resolve => trimInto(src, resolve));
-    return trimmedLogos[src];
-  }
-  function trimInto(src, resolve) {
-    const probe = new Image();
-    probe.crossOrigin = 'anonymous';
-    probe.onload = () => {
-      try {
-        const w0 = probe.naturalWidth, h0 = probe.naturalHeight;
-        if (!w0 || !h0 || w0 * h0 > 16e6) throw 0;
-        // Work on a copy at most 640px across: the same crop for a fraction of the work
-        // (scanning a 2,700px logo pixel by pixel froze the page for ~0.4 s on phones)
-        const k = Math.min(1, 640 / Math.max(w0, h0));
-        const w = Math.max(1, Math.round(w0 * k)), h = Math.max(1, Math.round(h0 * k));
-        const cv = document.createElement('canvas');
-        cv.width = w; cv.height = h;
-        const cx = cv.getContext('2d', { willReadFrequently: true });
-        cx.drawImage(probe, 0, 0, w, h);
-        const d = cx.getImageData(0, 0, w, h).data;
-        const px = (x, y) => { const i = (y * w + x) * 4; return [d[i], d[i+1], d[i+2], d[i+3]]; };
-        // Background = what the corners agree on (white, transparent, navy…)
-        const corners = [px(0,0), px(w-1,0), px(0,h-1), px(w-1,h-1)];
-        const bg = corners[0].map((_, c) => corners.reduce((s, p) => s + p[c], 0) / 4);
-        const isContent = (x, y) => {
-          const p = px(x, y);
-          if (bg[3] < 40) return p[3] > 40; // transparent bg: content = visible pixels
-          if (p[3] < 40) return false;
-          return Math.abs(p[0]-bg[0]) + Math.abs(p[1]-bg[1]) + Math.abs(p[2]-bg[2]) > 90;
-        };
-        let top = h, left = w, right = -1, bottom = -1;
-        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-          if (isContent(x, y)) {
-            if (x < left) left = x; if (x > right) right = x;
-            if (y < top) top = y; if (y > bottom) bottom = y;
-          }
-        }
-        if (right - left < 8 || bottom - top < 8) throw 0;
-        const pad = Math.round(Math.max(right - left, bottom - top) * 0.05);
-        left = Math.max(0, left - pad); top = Math.max(0, top - pad);
-        right = Math.min(w - 1, right + pad); bottom = Math.min(h - 1, bottom + pad);
-        const cw = right - left + 1, ch = bottom - top + 1;
-        if (cw * ch > w * h * 0.85) { resolve(null); return; } // margins already tight
-        const out = document.createElement('canvas');
-        out.width = cw; out.height = ch;
-        out.getContext('2d').drawImage(cv, left, top, cw, ch, 0, 0, cw, ch);
-        resolve(out.toDataURL('image/png'));
-      } catch (e) { resolve(null); }
+  function wireWave() {
+    var box = $('xWave');
+    var hold = false;
+    var pick = function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest('.x-bar') : null;
+      if (b) setSpeaker(+b.getAttribute('data-i'));
     };
-    probe.onerror = () => resolve(null);
-    probe.src = src;
-  }
-
-  let marqueeItems = null, marqueeWidth = 0;
-  function renderMarquee(label, items) {
-    if (label) document.getElementById('marqueeLabel').textContent = label;
-    if (!Array.isArray(items) || !items.length) return;
-    marqueeItems = items;
-    // Items may be strings (name only) or {name, logo} objects; every company gets
-    // the same white tile, with its logo or, if it has none yet, its name.
-    const one = item => {
-      const name = typeof item === 'string' ? item : (item.name || '');
-      const logo = typeof item === 'object' && item.logo;
-      return logo
-        ? `<span class="logo-tile"><img src="${esc(logo)}" alt="${esc(name)}" decoding="async" draggable="false" /></span>`
-        : `<span class="logo-tile is-text">${esc(name)}</span>`;
-    };
-    const track = document.getElementById('marqueeTrack');
-    const strip = track.parentElement;
-    track.classList.add('is-loading');
-    // One set has to be wider than the strip or a gap opens mid-loop; repeat the companies
-    // only as often as that needs (a long track is what makes phones drop tiles mid-scroll)
-    const base = items.map(one).join('');
-    marqueeWidth = strip.clientWidth || window.innerWidth;
-    let reps = 1;
-    track.innerHTML = base;
-    while (track.scrollWidth < marqueeWidth + 200 && reps < 8) track.innerHTML = base.repeat(++reps);
-    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
-    const setWidth = track.scrollWidth + gap;
-    track.innerHTML = base.repeat(reps) + base.repeat(reps);
-    track.style.animationDuration = Math.max(18, setWidth / 42).toFixed(1) + 's'; // same pace on every screen
-    startLogoStepper(track, items.length * reps);
-    // Trim every logo first, then show the strip, so nothing changes size while it moves
-    const imgs = [...track.querySelectorAll('img')];
-    const srcs = [...new Set(imgs.map(img => img.getAttribute('src')))];
-    const trims = srcs.map(src => trimLogo(src).then(url => {
-      if (url) imgs.forEach(img => { if (img.getAttribute('src') === src) img.src = url; });
-    }));
-    Promise.race([Promise.all(trims), new Promise(r => setTimeout(r, 1800))])
-      .then(() => track.classList.remove('is-loading'));
-  }
-  // Tablets and phones: instead of a continuous scroll, slide one logo at a time and rest,
-  // so whole logos sit in the strip (the CSS sizes the tiles to fill it exactly)
-  const stepMedia = matchMedia('(max-width: 960px)');
-  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let stepTimer = 0, dockOnScreen = true;
-  function startLogoStepper(track, setCount) {
-    clearInterval(stepTimer);
-    track.style.transition = '';
-    track.style.transform = '';
-    if (!stepMedia.matches || reduceMotion.matches) return;
-    let step = 0;
-    stepTimer = setInterval(() => {
-      if (document.hidden || !dockOnScreen) return;
-      const tile = track.querySelector('.logo-tile');
-      if (!tile) return;
-      const unit = tile.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).columnGap) || 0);
-      step++;
-      track.style.transition = 'transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease';
-      track.style.transform = `translate3d(${(-step * unit).toFixed(2)}px, 0, 0)`;
-      if (step >= setCount) {
-        // the second set starts exactly like the first: jump back without anyone seeing it
-        setTimeout(() => { track.style.transition = 'none'; track.style.transform = 'translate3d(0, 0, 0)'; step = 0; }, 850);
-      }
-    }, 2600);
-  }
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => { dockOnScreen = e.isIntersecting; }).observe(document.querySelector('.hero-dock'));
-  }
-
-  let marqueeResize = 0;
-  window.addEventListener('resize', () => {
-    clearTimeout(marqueeResize);
-    marqueeResize = setTimeout(() => {
-      const w = document.getElementById('marqueeTrack').parentElement.clientWidth;
-      if (marqueeItems && Math.abs(w - marqueeWidth) > 60) renderMarquee(null, marqueeItems);
-    }, 250);
-  });
-
-  function renderEpisodes(eps) {
-    const grid = document.getElementById('episodesGrid');
-    grid.innerHTML = '';
-    const cards = [];
-    // Admin-picked episodes (homeFeatured) lead the grid; the rest sit behind
-    // "Load more". With nothing picked, the first three lead as before.
-    const all = eps.map((ep, idx) => ({ ep, idx }));
-    const picked = all.filter(x => x.ep.homeFeatured);
-    const ordered = picked.length ? picked.concat(all.filter(x => !x.ep.homeFeatured)) : all;
-    const initialCount = picked.length || EP_INITIAL;
-    ordered.forEach(({ ep, idx: i }) => {
-      const card = document.createElement('article');
-      card.className = 'episode-card reveal in';
-      const wrap = document.createElement('div');
-      wrap.className = 'episode-art-wrap';
-      if (ep.image) {
-        const img = document.createElement('img');
-        img.className = 'episode-art';
-        img.src = CXImg(ep.image, 360);
-        img.alt = '';
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        wrap.appendChild(img);
-      } else if (defaultArts.length) {
-        wrap.appendChild(defaultArts[i % defaultArts.length].cloneNode(true));
-      }
-      const body = document.createElement('div');
-      body.className = 'episode-body';
-      body.innerHTML =
-        `<span class="ep-eyebrow">${esc(ep.eyebrow || ('EPISODE ' + String(i + 1).padStart(2, '0')))}</span>` +
-        `<h3>${esc(ep.title || '')}</h3>` +
-        `<p>${esc(/^(Crafting identities that stand out|Designing seamless digital experiences|Transforming ideas into designs)/i.test(ep.description || '') ? '' : (ep.description || ''))}</p>` +
-        `<a class="ep-play" href="${window.CXLinks ? CXLinks.episodeUrl(eps, i) : '/episodes'}" aria-label="Play episode: ${esc(ep.title || '')}">` +
-        `<svg width="14" height="16" viewBox="0 0 12 14" fill="currentColor"><path d="M0 0 L12 7 L0 14 Z"/></svg></a>`;
-      card.appendChild(wrap);
-      card.appendChild(body);
-      grid.appendChild(card);
-      cards.push(card);
+    box.addEventListener('mouseover', function (ev) { hold = true; pick(ev); });
+    box.addEventListener('focusin', function (ev) { hold = true; pick(ev); });
+    box.addEventListener('mouseleave', function () { hold = false; });
+    box.addEventListener('focusout', function () { hold = false; });
+    box.addEventListener('click', function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest('.x-bar') : null;
+      if (!b) return;
+      var it = state.wave[+b.getAttribute('data-i')];
+      if (!b.classList.contains('on')) { setSpeaker(+b.getAttribute('data-i')); return; }
+      // Second tap on the open portrait: that guest's episode (or the host page)
+      if (it.host) location.href = '/about';
+      else if (it.epIdx != null && window.CXLinks) location.href = CXLinks.episodeUrl(state.eps, it.epIdx);
     });
-    setupLoadMore(cards, initialCount);
+    if (!reduce) timers.push(setInterval(function () { if (!hold && state.wave.length) setSpeaker((state.sp + 1) % state.wave.length); }, 2800));
   }
 
-  // Home page shows the picked (or first few) episodes; the rest reveal on demand.
-  const EP_INITIAL = 3, EP_STEP = 3;
-  function setupLoadMore(cards, initial) {
-    const cta = document.querySelector('.episodes-cta');
-    const old = document.getElementById('loadMoreEps');
-    if (old) old.remove();
-    if (!cta || cards.length <= initial) return;
-    let shown = initial;
-    const apply = () => cards.forEach((c, i) => { c.style.display = i < shown ? '' : 'none'; });
-    apply();
-    const btn = document.createElement('button');
-    btn.id = 'loadMoreEps';
-    btn.type = 'button';
-    btn.className = 'btn btn-outline';
-    btn.textContent = 'Load more episodes';
-    btn.addEventListener('click', () => {
-      shown = Math.min(shown + EP_STEP, cards.length);
-      apply();
-      if (shown >= cards.length) btn.style.display = 'none';
-    });
-    cta.style.gap = '1rem';
-    cta.style.flexWrap = 'wrap';
-    cta.insertBefore(btn, cta.firstChild);
+  /* ---------- guest logos ---------- */
+  function renderLogos(c) {
+    var m = c.marquee || {};
+    if (m.label) $('xLogosLabel').textContent = m.label;
+    var items = (m.items || []).filter(function (x) { return x && x.logo; });
+    if (!items.length) return;
+    var one = items.map(function (x) { return '<span class="x-chip"><img src="' + esc(img(x.logo, 256)) + '" alt="' + esc(x.name || '') + '" loading="lazy" /></span>'; }).join('');
+    $('xMarq').innerHTML = one + one;
   }
 
-  const setText = (id, val) => { if (val) { const el = document.getElementById(id); if (el) el.textContent = val; } };
-  const setHref = (id, val) => { if (val) { const el = document.getElementById(id); if (el) el.href = val; } };
+  /* ---------- latest episode ---------- */
+  function secs(t) { var p = String(t).trim().split(':').map(Number); var s = 0; p.forEach(function (v) { s = s * 60 + (v || 0); }); return s; }
+  function renderLatest(c, eps) {
+    if (!eps.length) return;
+    var i = eps.length - 1, e = eps[i];
+    var href = window.CXLinks ? CXLinks.episodeUrl(eps, i) : '/episodes';
+    var watch = e.video || href;
+    var n = num(e), season = +n > 10 ? 'Season 2 · Episode ' + (+n - 10) : 'Episode ' + n;
+    var t = split(e.title);
+    $('xOnAir').innerHTML = esc(season) + ' out now — <a href="' + esc(href) + '">' + esc(t[0]) + (e.guest ? ' with ' + esc(e.guest) : '') + '</a>';
+    $('xEyebrow').textContent = (+n > 10 ? 'Season 2' : 'Latest episode') + ' · Now streaming';
+    $('xPlay').href = watch;
+    if (/^https?:/.test(watch)) { $('xPlay').target = '_blank'; $('xPlay').rel = 'noopener'; }
+    $('xPlayText').textContent = 'Watch ' + season.replace(' · ', ', ');
+    $('xShot').href = watch;
+    if (/^https?:/.test(watch)) { $('xShot').target = '_blank'; $('xShot').rel = 'noopener'; }
+    $('xShotImg').src = img(e.image || '/assets/logo.png', 640);
+    $('xShotImg').alt = e.title || '';
+    $('xShotLen').textContent = 'PLAY' + (mins(e) ? ' · ' + mins(e) + ' MIN' : '');
+    $('xNowLabel').textContent = 'Now showing · ' + season;
+    $('xNowT').textContent = t[0];
+    $('xNowS').textContent = t[1];
+    if (e.guest) $('xGuestLine').innerHTML = '<img src="' + esc(img(portrait(e.guest, e.image), 128)) + '" alt="" /><div><b>' + esc(e.guest) + '</b><br /><span>' + esc(e.role || '') + '</span></div>';
+    // Chapters as ticks on a timeline; each opens the video at that moment
+    var total = mins(e) * 60;
+    var ch = String(e.chapters || '').split('\n').map(function (l) { var p = l.split('|'); return p.length > 1 ? { s: secs(p[0]), t: p.slice(1).join('|').trim() } : null; }).filter(Boolean);
+    if (ch.length && total) {
+      var yt = /youtu/.test(e.video || '') ? e.video : '';
+      $('xTrack').innerHTML = ch.map(function (x, k) {
+        var pct = Math.min(99, Math.max(0.5, (x.s / total) * 100)).toFixed(2);
+        var mm = Math.floor(x.s / 60) + ':' + String(x.s % 60).padStart(2, '0');
+        var url = yt ? yt + (yt.indexOf('?') > -1 ? '&' : '?') + 't=' + x.s : href;
+        return '<a class="x-tick" style="left:' + pct + '%" href="' + esc(url) + '"' + (yt ? ' target="_blank" rel="noopener"' : '') + ' data-k="' + k + '" aria-label="' + esc(mm + ' ' + x.t) + '"></a>';
+      }).join('');
+      var chap = $('xChap');
+      var show = function (k) { var x = ch[k]; if (x) chap.textContent = Math.floor(x.s / 60) + ':' + String(x.s % 60).padStart(2, '0') + ' · ' + x.t; };
+      show(0);
+      var onTick = function (ev) { var a = ev.target && ev.target.closest ? ev.target.closest('.x-tick') : null; if (a) show(+a.getAttribute('data-k')); };
+      $('xTrack').addEventListener('mouseover', onTick);
+      $('xTrack').addEventListener('focusin', onTick);
+      chap.textContent = ch.length + ' chapters · ' + chap.textContent;
+    } else { $('xTrack').hidden = true; $('xChap').hidden = true; }
+    // Watch + listen buttons
+    var P = window.CXPlatforms ? CXPlatforms.resolve(c) : [];
+    var icon = function (key) { for (var k = 0; k < P.length; k++) if (P[k].key === key) return CXPlatforms.icon(P[k], 22); return ''; };
+    var url = function (key) { for (var k = 0; k < P.length; k++) if (P[k].key === key) return P[k].url; return ''; };
+    var a = [];
+    a.push('<a class="x-watch" href="' + esc(watch) + '"' + (/^https?:/.test(watch) ? ' target="_blank" rel="noopener"' : '') + '><i aria-hidden="true"><svg width="10" height="10" viewBox="0 0 12 12"><path d="M3 1.5v9l7.5-4.5z" fill="#E9A33D"/></svg></i>Watch now</a>');
+    var sp = e.audio || url('spotify');
+    if (sp && icon('spotify')) a.push('<a class="x-round" href="' + esc(sp) + '" target="_blank" rel="noopener" aria-label="Listen on Spotify" title="Spotify">' + icon('spotify') + '</a>');
+    ['apple', 'amazon'].forEach(function (k) { if (url(k)) a.push('<a class="x-round" href="' + esc(url(k)) + '" target="_blank" rel="noopener" aria-label="Listen on ' + (k === 'apple' ? 'Apple Podcasts' : 'Amazon Music') + '">' + icon(k) + '</a>'); });
+    a.push('<a href="' + esc(href) + '" style="font-size:14px;font-weight:500;margin-left:6px">Notes and transcript →</a>');
+    $('xActions').innerHTML = a.join('');
+  }
+
+  /* ---------- season 1 reel ---------- */
+  function renderReel(eps) {
+    var s1 = eps.map(function (e, i) { return { e: e, i: i }; }).filter(function (x) { var n = +num(x.e); return n && n <= 10; });
+    if (!s1.length) return;
+    var total = s1.reduce(function (t, x) { return t + mins(x.e); }, 0);
+    $('xS1Label').textContent = 'Season 1 · The complete collection · ' + s1.length + ' episodes' + (total ? ' · ' + total + ' min' : '');
+    $('xReel').innerHTML = s1.map(function (x) {
+      var e = x.e, href = window.CXLinks ? CXLinks.episodeUrl(eps, x.i) : '/episodes';
+      var role = String(e.role || '');
+      return '<a class="x-card" href="' + esc(href) + '"><div class="x-card-img"><img src="' + esc(img(portrait(e.guest, e.image), 256)) + '" alt="" loading="lazy" /><span class="x-duo"></span>' +
+        '<span class="x-pill">EP ' + esc(num(e)) + (mins(e) ? ' · ' + mins(e) + ' MIN' : '') + '</span>' +
+        '<span class="x-who"><b>' + esc(e.guest || '') + '</b><span>' + esc(role.length > 70 ? role.slice(0, 68) + '…' : role) + '</span></span></div>' +
+        '<div class="x-card-t">' + esc(e.title || '') + '</div></a>';
+    }).join('');
+  }
+
+  /* ---------- quotes ---------- */
+  function renderQuotes(eps) {
+    var qs = eps.map(function (e, i) { return { e: e, i: i }; }).filter(function (x) { var q = String(x.e.guestQuote || ''); return q && q.length < 190; });
+    state.quotes = qs;
+    if (!qs.length) return;
+    $('xDots').innerHTML = qs.map(function (x, k) { return '<button type="button" data-k="' + k + '" aria-label="Quote from ' + esc(x.e.guest || '') + '"><i></i></button>'; }).join('');
+    $('xDots').addEventListener('click', function (ev) { var b = ev.target && ev.target.closest ? ev.target.closest('button') : null; if (b) { showQuote(+b.getAttribute('data-k')); restartQuotes(); } });
+    showQuote(qs.length - 1);
+    restartQuotes();
+  }
+  var qTimer = 0;
+  function restartQuotes() { if (reduce) return; clearInterval(qTimer); qTimer = setInterval(function () { showQuote((state.q + 1) % state.quotes.length); }, 7000); }
+  function showQuote(k) {
+    var x = state.quotes[k];
+    if (!x) return;
+    state.q = k;
+    var e = x.e, href = window.CXLinks ? CXLinks.episodeUrl(state.eps, x.i) : '/episodes';
+    $('xQuote').textContent = '“' + String(e.guestQuote).trim().replace(/^["“]|["”]$/g, '') + '”';
+    $('xQuoteWho').innerHTML = '<img src="' + esc(img(portrait(e.guest, e.image), 128)) + '" alt="" /><div><b>' + esc(e.guest || '') + '</b><span>' + esc(String(e.role || '').split(',').pop().trim()) + ' · <a href="' + esc(href) + '">EP ' + esc(num(e)) + '</a></span></div>';
+    var dots = $('xDots').querySelectorAll('button');
+    for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('on', d === k);
+  }
+
+  /* ---------- running timecode in the on-air strip ---------- */
+  function startClock() {
+    var t0 = 3 * 3600 + 12 * 60 + 41;
+    var tick = function () { t0++; var h = Math.floor(t0 / 3600), m = Math.floor(t0 / 60) % 60, s = t0 % 60; $('xTc').textContent = [h, m, s].map(function (v) { return String(v).padStart(2, '0'); }).join(':'); };
+    if (!reduce) timers.push(setInterval(tick, 1000));
+  }
 
   async function hydrate() {
+    renderPlatforms(null);
     try {
-      const res = await fetch('/api/content', { cache: 'no-store' });
+      var res = await fetch('/api/content', { cache: 'no-store' });
       if (!res.ok) return;
-      const c = await res.json();
-      if (c.hero) {
-        // The original template's headline/lede may still be saved in admin: keep the current copy instead
-        const legacy = /where\s*\*?creativity|meets\s*\*?innovation|^explore how the world's leading brands/i;
-        if (c.hero.headlineLine1 && c.hero.headlineLine2 && !legacy.test(c.hero.headlineLine1 + ' ' + c.hero.headlineLine2)) renderHeadline(c.hero.headlineLine1, c.hero.headlineLine2);
-        setText('heroOnAir', c.hero.onAir);
-        if (c.hero.lede && !legacy.test(c.hero.lede)) renderLede(c.hero.lede);
-        renderStats(c.hero.stats);
-      }
-      if (c.marquee) renderMarquee(c.marquee.label, c.marquee.items);
-      if (Array.isArray(c.episodes) && c.episodes.length) {
-        renderEpisodes(c.episodes);
-        renderLatest(c.episodes);
-      }
-      if (c.host) {
-        setText('heroHostName', c.host.name);
-        if (c.host.photo) {
-          const hp = document.getElementById('heroPortrait');
-          if (hp) CXImg.set(hp, c.host.photo, 140);
+      var c = await res.json();
+      var eps = (Array.isArray(c.episodes) ? c.episodes : []).filter(function (e) { return e && e.title; });
+      state.eps = eps;
+      var steps = [
+        function () { renderHero(c); }, function () { renderStats(c, eps); }, function () { renderPlatforms(c); },
+        function () { renderWave(c, eps); }, function () { renderLogos(c); }, function () { renderLatest(c, eps); },
+        function () { renderReel(eps); }, function () { renderQuotes(eps); },
+        function () {
+          var news = (c.blog && c.blog.newsletterUrl) || (c.links && c.links.linkedin);
+          if (news) $('xNews').href = news;
+          [['linkLinkedin', c.links && c.links.linkedin], ['linkX', c.links && c.links.x], ['linkInstagram', c.links && c.links.instagram]].forEach(function (p) {
+            var el = $(p[0]); if (!el) return; if (p[1]) { el.href = p[1]; el.hidden = false; } else el.hidden = true;
+          });
         }
-      }
-      if (c.links) {
-        // Social icons only show when the admin has a link for them
-        [['linkLinkedin', c.links.linkedin], ['linkX', c.links.x], ['linkInstagram', c.links.instagram]].forEach(([id, url]) => {
-          const el = document.getElementById(id);
-          if (!el) return;
-          if (url) { el.href = url; el.hidden = false; } else el.hidden = true;
-        });
-      }
-      renderPlatforms(c);
-      const newsletter = (c.blog && c.blog.newsletterUrl) || (c.links && c.links.linkedin);
-      if (newsletter) document.querySelectorAll('.learn-more').forEach(a => { a.href = newsletter; });
-      initScrubs();
-    } catch (e) { /* no content.json — baked-in defaults stay */ }
-    finally { heroReady(); }
+      ];
+      steps.forEach(function (f) { try { f(); } catch (e) { console.error('home', e); } });
+    } catch (e) { /* the baked-in page stays */ }
   }
+
+  // The prerendered page already holds the filled-in markup; the browser builds it again from fresh content
+  // Footer blocks fade in with the shared .reveal class
+  try { var rv = document.querySelectorAll('.reveal'); for (var r = 0; r < rv.length; r++) rv[r].classList.add('in'); } catch (e) {}
+  wireWave();
+  startClock();
   hydrate();
 
-  const toggle = document.getElementById('navToggle');
-  const nav = document.getElementById('siteNav');
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
+  var toggle = $('navToggle'), nav = $('siteNav');
+  if (toggle && nav) toggle.addEventListener('click', function () { var open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); });
+})();
 </script>
 <script src="/assets/nav.js"></script>
 

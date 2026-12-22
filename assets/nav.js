@@ -44,7 +44,26 @@
     el.innerHTML = nav.map(function (n) {
       return '<a href="' + HREF[n.id] + '"' + (n.id === current ? ' aria-current="page"' : '') + '>' + esc(n.label) + '</a>';
     }).join('');
+    addMenuBook(el);
   }
+
+  // Phones: the open menu ends with "Book a call", and its button turns into a close cross.
+  function addMenuBook(el) {
+    if (!el || el.querySelector('.menu-book')) return;
+    var a = document.createElement('a');
+    a.className = 'menu-book'; a.href = '/contact#book'; a.textContent = 'Book a call';
+    el.appendChild(a);
+  }
+  (function () {
+    var st = document.createElement('style');
+    st.textContent = '#siteNav .menu-book{display:none}' +
+      '#siteNav.open .menu-book{display:block;width:80%;margin-top:28px;padding:.95rem 1rem;border:0;border-radius:999px;background:#E9A33D;color:#0C1128;font-size:1rem;text-align:center;opacity:1;animation:none}' +
+      '#siteNav.open .menu-book::after{display:none}' +
+      '#navToggle[aria-expanded="true"]>*{display:none}' +
+      '#navToggle[aria-expanded="true"]::before{content:"";width:18px;height:18px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transform:rotate(45deg)}';
+    document.head.appendChild(st);
+    addMenuBook(document.getElementById('siteNav'));
+  })();
 
   // Close the mobile menu when a link is tapped (delegated, survives re-render).
   document.addEventListener('click', function (e) {

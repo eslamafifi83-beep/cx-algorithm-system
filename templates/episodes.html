@@ -190,6 +190,24 @@
     .newpill i { animation: none; }
     .card, .card .sf, .spot-media .sf { transition: none; }
   }
+  @media (max-width: 1024px) { .search input, .sort { font-size: 16px; } }
+  /* Phones: keep the artwork readable, search and sort on one line, no zoom when typing */
+  @media (max-width: 640px) {
+    .spot-media .playdot { left: auto; top: auto; right: 12px; bottom: 12px; width: 52px; height: 52px; transform: none; }
+    .spot-media:hover .playdot { transform: none; }
+    .spot-media .durb { display: none; }
+    .newpill { top: auto; bottom: 12px; left: 12px; letter-spacing: 0.12em; }
+    .spot-ctas .btn { flex: 1 1 0; justify-content: center; padding-left: 10px; padding-right: 10px; white-space: nowrap; }
+    .search { flex: 1 1 200px; width: auto; min-width: 0; }
+    .search input, .sort { font-size: 16px; min-height: 46px; }
+    .search input::placeholder { font-size: 0.86rem; }
+    .search input { text-overflow: ellipsis; padding-left: 38px; padding-right: 8px; }
+    .sort { padding: 8px 10px; }
+    .sort { margin-left: 0; flex: none; }
+    .chip { min-height: 42px; }
+    .card .meta { font-size: 0.74rem; }
+  .footer a { display: inline-flex; align-items: center; min-height: 40px; }
+  }
 </style>
 <script src="/assets/img.js"></script>
 </head>

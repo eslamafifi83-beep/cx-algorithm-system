@@ -334,6 +334,11 @@
     }
   }
   @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+  /* Phones: easier taps */
+  @media (max-width: 640px) {
+    .art-back, .read-link { display: inline-flex; align-items: center; min-height: 40px; }
+  .footer a { display: inline-flex; align-items: center; min-height: 40px; }
+  }
 </style>
 <script src="/assets/img.js"></script>
 </head>

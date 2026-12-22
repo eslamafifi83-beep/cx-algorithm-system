@@ -396,6 +396,16 @@
 .book .when { display: inline-block; background: var(--soft); border-radius: 12px; padding: 0.7rem 1.1rem; color: var(--ink); font-weight: 600; margin-bottom: 1.2rem; }
 .book .loading { grid-column: 1 / -1; padding: 3rem; text-align: center; color: var(--grey); }
 @media (max-width: 860px) { .book { grid-template-columns: 1fr; } .book .pane + .pane { border-left: 0; border-top: 1px solid var(--line); } }
+@media (max-width: 1024px) { .book select, .book .f input, .book .f textarea { font-size: 16px; } }
+/* Phones: 16px fields so iPhones do not zoom in when you tap one */
+@media (max-width: 640px) {
+  .book select, .book .f input, .book .f textarea { font-size: 16px; }
+  .book select { min-height: 44px; }
+  .book .toggle { display: flex; width: 100%; } .book .toggle button { flex: 1; min-height: 40px; }
+  .book .day { min-height: 54px; } .book .day small { font-size: 0.78rem; }
+  .book .link { min-height: 40px; }
+  .footer a { display: inline-flex; align-items: center; min-height: 40px; }
+}
 </style>
 <script src="/assets/img.js"></script>
 </head>
@@ -480,7 +490,7 @@
     const zones = [...new Set([detected, 'Europe/London', 'Europe/Madrid', 'America/New_York', 'America/Los_Angeles', 'Asia/Dubai', 'Asia/Singapore', 'Australia/Sydney', 'Australia/Perth'])];
     const sel = G.ask ? '<div class="sel on"><b>Asking for another time</b>Tell me when suits you below. <button class="link" id="cancelAsk">Pick from the list instead</button></div>'
       : G.slot ? '<div class="sel on"><b>' + fmtD(G.slot, G.tz) + '</b>' + fmtT(G.slot, G.tz) + '–' + fmtT(G.slot + LEN * 60e3, G.tz) + ' your local time · ' + fmtT(G.slot, MEL) + ' Melbourne</div>'
-      : '<div class="sel">Choose a time on the left</div>';
+      : '<div class="sel">Choose a time first</div>';
     const empty = G.paused ? 'Bookings are paused at the moment. Ask for another time below.' : 'No open times right now. Ask for another time below.';
     b.innerHTML =
       '<div class="pane">' +

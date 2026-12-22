@@ -294,6 +294,14 @@
     }
   }
   @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+  /* Phones: show the whole cover, never a cropped title */
+  @media (max-width: 1024px) { .featured-thumb { aspect-ratio: 16 / 9; min-height: 0; max-height: none; } }
+  @media (max-width: 640px) {
+    .feat-chip, .post-thumb .in-badge { display: none; }
+    .post-foot .date { font-size: 0.74rem; }
+    .tag-pill, .meta-dim { font-size: 0.74rem; }
+  .footer a { display: inline-flex; align-items: center; min-height: 40px; }
+  }
 </style>
 <script src="/assets/img.js"></script>
 <script src="/assets/links.js"></script>

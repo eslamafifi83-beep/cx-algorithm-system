@@ -340,6 +340,11 @@ main a:focus-visible,main button:focus-visible{outline:2px solid var(--hi);outli
 }
 @media(max-width:620px){.tab b{font-size:16px}.cta .cta-btn{flex:1;justify-content:center;padding:0 14px;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important;transition-delay:0s!important}}
+/* Phones: only the open chapter takes up room, so no empty gap above the buttons */
+.me img{aspect-ratio:1000/1000}
+@media(max-width:900px){.copy{position:relative}.pane:not(.on){position:absolute;inset:0 0 auto}.footer a{display:inline-flex;align-items:center;min-height:40px}}
+@media(min-width:621px) and (max-width:900px){.shots{grid-template-columns:1fr 1fr}.shot:first-child{grid-column:1/3;aspect-ratio:16/9}}
+@media(max-width:620px){.bk .row .cta-btn{flex:1 1 auto;justify-content:center}}
 </style>
 <script src="/assets/img.js"></script>
 </head>

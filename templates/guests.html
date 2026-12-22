@@ -254,6 +254,24 @@
     .gcard:hover, .btn-gold:hover { transform: none; }
     .gcard:hover .vp i { animation: none; }
   }
+  /* Phones: tighter cards, no reserved blank lines, easier taps */
+  @media (max-width: 560px) {
+    .spot-num { font-size: 4.4rem; }
+    .spot-meta .ep, .spot-meta .pill ~ span { display: none; }
+    .spot-body { padding: 26px 20px 24px; }
+    .spot-actions .btn { flex: 1 1 100%; justify-content: center; }
+    .gcard-photo { aspect-ratio: 1 / 1; }
+    .gname, .grole, .gco, .g-bio { min-height: 0; }
+    .gname { font-size: 1.25rem; }
+    .gcat { font-size: 0.72rem; }
+    .grole, .gco { font-size: 0.9rem; }
+    .g-bio { font-size: 0.9rem; }
+    .gcard-body { padding-bottom: 10px; }
+    .read-more { min-height: 40px; }
+    .listen { font-size: 0.88rem; min-height: 44px; }
+    .listen .pi, .lin { width: 42px; height: 42px; }
+  .footer a { display: inline-flex; align-items: center; min-height: 40px; }
+  }
 </style>
 <script src="/assets/img.js"></script>
 </head>

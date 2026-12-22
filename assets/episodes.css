@@ -26,6 +26,9 @@
 .plate img { height: 18px; width: auto; max-width: 78px; object-fit: contain; display: block; }
 .plate:has(img.stack) { padding-block: 2px; }
 .plate img.stack { height: 24px; }
+/* Round logos fill the plate so the word inside stays readable */
+.plate.plate:has(img[alt^="Otin"]) { padding: 1px 5px; }
+.plate.plate:has(img[alt^="Otin"]) img { height: 100%; }
 
 .meta { font-family: var(--display); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-variant-numeric: tabular-nums; }
 .meta .dim { color: #7480A3; margin-inline: 0.4em; }

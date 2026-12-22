@@ -24,8 +24,8 @@
   ];
   // Logos kept in the site itself, used when the company isn't in admin → Companies (or has no logo there)
   const LOGOS = [
-    [/pasha bank/i, '/assets/companies/pasha-bank.svg'],
-    [/\botin\b/i, '/assets/companies/otin.png']
+    [/pasha bank/i, '/assets/companies/pasha-bank-colour.svg'],
+    [/\botin\b/i, '/assets/companies/otin-logo.png']
   ];
   const builtIn = text => { const hit = LOGOS.find(([re]) => re.test(String(text || ''))); return hit ? hit[1] : ''; };
   const PALETTE = ['#4FB3FF', '#FF8A3D', '#7CC4E4', '#FFA62B', '#B79CFF', '#5FD3A8', '#FF6F91', '#E6D3B8'];

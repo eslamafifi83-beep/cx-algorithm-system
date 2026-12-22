@@ -20,6 +20,72 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.thecxalgorithm.com/contact#faq",
+  "url": "https://www.thecxalgorithm.com/contact",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is The CX Algorithm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 35 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who hosts The CX Algorithm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dr Eslam Afifi: a customer experience, Voice of Customer and AI leader with over 15 years of experience across Australia, Europe and the GCC. He holds a PhD from Monash University on developing customer experience and marketing strategies using AI and machine learning, and an Executive MBA from IE Business School, and has won three Australian CX Awards: Best Use of Customer Data & Insights 2022; Best CX Transformation 2022 and 2023."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I listen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn, Castbox, and any podcast app through the RSS feed. Video episodes are on Spotify and YouTube."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I be a guest on the show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send a pitch through the contact page (https://www.thecxalgorithm.com/contact#guest) or email hello@thecxalgorithm.com. The show looks for leaders with a real story about customer experience, data or AI: the decisions made, the lessons learned and the results."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Dr Eslam Afifi speak at events?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes: keynotes, panels, fireside chats and workshops for CX and insights leaders, in person or live on screen. Book a talk (https://www.thecxalgorithm.com/contact#speak)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a press kit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, a 4-page PDF about the podcast, its guests and the host: download the press kit (https://www.thecxalgorithm.com/press-kit)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get in touch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Email hello@thecxalgorithm.com or use the form on the contact page (https://www.thecxalgorithm.com/contact) for speaking, guest pitches, partnerships and press."
+      }
+    }
+  ]
+}
+</script>
 <meta name="description" content="Book Dr Eslam Afifi to speak, pitch yourself as a guest on The CX Algorithm Podcast, or start a partnership conversation." />
 <link rel="canonical" href="https://www.thecxalgorithm.com/contact" />
 <meta name="theme-color" content="#0C1128" />
@@ -285,6 +351,16 @@
     .fields { grid-template-columns: 1fr; }
     .field { grid-column: 1 / -1 !important; }
   }
+  .faq { padding-bottom: clamp(3rem, 7vw, 5.5rem); scroll-margin-top: 6.5rem; }
+  .faq-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4.5rem); margin-top: clamp(1.75rem, 4vw, 2.75rem); border-top: 1px solid var(--hairline); }
+  .qa { padding: 1.4rem 0; border-bottom: 1px solid var(--hairline); }
+  .qa h3 { font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: 0.5rem; }
+  .qa p { color: var(--muted); line-height: 1.7; max-width: 62ch; }
+  .qa a { color: var(--gold); }
+
+  .faq .sec-title { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.02em; margin-top: 0.75rem; }
+  @media (max-width: 960px) { .faq-list { grid-template-columns: minmax(0, 1fr); } }
+
   @media (max-width: 960px) {
     .site-nav { display: none; }
     .site-nav.open {
@@ -442,6 +518,43 @@
       </div>
     </aside>
   </div>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <header>
+      <p class="kicker">Questions</p>
+      <h2 class="sec-title" id="faq-title">Frequently asked questions</h2>
+    </header>
+    <div class="faq-list">
+      <div class="qa">
+        <h3>What is The CX Algorithm?</h3>
+        <p class="note">A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 35 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript.</p>
+      </div>
+      <div class="qa">
+        <h3>Who hosts The CX Algorithm?</h3>
+        <p class="note">Dr Eslam Afifi: a customer experience, Voice of Customer and AI leader with over 15 years of experience across Australia, Europe and the GCC. He holds a PhD from Monash University on developing customer experience and marketing strategies using AI and machine learning, and an Executive MBA from IE Business School, and has won three Australian CX Awards: Best Use of Customer Data &amp; Insights 2022; Best CX Transformation 2022 and 2023.</p>
+      </div>
+      <div class="qa">
+        <h3>Where can I listen?</h3>
+        <p class="note">Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn, Castbox, and any podcast app through the RSS feed. Video episodes are on Spotify and YouTube.</p>
+      </div>
+      <div class="qa">
+        <h3>How can I be a guest on the show?</h3>
+        <p class="note">Send a pitch through <a href="/contact#guest">the contact page</a> or email <a href="mailto:hello@thecxalgorithm.com">hello@thecxalgorithm.com</a>. The show looks for leaders with a real story about customer experience, data or AI: the decisions made, the lessons learned and the results.</p>
+      </div>
+      <div class="qa">
+        <h3>Does Dr Eslam Afifi speak at events?</h3>
+        <p class="note">Yes: keynotes, panels, fireside chats and workshops for CX and insights leaders, in person or live on screen. <a href="/contact#speak">Book a talk</a>.</p>
+      </div>
+      <div class="qa">
+        <h3>Is there a press kit?</h3>
+        <p class="note">Yes, a 4-page PDF about the podcast, its guests and the host: <a href="/press-kit" target="_blank" rel="noopener">download the press kit</a>.</p>
+      </div>
+      <div class="qa">
+        <h3>How do I get in touch?</h3>
+        <p class="note">Email <a href="mailto:hello@thecxalgorithm.com">hello@thecxalgorithm.com</a> or use the form on <a href="/contact">the contact page</a> for speaking, guest pitches, partnerships and press.</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">

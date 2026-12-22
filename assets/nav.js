@@ -65,7 +65,7 @@
     st.textContent = '.header-book{display:inline-flex;align-items:center;gap:7px;padding:0.62rem 1.05rem;border-radius:999px;border:1.5px solid rgba(233,163,61,0.55);color:#F3C47A;font-family:var(--display);font-weight:700;font-size:0.8125rem;letter-spacing:0.1em;text-transform:uppercase;min-height:44px;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}' +
       '.header-book:hover{background:rgba(233,163,61,0.12);border-color:#E9A33D}' +
       '.header-book:focus-visible{outline:2px solid #E9A33D;outline-offset:3px}' +
-      '@media (max-width:960px){.header-book{display:none}}';
+      '@media (max-width:1180px){.header-book{display:none}}';
     document.head.appendChild(st);
     var a = document.createElement('a');
     a.className = 'header-book'; a.href = '/book';

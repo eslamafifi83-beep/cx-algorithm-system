@@ -16,7 +16,7 @@
   var mins = function (ep) { var m = String((ep && ep.duration) || '').match(/\d+/); return m ? +m[0] : 0; };
   var split = function (t) { t = String(t || ''); var i = t.indexOf(' — '); return i > 0 ? [t.slice(0, i), t.slice(i + 3)] : [t, '']; };
   // Hand-framed soundwave portraits (assets/wave/<name>.jpg, built by scripts/wave/norm.py). A guest without one uses the admin photo.
-  var WAVE_FILES = { 'prof-kiron-ravindran': 1, 'david-carro': 1, 'ana-herranz': 1, 'kate-couling': 1, 'mohamed-soliman': 1, 'oleksandr-sasha-zablotskyi': 1, 'alexei-krasnov': 1, 'dr-jacqueline-baker': 1, 'jonathan-rabiei': 1, 'linda-trusler': 1, 'jeyhun-baloghlanov': 1, 'dr-eslam-afifi': 1 };
+  var WAVE_FILES = { 'prof-kiron-ravindran': 1, 'david-carro': 1, 'ana-herranz': 1, 'kate-couling': 1, 'mohamed-soliman': 1, 'oleksandr-sasha-zablotskyi': 1, 'alexei-krasnov': 1, 'dr-jacqueline-baker': 1, 'jonathan-rabiei': 1, 'linda-trusler': 1, 'jeyhun-baloghlanov': 1, 'fouad-benyoub': 1, 'fouad-benyoub': 1, 'fouad-benyoub': 1, 'fouad-benyoub': 1, 'fouad-benyoub': 1, 'dr-eslam-afifi': 1 };
   var portrait = function (name, fallback) { var s = slug(name); return WAVE_FILES[s] ? '/assets/wave/' + s + '.jpg' : fallback; };
   var TINT = ['#2F9BFF', '#3A92FF', '#5287FF', '#6E7EF2', '#8C78DA', '#B98BB4', '#D9955F', '#E9A043', '#EE9338', '#F18631', '#F07A2B', '#EB6F26'];
   var HEIGHTS = [64, 76, 86, 70, 92, 80, 90, 74, 84, 68, 80, 72];

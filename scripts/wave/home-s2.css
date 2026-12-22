@@ -3,7 +3,6 @@
 @font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-serif-400-italic-latin.woff2) format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/jetbrains-mono-400-latin.woff2) format('woff2')}
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/jetbrains-mono-500-latin.woff2) format('woff2')}
-@font-face{font-family:'Allura';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/allura-latin.woff2) format('woff2')}
 .x-page{--x-ink:#070B1E;--x-navy:#0C1128;--x-navy2:#18235A;--x-gold:#E9A33D;--x-gold-hi:#F5C26B;--x-text:#EEF1FA;--x-soft:#C3CAE4;--x-muted:#A9B3D6;--x-dim:#8E98C2;--x-cream:#F4EFE6;
   --x-osw:'Oswald','Poppins Fallback',sans-serif;--x-serif:'Instrument Serif',Georgia,serif;--x-mono:'JetBrains Mono',ui-monospace,monospace;
   background:var(--x-ink);color:var(--x-text);line-height:1.5}
@@ -147,7 +146,7 @@
 .x-host-name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px}
 .x-host-name .x-eyebrow{flex-basis:100%;color:#A86C16}
 .x-host-name h2{margin:0;font-family:var(--x-osw);font-weight:600;text-transform:uppercase;font-size:clamp(40px,4.4vw,62px);line-height:.98}
-.x-sig{font-family:'Allura',cursive;font-size:44px;line-height:1;color:var(--x-gold-deep,#C9862A)}
+.x-sig{width:min(250px,70%);height:auto;display:block;margin-top:6px}
 .x-host-copy p{font-size:16px;line-height:1.65;color:#2A3354;max-width:600px}
 .x-host-copy blockquote{margin:0;padding:4px 0 4px 20px;border-left:3px solid var(--x-gold);font-family:var(--x-serif);font-size:23px;line-height:1.3;color:var(--x-navy)}
 .x-host-copy blockquote em{color:#A86C16}

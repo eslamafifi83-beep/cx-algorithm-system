@@ -21,7 +21,10 @@ module.exports = async (req, res) => {
   if (!content) {
     // Content store unreachable: send the plain player, which finds the episode from the address itself
     try {
-      const html = require('fs').readFileSync(require('path').join(__dirname, '..', 'templates', 'episode.html'), 'utf8');
+      const own = String(q.slug || '').toLowerCase();
+      // It names the address asked for as the page's own, not the retired /episode
+      const html = require('fs').readFileSync(require('path').join(__dirname, '..', 'templates', 'episode.html'), 'utf8')
+        .replace(/https:\/\/www\.thecxalgorithm\.com\/episode(?=")/g, 'https://www.thecxalgorithm.com/episodes' + (/^[a-z0-9-]+$/.test(own) ? '/' + own : ''));
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('Cache-Control', 'public, s-maxage=10');
       return res.status(200).send(html);

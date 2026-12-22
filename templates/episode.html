@@ -711,6 +711,7 @@
           ${about.length ? `<section class="block"><h2>About this episode</h2>${about.map(p => `<p>${esc(p)}</p>`).join('')}</section>` : ''}
           ${ep.learn.length ? `<section class="block"><h2>What you'll learn</h2><ol class="learn">${ep.learn.map(l => `<li><span>${esc(l)}</span></li>`).join('')}</ol></section>` : ''}
           ${ep.chapters.length ? `<section class="block" id="chapBlock"><h2>Chapters</h2><ol class="chaps">${ep.chapters.map((c, i) => `<li><button type="button" data-seek="${c.t}" data-ci="${i}"><b>${esc(c.ts)}</b><span>${esc(c.label)}</span></button></li>`).join('')}</ol></section>` : ''}
+          ${(window.__EP_ARTICLES || []).length ? `<section class="block"><h2>Read the article</h2>${window.__EP_ARTICLES.map(a => `<a class="resource" href="${esc(a.url)}">${icon('i-link', 'width:14px;height:14px')}<span>${esc(a.title)}<small>Dr Eslam Afifi's article on this conversation</small></span></a>`).join('')}</section>` : ''}
           ${ep.resources.length ? `<section class="block"><h2>Resources mentioned</h2>${ep.resources.map(r => {
             const inner = `<span>${esc(r.label)}${r.note ? `<small>${esc(r.note)}</small>` : ''}</span>`;
             return r.url
@@ -849,7 +850,8 @@
       if (t0 > 0) { P.pos = t0; P.pendingSeek = t0; }
       wave = makeWave(ep.sid || ep.title);
 
-      document.title = ep.title.length > 43 ? ep.title : ep.title + ' | The CX Algorithm Podcast';
+      // The server already wrote this episode's title; only the plain fallback page needs one
+      if (window.__EP_IDX === undefined) document.title = ep.title.length > 43 ? ep.title : ep.title + ' | The CX Algorithm Podcast';
       const canon = $('canonicalLink'); if (canon) canon.href = 'https://www.thecxalgorithm.com' + ep.url;
       $('page').innerHTML = playerHTML();
       $('dockArt').innerHTML = smart(ep.image, '', false, 100);

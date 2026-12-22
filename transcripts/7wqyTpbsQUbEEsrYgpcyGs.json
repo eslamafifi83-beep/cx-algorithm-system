@@ -1,0 +1,369 @@
+{
+ "episode": 12,
+ "title": "Engineering Better Decisions — AI, Evidence and Human Judgement",
+ "paragraphs": [
+  {
+   "t": 0,
+   "speaker": "Eslam",
+   "text": "Hi. When was the last time you were sitting in a boardroom, or even in a strategy day, and you were thinking, \"Last time I made that call, I got lucky\"? Or maybe the last time you made that call, you were thinking, \"Was that actually the right call?\" Because what happens to us is that we tend to think about the outcome of the call, of the decision that we make, regardless of the process and what information was available at that time. And that's what we're going to be talking about today: how to think about the process rather than the outcome. Welcome to another episode of The CX Algorithm Podcast. I'm Dr Eslam Afifi, and welcome to the show. I'm really excited to speak to Fouad. Fouad Benyoub is not only a friend, he's someone that I've been looking to talk to for a long time. He's the founder and CEO of Otin.ai, an amazing decision platform that we're going to speak about in a minute. But today he's going to be speaking about competitive intelligence, something he has spent the past 20 years on. An amazing experience across the globe, by the way. It's not only in Canada, where he lives and where he sits right now, it's actually across the world. We're going to learn a lot more about what he does. So, Fouad, welcome to the show."
+  },
+  {
+   "t": 72,
+   "speaker": "Fouad",
+   "text": "Thank you. I'm very happy to be here. Thank you for hosting me. I'm super excited about this conversation."
+  },
+  {
+   "t": 80,
+   "speaker": "Eslam",
+   "text": "Thank you so much for agreeing to this, because we have been looking forward to doing this for a while. But I have to start straight away. What is competitive strategy? And especially, because you have a lot of great insight around it, what is decision intelligence? For anyone in the audience who has never heard about that, what does it actually mean?"
+  },
+  {
+   "t": 94,
+   "speaker": "Fouad",
+   "text": "Sure. So competitive intelligence overall is using information, transformed into intelligence with processing, with analysis, to make sense of it for the organisation. That is the competitive intelligence side of things. Then you have decision intelligence, which is somehow the mapping of decision workflows within the company: knowing who's making the decision, the information flows, where it is going, which kind of decisions they are making, all the ingredients that go into the decision-making process. And what I like to do is to mix fields, or learn from different fields, to make sure that we get the most of it in order to help decision making. So the way I always position competitive strategy, with all the competitive intelligence you can have, is that it's not just about making the \"so what\" or making sense of it for the company, it's feeding it to the decision-making process directly. So it's a mix between competitive intelligence, decision intelligence and the decision-making process overall. Because the goal at the end of the day is to help companies and organisations to make better decisions. Otherwise, it's just information. And as we know, information is cheap these days, right?"
+  },
+  {
+   "t": 169,
+   "speaker": "Eslam",
+   "text": "Love that. But I have to ask, what got you started in all of this? How did you get into it?"
+  },
+  {
+   "t": 175,
+   "speaker": "Fouad",
+   "text": "Man, that's a very good question. I mean, more than 20 years ago, I was young and foolish, and it was my first job. Actually, I started as a mathematician. I had a passion for applied mathematics. And I started working as a market analyst in the energy industry in North Africa. And I came across an article talking about competitive intelligence. I didn't know that it was a field back then, but I realised that a big part of my job was already doing that: knowing what competitors were doing, how it was impacting our sales, and not just sales but the company strategy overall, for natural gas exports and things like that. So I took a flight ticket. I left my job and the country I was in, I went to France, did a master's degree in competitive intelligence and strategy, then decided to leave France to go to Canada. And that was more than 15 years ago. I'm working in North America, for Canadian and US-based companies, in different capacities. So I love this space. Everything about competition and the market: to learn about it, to make sense of it, and to help organisations improve their conditions based on evidence."
+  },
+  {
+   "t": 241,
+   "speaker": "Eslam",
+   "text": "That's great. I love that. I do have to ask, because you mentioned something around data: what made you believe that the real problem is in the decision process, rather than in the data available to us?"
+  },
+  {
+   "t": 258,
+   "speaker": "Fouad",
+   "text": "I learned it the hard way. I believe we all did, you know. Because look, early in my career, in my previous roles, I was an analyst, gathering all the knowledge, getting all the information and analysing all of it, building deep analysis of the competitive landscape: what competitors were doing, where the market was going, who the players were, what the need was, et cetera. And all of that work, once it was presented to the stakeholders, the decision makers, when I had access to them, because sometimes you don't have access, you have to fight for that, right? But when you get access and you present it, the image I have in mind is that you take the presentation, you put it in the folder, and that's it. We move on. And that was the real problem, because the intelligence itself, the report or the presentation, is there. But if people are not acting upon it, it's not really tied to a decision, a strategic planning session or something like that. I saw it too many times, where it was not used properly. And it wasn't doing honour to the work, to everything that was gathered and analysed."
+  },
+  {
+   "t": 345,
+   "speaker": "Eslam",
+   "text": "I love it. But I have to ask, though: what is the biggest misconception that leaders usually have when they hear, or when they say, the words \"competitive intelligence\"?"
+  },
+  {
+   "t": 353,
+   "speaker": "Fouad",
+   "text": "They believe it's about sharing. And by the way, the intelligence cycle, if you're familiar with that, comes from the military side of things, a long time ago. The cycle was: define the needs, collect intelligence, analyse intelligence, and then share, or spread, or communicate. The last part of the cycle was always communication. When you analyse, you present something, and that's it, you move on. For me, this is not enough. And in my book, which I published in 2021, I was really addressing that in one chapter: unless you recommend a course of action, something to be done, it's not complete. So the misunderstanding is, \"We have some people doing competitive intelligence. They will give us alerts. They will give us a digest or newsletters. They will go to the salespeople and give them talk tracks and battle cards.\" But that's way below what it should be. And it's really not the value that competitive intelligence can provide, however we call it within the company."
+  },
+  {
+   "t": 430,
+   "speaker": "Eslam",
+   "text": "True. That's a great way of putting it. And I would like to go deeper into that, because the scenario you've just spoken about is very true. Let's be honest, most of us have been in a boardroom or a strategy day where we had a pack of 50 pages, and we're all nodding to each other, because there is so much information that no one could memorise all of it. And usually the decision comes down to a gut feeling, a prior experience, or a CEO who has done something before and we're just repeating the same thing. But in your book, and also in a lot of your work, you always refer to that idea of intelligence as a test, not a report. So I would love to know more. Where does intelligence usually lose its influence on a decision? When does that happen?"
+  },
+  {
+   "t": 471,
+   "speaker": "Fouad",
+   "text": "Actually, you just said it. When you come to those places where a decision needs to be made, and someone arrives with a 50-page report, which I think doesn't exist any more, because people don't have time to read. But even when you come with a presentation with 20 or 40 slides, and you run through the slides, they will kick you out of the meeting room. This is not the way to go. This is where it falls short. You don't build influence. You lose credibility when you do that. The way to build that influence is to first make sure that it's aligned with what is being discussed. It's not context providing. People don't need context any more. They need something deeper. They need something completely tied to what they are talking about. So whatever the content or output from competitive intelligence or market intelligence work, I always try to make it the what, the so what and the now what. The what is the context we're talking about. So what does it mean for us? Is it a threat? Is it an opportunity? How dangerous is it, or how profitable can it be? Now, what can we do about it? If it's the price, do we change the price? If it's a product, do we add a feature or remove a feature? If it's a sales play, what do we do about it? M&A, you name it. But it's always about the connection. And maybe, if I want to really summarise my professional mission in life, it is to connect intelligence with decisions. That intelligence has to mean something to the decision maker, not just context. They don't have time for that."
+  },
+  {
+   "t": 576,
+   "speaker": "Eslam",
+   "text": "That's a great way of putting it, to be honest with you, Fouad. Because the way you describe it, to me, it sounds like you need to have a brief rather than an input. An input is just a lot of information that I pile up, while a brief is something that I need to study, to understand and to decide on. Which leads me to my next question: how does that apply to customers? Because a lot of our audience are more around customer obsession, right? And we always love to have customer evidence. In your type of work, does it matter what type of data you're using, things like churn data, complaints data, customer feedback? Or do you usually look at the context and the problem, and start from there? How does that usually work in your own space?"
+  },
+  {
+   "t": 615,
+   "speaker": "Fouad",
+   "text": "Sure. I mean, the customer, to me, is an integral part of the process. Because when we're talking about competitive intelligence, it's not just about competition. It's not about competitors only. It's about how we are solving the problem for the customer, and how we are the best at solving that problem compared to others. So with the feedback coming from customers, they can say a lot of things. Sometimes they will mention who is doing a better job than us. Sometimes they will not. But it's always about the next best option they are assessing or choosing. So here's how I approach the customer side of things in the context of competitive strategy: input. We can learn so much from customers. Take customer feedback, for example, or win-loss analysis. When we do win-loss, it's in hindsight, because we lost or we won the deal. We have feedback, but we can be more upfront about it, right? But at least we analyse it from the customer's perspective: what worked for them, what didn't work, why we won those customers or why we lost. And a lot of it is about the experience they had with us. It's less about, let's say, one feature or something like that."
+  },
+  {
+   "t": 695,
+   "speaker": "Eslam",
+   "text": "Yes, absolutely."
+  },
+  {
+   "t": 696,
+   "speaker": "Fouad",
+   "text": "If on the call they don't feel genuinely valued as a customer, if the whole experience doesn't reflect that, in the product, the pricing, the interaction, everything, you lose the customer. So part of my previous roles as well, when I was running win-loss, it was for the whole organisation. And I was working closely with customer success, because there was input from them and then output to them. When we're talking about tying it to the decision making, we bring all that knowledge about what customers are saying to the decision makers. If they make the right decision, we can bring it back to the customers. And what I love is the sequence: we listen to you, and we do something about what you're saying, whether it's about pricing, whether it's about product, whether it's about messaging. So at the end, you have a customer who pays. Otherwise, you go out of business."
+  },
+  {
+   "t": 755,
+   "speaker": "Eslam",
+   "text": "Closing the loop is a must here. This is exactly what we always speak about in the CX space. I'm really interested in whether you have an example, because again, you have that vast experience across 20 years, of a time where the data was available, the intelligence was available, but because of this old, rigid process of decision, they ignored the data and decided to go with a gut feeling or prior experience. Again, we don't have to name any company. I'm just really interested to know if you had any experience around that."
+  },
+  {
+   "t": 782,
+   "speaker": "Fouad",
+   "text": "Okay, so here's the thing. I've been part of decision-making committees as part of my role. And it was always about, \"Here's what you're focusing on, and here's what we're bringing to the table to tell you that it's okay for you to take that decision, or to just stop it, if you're going in one direction.\" So here's one example: M&A versus partnership. In one situation, a company I was working for was contemplating an acquisition of a smaller company, a way smaller company. And the company looked very good. I mean, you know how it is in M&A. The company wanted to be acquired. They showed their best face, and everything is good. But as part of the due diligence, we researched that company, we researched its competition and the market, we analysed all of that and we brought it to the decision making. And part of that recommendation was to say, \"Don't go for an acquisition. The risk level is high. Go for a light partnership to start with.\" A light partnership would be just having some joint marketing, promotion and things like that. Learn to crawl, then learn to walk, then after that, run. And long story short, the M&A never happened. And it was the best decision for them, because after, when the partnership was deployed, they discovered many, many things that they didn't see before. And it's so hard to see that beforehand, in the M&A part of the conversation. So that's one, very quickly. I have plenty of other examples."
+  },
+  {
+   "t": 899,
+   "speaker": "Eslam",
+   "text": "No, I think it's a great way to show the cost of something that's really that obvious: because you missed it, what can the cost be? I love the way we've talked about the context, and I would say even the problem. Now I would love to switch a little bit more to how to make a decision more auditable, how to make it more like a solution. You have a concept that you refer to, called the decision record. And I would love it if you could explain it to our audience. What does it mean? And what does the actual process look like?"
+  },
+  {
+   "t": 927,
+   "speaker": "Fouad",
+   "text": "Of course. So first of all, it's one question that I always ask myself, and it wasn't as clear as it is now. But look, for everything that we do, go to any organisation and tell them, \"Show me the decision you made. The record.\" I mean, even just a piece of paper or a slide to say: this is the decision, these are the stakeholders involved, this is the evidence we had, internal and external. Internal evidence about our capacity to execute on that decision, and the external evidence that we need to make the decision. The action plan, the metrics of success, the timeline, when to update it. And most importantly, who owns that decision? And it's not just in the performance review. It's when you're making that call. And now it's starting to pop up more than before. And you will guess it: it's about AI. Because AI is making everything more traceable. Agents are taking on a lot more than before, so companies want to trace whatever decision the agent is making. Anthropic, for example, they released recently a decision MD, which is a file where any agent records all the decisions they're making. So it was really about that. How can you improve something that you don't track, that you don't record? And I learned a lot about this from the critical event management space. I worked for a company before in that space, doing incident management, mass notification, et cetera. And the incident was a unit. You have one incident and everything around it. You create the record of that incident. And in the future, if you have another incident, you bring back that record with everything that was used to resolve it. Say you have a flooding situation, and you know exactly how to keep people safe from the flood. The system automatically brings that back, to learn from it. So the next time the same situation occurs, you know how to solve it, and you do it faster. For me, the decision should be exactly the same thing. You made the decision, good or bad. You have the homework, you have the execution. For the next decision in the same space, if it's about product, you need to refer to all the decisions before. And the system will help you to do that."
+  },
+  {
+   "t": 1095,
+   "speaker": "Eslam",
+   "text": "I love that, because the way that you just described it, it actually eliminates what we call outcome bias. I usually use a soccer or football analogy. You always look at the result. You don't know how the match happened, but your team might have missed so many chances, didn't score the goal and lost one nil. And you're thinking, \"Oh my God, this is actually a really bad result.\" But the reality is a different story. What you're telling me is to document throughout my process of getting to the decision. What were the assumptions? What were the alternatives? And why did I make the decision? So when I reflect back, maybe a year or two years later, I don't fall into the same fallacy of, \"Look, did it work or not work?\" I look at what the process was at that time. Because, again, it might be the right call but the wrong timing. And there can be a lesson learned from it. But I do have to ask, Fouad, and I'm going to be the devil's advocate here, I hope you don't mind. If I'm a CEO, you're creating more paperwork for me, right? Because if we're sitting in a meeting room on strategy day, I don't have the time. I don't want us to be documenting minutes throughout that process. So how would you overcome that argument: \"Hey, I don't have the time. I'm running at a hundred miles an hour here. I need to be quick\"?"
+  },
+  {
+   "t": 1166,
+   "speaker": "Fouad",
+   "text": "Well, thank you for the setup, because I like what's coming next. And to be completely honest with you, this is why I was thinking of the platform. Actually, it was a platform that I thought of a long time ago. And whether it's the platform I'm working on or any other platform, I believe the decision management space will become something major in the market. Why? Because you're right. You don't have to do things manually, especially with the technology that exists. But you must keep a trace of the decision and everything around it: the memory of the company. This is the only way to improve it over time. So a platform like what I'm working on is there to make sure that the system automatically, without too much human intervention, captures all the knowledge, external and internal, and analyses all that knowledge with the human in the loop. Always a human in the loop, at the beginning and at the end. So you let the agents go do the work, and then you come back and you vet it, you check it, you verify it and you challenge it. And you put in place agents to challenge that work. But ultimately, it's a mix between the platform and agents, plus the humans, to support that record creation and management over time. Because we don't have time, and things are so fast. I mean, just this meeting. If we have the recording and we have the transcript, of course we will not take notes as we used to do back in the day."
+  },
+  {
+   "t": 1265,
+   "speaker": "Eslam",
+   "text": "Absolutely true."
+  },
+  {
+   "t": 1266,
+   "speaker": "Fouad",
+   "text": "But those notes, what are we going to do about them? So imagine today we have a decision to make, and we have that conversation recorded. That conversation already gives us a lot of context about the decision. So the system will take back the information and knowledge, plus everything around the company, and ensure that the record is built properly."
+  },
+  {
+   "t": 1290,
+   "speaker": "Eslam",
+   "text": "That's a great way of looking at it, right? I love this. So basically, you're asking me, as a CEO, or as a function owner, or as a business owner, to break down my decision and to record it in the system: what the decision was, what the signals were, what the assumptions were, and what I would revisit. The first question I have to ask, because you've now solved my first problem with automation: why do I need to revisit my decision?"
+  },
+  {
+   "t": 1322,
+   "speaker": "Fouad",
+   "text": "Because we make a lot of wrong decisions, even if we don't know it. As you said, the outcome, or \"resulting\". Here's the thing: are the results because we made the right decisions, or luck?"
+  },
+  {
+   "t": 1342,
+   "speaker": "Eslam",
+   "text": "True. You're absolutely right."
+  },
+  {
+   "t": 1345,
+   "speaker": "Fouad",
+   "text": "And there's a very good book, by the way, Thinking in Bets. I think it's a very good book, because it talks about this, about resulting and outcome. It's not because we had a good outcome that our process is good. It's randomness. A certain level of randomness is fine, but it's not a plan, okay? And we can develop some reflexes over time in making decisions. Most companies, by the way, develop that over time. But still, they have no way to reassess whether it's working or not. So to revisit, to give yourself some time to revisit and an owner, is to say, \"Let's reassess.\" And there are conditions, by the way, and criteria, to see whether we will exit, pivot or persevere. Because sometimes, if it's not working, you don't want to wait until the end of the year to just realise, \"Oh, this year was bad because we made this one mistake.\" So yes, it's part of decision management."
+  },
+  {
+   "t": 1414,
+   "speaker": "Eslam",
+   "text": "I love that. But again, I'm going to be the devil's advocate, because I love this concept, so I want to ask the question that maybe the listeners will be asking here. As a company, or maybe as a function leader, I'm being asked for results, results, results, because right now we are all asked to do way more with fewer resources. We always focus on the results. How do I assess the quality of the decision regardless of how it turned out? Basically, how do I separate a decision from its outcome?"
+  },
+  {
+   "t": 1447,
+   "speaker": "Fouad",
+   "text": "So actually, even if you forget the result for a moment, the basic question you need to ask yourself is: did you consider at least 70% of what you needed to consider in making that decision?"
+  },
+  {
+   "t": 1463,
+   "speaker": "Eslam",
+   "text": "Fantastic, yeah."
+  },
+  {
+   "t": 1464,
+   "speaker": "Fouad",
+   "text": "So it's like a checklist for decision making. If you take NASA, for example, to send a team to the moon, you can't use any kind of randomness in that. It's a checklist. And this is what it is about. There's another book called You're About to Make a Terrible Mistake. I'm citing it to give credit to the author, because I took this example from there. You need a checklist. And for business decisions, you need a checklist too. So the ingredients, as I mentioned before, go into the decision record: the evidence, the assumptions, what options you considered, who's the owner, the timeline, the risk, the mitigation, when we revisit it. When you have those things, you are giving yourself more input, ingredients and context to reduce the randomness in making that decision. So I would start with that: did you go through these? If you did, and you made a wrong decision, believe me, you will learn more than if it was just a conversation, a debate, and finally the highest paid person said, \"I know the market, I know what's happening, so we'll go with my way and we'll see how it goes.\""
+  },
+  {
+   "t": 1544,
+   "speaker": "Eslam",
+   "text": "That's true. I love that, because it links to the idea of the team culture, right? Again, if you only look at the results, we have to be risk averse. I want the safe options. I will only try to do what I have done before, what worked before, versus trying something new where I have the right data and the right intelligence. I would love it if you could share with us an example where a good decision had a bad outcome, and you actually revisited that process, with the decision process in hand, and reverse engineered it. When you look back through the process, you can see it was actually a good call, and it was just the wrong timing or bad luck at that time."
+  },
+  {
+   "t": 1590,
+   "speaker": "Fouad",
+   "text": "Sure. Yeah, I have a specific example of that. It was a company I was working for, and it was about a product launch. And I was really involved in managing that whole project. So we did the analysis about the market, the competitors, what the customers were looking for, and it was complementary to the offering we had. There was a lot on pricing, and we had our checklists and everything that was involved with the programme. And the launch came, and it didn't fly. It didn't fly as expected. The market was crowded, but not that crowded, so there was space there. And the thing that I think made a real difference is that, at some point, we had the conversation with our equivalent of a CEO, who realised, \"Look, we invested this amount of money. I'm not going to wait for a year. So let's give ourselves two more months. Here are all the activities, everything that we need to do to give it the best chance ever to succeed. But after those two months, if it's not going well, that's it.\" And it wasn't two months from the launch. We gave it more time, I mean roughly six months, something like that. It was a great time to get in the market. Now, in hindsight, it was very simple. The budget for marketing, to fight with other players, wasn't enough. It's always the case. To build the brand awareness, to generate some leads and some traction for the product, the budget wasn't enough, and it wasn't possible to get more. So that's in hindsight. And I got that answer because we had analysed everything. I believe going there was the right call. But the market sometimes can humble you. The market doesn't lie."
+  },
+  {
+   "t": 1730,
+   "speaker": "Eslam",
+   "text": "Yeah, that's very true. I always say that's the ultimate test. Once you go to the market, that's how it goes. This is going really great and I'm really enjoying it. I could ask a million questions, and I could go on for hours, but I'm really conscious of time as well. I love that we talked about the problem, and we talked about the solution, with that decision process that you laid out. And you've also spoken about how we can overcome the problem of being overloaded by information, by automating it through a platform like yours. But the moment that you mention AI, the question of ownership and accountability shows up straight away. Because there is this tendency we call automation bias. When it's automated, no one is accountable for it. And when it fails, we go to the nearest person to it and we just blame him or her. \"It's not me, it's my agent.\" So how would you address that kind of big problem around automation bias?"
+  },
+  {
+   "t": 1787,
+   "speaker": "Fouad",
+   "text": "So here, beyond the platform, it's really about the problem I want to help to solve. It's about how decisions are made. And I truly believe in it. This is not the Silicon Valley sentence, \"make the world a better place\". I think we can make the world a better place with better decisions."
+  },
+  {
+   "t": 1808,
+   "speaker": "Eslam",
+   "text": "Love that."
+  },
+  {
+   "t": 1810,
+   "speaker": "Fouad",
+   "text": "And we need to make better decisions, and we need to execute them better. So for the framework, I just like piecing together different pieces of knowledge that I acquired over time. It's what I call the DADA framework, D-A-D-A. It's discover, analyse, decide, act. And when it comes to AI, here's the link: each step of the process starts with the human and ends with the human, and you have the agents in the middle. So in the beginning, you set the expectations, the goal, what you expect as output. You give it to agents, and you have humans in the loop. It can be humans and agents working in the same platform together. And then humans come back for each step. Take discovery: you discover a market landscape, a competitive landscape, the technology in your space, the regulation and things like that. You set the expectation, because you know your organisation, and you make it as precise and as good as possible, so you get the right knowledge about it. And then you come back and you say, \"Okay, what you found here, this is good, this is not good, and here you have to go deeper.\" You can red team it. This is a capability where, whatever one agent finds, you put another agent on to challenge it. You make it adversarial. And then you check that conversation, and you will find out that the first version, you know, agents are kind of schizophrenic or something like that."
+  },
+  {
+   "t": 1918,
+   "speaker": "Eslam",
+   "text": "I love that metaphor."
+  },
+  {
+   "t": 1920,
+   "speaker": "Fouad",
+   "text": "They give you an answer. You tell them, \"Are you sure? Can you check again?\" And the agent would say, \"Oh, no, you're right, I'm wrong.\" So at each step, discover, analyse, decide, act, you have a human in the loop at the beginning and at the end. It's to ensure that ownership stays in human hands, and humans stay in the driver's seat of decision and execution. Otherwise, it's the wild west. Agents can do whatever they want."
+  },
+  {
+   "t": 1958,
+   "speaker": "Eslam",
+   "text": "That's a great way of putting it. And if you don't mind, I would like to dig deeper into this, because I'm really keen to understand how a platform like Otin.ai approaches the line between recommending and deciding. I understand there is a human element that is going to be there to support and to monitor, but when it gets to the final outcome, is that going to be in the form of a recommendation, or in the form of a decision?"
+  },
+  {
+   "t": 1982,
+   "speaker": "Fouad",
+   "text": "Sure. Very simple. You have two steps when it comes to the decision. So here is how it's structured, and really, it's a mental structure more than a product structure. First, you have the context. The context is everything about your own company. That is gathered as well, to confirm that what you know inside is reflected outside. You have your market, your competitors, your buyers, which are organisations and people, technology, regulation, whatever. And then you have what we call outside: learning from the outside. And then you have the decision section. In the decision section, you have the draft and you have the memo. And from the draft to the memo, you have a human. Nothing happens unless a human goes to the draft, and there is a bottom panel saying approve, reject, ask a subject matter expert, trigger a vote, delegate to someone. Or, if you want to automate, trigger an agent council: a bunch of agents within the platform debating between themselves, and then you have the orchestrator giving you the final call, let's say, of those agents. But you still have to approve it. So the gate is really at the draft. Everything that can be generated by AI lands in the draft, but you have to intervene as a human, and the one who's accepting or refusing becomes the owner of that decision. So two years down the road, you will find that Eslam was the one who decided to reject that decision. And you have, of course, the place to document that, to say, \"My rationale, my reasoning, is that based on the evidence we have, based on what I know about the company, this is not the right call.\" Simple like that. And anyone can find that trace."
+  },
+  {
+   "t": 2101,
+   "speaker": "Eslam",
+   "text": "That's great. Let's take that last line. Let's imagine that I've used the platform and I disagree with the recommendation. What is the thought process then? Do I just go with my gut feeling in that case? Or do I have to start from the beginning and gather more information, to get to a decision that we're all comfortable with?"
+  },
+  {
+   "t": 2126,
+   "speaker": "Fouad",
+   "text": "So, yeah, there are two ways. You can reopen the decision after a while, revisit it, right? Because your decision was recorded. You said no, thumbs down. So it's in the system, and you see the whole track of when it was created, why, et cetera. The second one is that you can create a new one in the system, because it's both: either generated by the system, or you have the human come in and document everything. And once it's part of the draft, everything that is available for generated decisions is available to you: the red teaming, the adversarial and the council. So you can come tomorrow and say, \"I think we should go after this market.\" You just write it down, provide the context, click on submit, and then you can submit it to the council. And the council will analyse it and dissect it, with your markets and competitors, et cetera, to say this makes sense or doesn't make sense. And after that, they come back to you with their recommendation and say, \"Hey, I don't like it.\""
+  },
+  {
+   "t": 2198,
+   "speaker": "Eslam",
+   "text": "I love how you took a very complicated and sometimes, or rather all the time, time-consuming process, from documenting to debating, and made all the information available. So you can have one conversation, or multiple conversations, around that decision, to get to one that everyone is comfortable with. I would love it if you could share with us an example, to bring it to life: a complex decision where one of your customers, even a B2B customer, used your platform to get to a recommendation, or a co-designed decision between humans and your platform."
+  },
+  {
+   "t": 2241,
+   "speaker": "Fouad",
+   "text": "Actually, for the platform, it's still early stage, so examples about those customers are in the pipeline. We're discovering them through the analytics and things like that. But think of a pricing decision about a product. You know your product. You know the pricing you have. You're not sure about who's offering what price in the market. So you ship that decision to the platform. And basically, you already have information about what competitors are doing in terms of pricing in the market, the psychological pricing, which was all analysed during the process. So you have the context layer already in the platform, and it's updated on a regular basis, so you don't have to do the deep research all the time. And you have so many data points for that pricing decision, or anything related to pricing, that you can just surface for your decision. And then from there, I have examples where you can see the price needs to drop by five per cent or something like that, just to conform with the customer's willingness to pay. Because maybe your company was the leader in the market at some point, but now you have a lot of competition, especially with AI, and you can't command the same price as before. So the decision draft will show: here's the decision about dropping five per cent, here's the reasoning behind it, and here are the three options. Whether you reshape the pricing, so you move part of the price to another place, whether you drop it by five per cent and that's it, or you do nothing. And to choose between those three options, you have a decision matrix, which has the criteria selected, and you have a ranking and a score. So the system shows which option, with the data in the system and the reasoning, would have the highest probability of success. So you can imagine all the ingredients you have, rather than saying, \"What do we do about that? Let's check a report from the competitive intelligence guys.\""
+  },
+  {
+   "t": 2400,
+   "speaker": "Eslam",
+   "text": "Yes, absolutely. I love how you build that. What you have built is a toolbox that has all the right tools, a click away, ready for me to view, to review and even to reassess any decision that I make. Which is great, because you looked at the process rather than the outcome. I love that."
+  },
+  {
+   "t": 2419,
+   "speaker": "Fouad",
+   "text": "Honestly, sometimes, jokingly, I like to think of it as Roblox for decision making."
+  },
+  {
+   "t": 2426,
+   "speaker": "Eslam",
+   "text": "Which it is. In a way, it's extremely important, and it's a big problem that most of us, as business owners or as function owners, face every day. Now, I would like to wrap it up by going back to our audience, because you have given us so much great information and so many great ideas. I want to know: if there's one habit that you would like an executive team to start next week, first thing on Monday, on a strategy day, what would that be?"
+  },
+  {
+   "t": 2456,
+   "speaker": "Fouad",
+   "text": "Listen more to the evidence, to the obvious evidence. I love one sentence from Nassim Nicholas Taleb, the author of The Black Swan and Antifragile. And the sentence is something like: the black swan is only for those who do not know the underlying evidence, the underlying elements leading to that black swan. The turkey's destiny is only a surprise for the turkey, not for the butcher. The butcher knows exactly what will happen. And the turkey would think that the butcher is his best friend, because the butcher is just taking care of the turkey, feeding him and everything, until one day. So for me, it's really about opening their eyes and ears to the evidence. And this may be a big struggle for a lot of executive teams: they overlook the evidence. It's here. It's calling. But you just overlook it. Don't be Kodak. Don't be Microsoft talking about the iPhone. And the videos are out there, right? I have nothing against Microsoft, nor Apple, nor anyone. I'm just citing the example we all know about. So, yeah, listen to the evidence. It's there."
+  },
+  {
+   "t": 2552,
+   "speaker": "Eslam",
+   "text": "I love that. The next one I have, because this is your space: how is AI going to change the decision-making process, with the speed of the development of AI and the models? What is it going to look like, in your own vision, in the next three to five years?"
+  },
+  {
+   "t": 2568,
+   "speaker": "Fouad",
+   "text": "Ask me about the next three to five months. With everything happening, I think I shared it with people: for the first time in my life, I don't feel we have visibility for the next five years. Nobody does. So the only problem I see with AI right now is that a lot of people are just outsourcing their thinking process and decision making to AI. Simple. They don't even criticise. And this is really dangerous. First, it's truth-seeking. If you rely on what Perplexity or any other AI tool brings you as a report, and you take it at face value, this is a big problem. You have to remain the truth seeker. Truth seeker meaning it's not one source. You have to work on different sources. The second thing is the critical thinker: always be critical. You have to be thinking beyond what is already processed for you. And the third one is cognitive atrophy. The muscle we have to think, and to say, \"I call the shots\": if you don't have that, forget it. That I'm afraid of. Not for me personally, although I'm a human, so anything can happen. AI, I think, is a wonderful tool for many things. It's a dangerous thing for human brain outsourcing."
+  },
+  {
+   "t": 2669,
+   "speaker": "Eslam",
+   "text": "Yeah, absolutely."
+  },
+  {
+   "t": 2670,
+   "speaker": "Fouad",
+   "text": "And unfortunately, whatever we can do with neurons as humans, digital neurons, neural networks, can do ultimately. So what makes the difference is that we have the whole context of the world that those models don't have. They have text, they have images, et cetera, but they can't perceive the dynamic of the group. Who hates who within the company? They don't know that yet. Long live the truth seekers and the critical thinkers and the decision makers, because we need to keep that."
+  },
+  {
+   "t": 2709,
+   "speaker": "Eslam",
+   "text": "I love that. Fouad, I can't thank you enough. This has been one of the most wonderful conversations, and I have really enjoyed it. You have left me and the audience with a lot to think about. I wouldn't be surprised if you're going to get so many questions. And if you don't mind, we're going to leave your bio, details and LinkedIn in the show notes. We had an amazing deep dive into the understanding of the decision process. And I do have to say, I could keep talking to you for hours and hours. We can continue this offline. But for our listeners, I'm going to leave Fouad's details. He's the most amazing, friendly guy you can ever speak to. So please feel free to reach out and get to know him more. Fouad, thank you so much. It's been an absolute pleasure, and I hope to talk to you soon."
+  },
+  {
+   "t": 2759,
+   "speaker": "Fouad",
+   "text": "Thank you very much. It was my pleasure. Thank you."
+  },
+  {
+   "t": 2761,
+   "speaker": "Eslam",
+   "text": "Thank you."
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "Good call or good luck?"
+  },
+  {
+   "t": 80,
+   "title": "Competitive intelligence vs decision intelligence"
+  },
+  {
+   "t": 169,
+   "title": "How Fouad got into competitive intelligence"
+  },
+  {
+   "t": 345,
+   "title": "The biggest misconception about intelligence"
+  },
+  {
+   "t": 430,
+   "title": "50 pages, everyone nods: where intelligence loses influence"
+  },
+  {
+   "t": 615,
+   "title": "Bringing the customer into the decision"
+  },
+  {
+   "t": 755,
+   "title": "Acquisition or partnership: when evidence changed the call"
+  },
+  {
+   "t": 899,
+   "title": "The decision record"
+  },
+  {
+   "t": 1095,
+   "title": "Outcome bias: judge the process, not the result"
+  },
+  {
+   "t": 1166,
+   "title": "More paperwork? Agents and the human in the loop"
+  },
+  {
+   "t": 1464,
+   "title": "A checklist for business decisions"
+  },
+  {
+   "t": 1545,
+   "title": "A good decision with a bad outcome"
+  },
+  {
+   "t": 1730,
+   "title": "Who is accountable when AI decides?"
+  },
+  {
+   "t": 1958,
+   "title": "Recommending vs deciding inside Otin"
+  },
+  {
+   "t": 2101,
+   "title": "When you disagree with the recommendation"
+  },
+  {
+   "t": 2249,
+   "title": "A pricing decision, step by step"
+  },
+  {
+   "t": 2400,
+   "title": "Roblox for decisions, and the turkey and the butcher"
+  },
+  {
+   "t": 2568,
+   "title": "Cognitive atrophy: don't outsource your thinking"
+  },
+  {
+   "t": 2709,
+   "title": "Closing thoughts"
+  }
+ ]
+}

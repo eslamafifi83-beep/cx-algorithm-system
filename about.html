@@ -345,6 +345,19 @@ main a:focus-visible,main button:focus-visible{outline:2px solid var(--hi);outli
 @media(max-width:900px){.copy{position:relative}.pane:not(.on){position:absolute;inset:0 0 auto}.footer a{display:inline-flex;align-items:center;min-height:40px}}
 @media(min-width:621px) and (max-width:900px){.shots{grid-template-columns:1fr 1fr}.shot:first-child{grid-column:1/3;aspect-ratio:16/9}}
 @media(max-width:620px){.bk .row .cta-btn{flex:1 1 auto;justify-content:center}}
+/* the companies, in the Work part */
+.firms{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:560px;margin-top:20px}
+.firms button{display:block;padding:4px 0;transition:opacity .35s,transform .35s var(--ease)}
+.firms i{display:block;height:calc(var(--h)*var(--s,1));width:calc(var(--h)*var(--r)*var(--s,1));background:var(--c);-webkit-mask:center/100% 100% no-repeat;mask:center/100% 100% no-repeat;transition:background .35s}
+.firms:hover button,.firms:focus-within button{opacity:.45}
+.firms button:hover,.firms button:focus-visible,.firms button.on{opacity:1!important;transform:translateY(-2px)}
+.firms button:hover i,.firms button:focus-visible i,.firms button.on i{background:var(--hi)}
+.pane .role{font-size:13.5px;line-height:1.4;margin-top:8px;color:var(--muted);min-height:1.4em}
+.pane .role b{color:#fff;font-weight:600}
+@media(min-width:901px){.copy{grid-template-columns:minmax(0,1fr)}.firms{--s:.78;gap:8px}#p1 p:first-of-type{margin-top:12px}#p1 .facts{margin-top:10px;max-width:560px;display:grid;grid-template-columns:1fr 1fr 1.25fr;column-gap:20px}#p1 .facts li{display:block;padding:7px 0 0;font-size:13.5px;line-height:1.4}#p1 .facts b{display:block}}
+@media(min-width:901px) and (max-width:1200px){.firms{--s:.84;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:8px 12px;max-width:380px}#p1 .facts{column-gap:12px}#p1 .facts li{font-size:12.5px}}
+@media(min-width:621px) and (max-width:900px){.firms{--s:.84;gap:10px}}
+@media(max-width:620px){.firms{--s:.84;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:14px 8px}}
 </style>
 <script src="/assets/img.js"></script>
 </head>
@@ -384,7 +397,7 @@ main a:focus-visible,main button:focus-visible{outline:2px solid var(--hi);outli
    <p>I'm a CX and data leader. Over 15 years across <strong>Australia, Europe and the GCC</strong> have taught me that great experiences never come from one element alone. They need the right algorithm of people, data and technology.</p></article>
   <article class="pane" id="p1" role="tabpanel" aria-labelledby="t1"><h2><span class="l1">It started with</span><span class="l2">the work.</span></h2>
    <p>More than 15 years leading customer experience, data and insights with large organisations across <strong>financial services, government and travel</strong>, with three Australian CX Awards along the way.</p>
-   <!--ORGS-->
+   <div class="where"><ul class="firms"><li><button type="button" aria-label="Acenda Life: Enterprise strategic insights" data-n="Acenda Life" data-r="Enterprise strategic insights" style="--c:#7DBCFF;--r:3.9397;--h:31px"><i style="-webkit-mask-image:url(/assets/host/work/acenda-life.svg);mask-image:url(/assets/host/work/acenda-life.svg)"></i></button></li><li><button type="button" aria-label="World Journeys: Board member" data-n="World Journeys" data-r="Board member" style="--c:#A3CEFB;--r:2.4658;--h:32px"><i style="-webkit-mask-image:url(/assets/host/work/world-journeys.webp);mask-image:url(/assets/host/work/world-journeys.webp)"></i></button></li><li><button type="button" aria-label="legalsuper: Customer experience, data and insights" data-n="legalsuper" data-r="Customer experience, data and insights" style="--c:#C2DAF6;--r:6.2162;--h:23px"><i style="-webkit-mask-image:url(/assets/host/work/legalsuper.svg);mask-image:url(/assets/host/work/legalsuper.svg)"></i></button></li><li><button type="button" aria-label="ISG: Senior consultant" data-n="ISG" data-r="Senior consultant" style="--c:#F1EEE6;--r:1.4875;--h:37px"><i style="-webkit-mask-image:url(/assets/host/work/isg.webp);mask-image:url(/assets/host/work/isg.webp)"></i></button></li><li><button type="button" aria-label="Hume City Council: Research and evaluation" data-n="Hume City Council" data-r="Research and evaluation" style="--c:#F3DAAC;--r:1.9594;--h:44px"><i style="-webkit-mask-image:url(/assets/host/work/hume-city-council.webp);mask-image:url(/assets/host/work/hume-city-council.webp)"></i></button></li><li><button type="button" aria-label="Global Travel Solutions: Global marketing manager" data-n="Global Travel Solutions" data-r="Global marketing manager" style="--c:#EFBB62;--r:1.9438;--h:43px"><i style="-webkit-mask-image:url(/assets/host/work/global-travel-solutions.webp);mask-image:url(/assets/host/work/global-travel-solutions.webp)"></i></button></li></ul><p class="role" aria-hidden="true">Where I work, where I have worked, and a board seat</p></div>
    <ul class="facts"><li><b>2023</b>Best CX Transformation</li><li><b>2022</b>Best CX Transformation</li><li><b>2022</b>Best Use of Customer Data and Insights</li></ul></article>
   <article class="pane" id="p2" role="tabpanel" aria-labelledby="t2"><h2><span class="l1">And I never stopped</span><span class="l2">learning.</span></h2>
    <p>My PhD explored how AI and machine learning can shape customer experience and marketing strategy.</p>
@@ -498,6 +511,11 @@ fetch('/api/content',{cache:'no-store'}).then(function(r){return r.json()}).then
 }).catch(function(){});
 
 var t=$('navToggle');if(t){t.addEventListener('click',function(){t.setAttribute('aria-expanded',String($('siteNav').classList.toggle('open')))})}
+})();
+(function(){var r=document.querySelector('.role'),d=r.textContent,b=[].slice.call(document.querySelectorAll('.firms button'));
+function show(e){b.forEach(function(x){x.classList.toggle('on',x===e)});if(e){r.innerHTML='<b></b>';r.firstChild.textContent=e.dataset.n;r.append(', '+e.dataset.r.charAt(0).toLowerCase()+e.dataset.r.slice(1))}else r.textContent=d}
+b.forEach(function(e){e.addEventListener('pointerenter',function(v){if(v.pointerType==='mouse')show(e)});e.addEventListener('focus',function(){show(e)});e.addEventListener('click',function(){show(e)})});
+document.querySelector('.firms').addEventListener('pointerleave',function(v){if(v.pointerType==='mouse')show(null)});document.querySelector('.firms').addEventListener('focusout',function(v){if(!v.currentTarget.contains(v.relatedTarget))show(null)});
 })();
 </script>
 

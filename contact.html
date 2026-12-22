@@ -32,7 +32,7 @@
       "name": "What is The CX Algorithm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 35 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript."
+        "text": "A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 45 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript."
       }
     },
     {
@@ -74,14 +74,6 @@
         "@type": "Answer",
         "text": "Yes, a 4-page PDF about the podcast, its guests and the host: download the press kit (https://www.thecxalgorithm.com/press-kit)."
       }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I get in touch?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Email hello@thecxalgorithm.com or use the form on the contact page (https://www.thecxalgorithm.com/contact) for speaking, guest pitches, partnerships and press."
-      }
     }
   ]
 }
@@ -103,6 +95,7 @@
 <meta name="twitter:image" content="https://www.thecxalgorithm.com/assets/og-image.png" />
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="alternate" type="application/rss+xml" title="The CX Algorithm Podcast" href="https://anchor.fm/s/10dcc5b9c/podcast/rss" />
+<link rel="preload" as="image" href="/assets/host/cut.webp" fetchpriority="high" />
 <link rel="preload" as="image" href="/_vercel/image?url=%2Fassets%2Flogo.png&amp;w=828&amp;q=80" fetchpriority="high" />
 <link rel="preload" href="/assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -120,45 +113,49 @@
 @font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/poppins-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/poppins-800-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/poppins-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Oswald';font-weight:200 700;font-display:swap;src:url(/assets/fonts/oswald-latin.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:normal;font-display:swap;src:url(/assets/fonts/instrument-serif-400-latin.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-display:swap;src:url(/assets/fonts/instrument-serif-400-italic-latin.woff2) format('woff2')}
 @font-face{font-family:'Poppins Fallback';src:local('Arial');ascent-override:92.33%;descent-override:30.78%;line-gap-override:8.79%;size-adjust:113.73%}
 </style>
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="preload" href="/assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/instrument-serif-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin />
 <style>
   :root {
     --midnight: #0C1128;
     --midnight-deep: #090D20;
-    --panel: #121938;
-    --card: #151D42;
+    --ink-deep: #080B1C;
     --gold: #E9A33D;
     --gold-light: #F4C069;
-    --gold-deep: #C9862A;
     --blue: #6FA8DC;
     --blue-light: #9CC4E8;
     --text: #F2F1EC;
     --muted: #A7ADC9;
+    --faint: #7480A3;
     --hairline: rgba(242, 241, 236, 0.10);
     --hairline-gold: rgba(233, 163, 61, 0.35);
     --display: "Poppins", "Poppins Fallback", system-ui, sans-serif;
     --body: "Poppins", "Poppins Fallback", system-ui, sans-serif;
-    --mono: "Poppins", "Poppins Fallback", system-ui, sans-serif;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
     --gutter: clamp(1.25rem, 5vw, 4.5rem);
+    --header-h: 5.25rem;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  ul { list-style: none; }
   body {
     font-family: var(--body);
-    background:
-      radial-gradient(120% 50% at 80% 0%, rgba(59, 78, 158, 0.30), transparent 65%),
-      var(--midnight);
+    background: var(--midnight);
     color: var(--text);
-    line-height: 1.7;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
   .container { max-width: 1360px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
   ::selection { background: var(--gold); color: var(--midnight); }
-  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
 
   .site-header {
     position: sticky; top: 0; z-index: 90;
@@ -166,7 +163,7 @@
     backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--hairline);
   }
-  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 5.25rem; }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: var(--header-h); }
   .brand { display: flex; align-items: center; gap: 0.875rem; text-decoration: none; color: var(--text); flex: none; }
   .brand-mark { width: 46px; height: 46px; border-radius: 12px; display: block; }
   .brand-name { font-family: var(--display); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em; line-height: 1.45; text-transform: uppercase; }
@@ -180,229 +177,125 @@
   .site-nav a::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 100%; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.3s var(--ease); }
   .site-nav a:hover { opacity: 1; color: var(--gold-light); }
   .site-nav a:hover::after, .site-nav a[aria-current="page"]::after { transform: scaleX(1); }
-  .site-nav a[aria-current="page"] { opacity: 1; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.625rem;
     font-family: var(--display); font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.1em; text-transform: uppercase;
-    padding: 0.875rem 1.75rem; border-radius: 999px; text-decoration: none; cursor: pointer; border: none; min-height: 44px;
-    transition: transform 0.2s var(--ease), box-shadow 0.3s var(--ease), filter 0.2s var(--ease);
+    padding: 0.875rem 1.75rem; border-radius: 999px; text-decoration: none; cursor: pointer; border: none; min-height: 48px; white-space: nowrap;
+    transition: transform 0.2s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease), color 0.3s var(--ease);
   }
-  .btn-gold { background: linear-gradient(180deg, var(--gold-light), var(--gold)); color: #2A1D05; box-shadow: 0 6px 24px rgba(233, 163, 61, 0.28); }
-  .btn-gold:hover { box-shadow: 0 10px 32px rgba(233, 163, 61, 0.42); transform: translateY(-1px); }
-  .btn-gold:disabled { opacity: 0.6; cursor: wait; transform: none; }
+  .site-header .btn { min-height: 44px; }
+  .btn-gold { background: linear-gradient(180deg, var(--gold-light), var(--gold)); color: #2A1D05; box-shadow: 0 8px 28px rgba(233, 163, 61, 0.3); }
+  .btn-gold:hover { box-shadow: 0 12px 34px rgba(233, 163, 61, 0.45); transform: translateY(-1px); }
+  .btn-outline { background: rgba(12, 17, 40, 0.35); color: var(--text); border: 1.5px solid rgba(255, 255, 255, 0.22); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); }
 
-  main { padding-bottom: clamp(3.25rem, 6vw, 5.25rem); }
 
-  /* Header */
-  .contact-head { text-align: center; padding: clamp(2.75rem, 5.5vw, 4.125rem) 0 0.5rem; }
-  .kicker { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.4em; color: var(--gold); text-transform: uppercase; }
-  .contact-head h1 {
-    font-family: var(--display); font-weight: 800;
-    font-size: clamp(2rem, 4.6vw, 3.5rem);
-    line-height: 1.08; letter-spacing: -0.02em;
-    max-width: 20ch; margin: 1.1rem auto 1.25rem;
-  }
-  .contact-head .sub { color: var(--muted); font-size: 1.0625rem; max-width: 56ch; margin: 0 auto; }
-
-  /* Two ways in: book a call / send a message */
-  .ways { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 920px; margin: clamp(2rem, 4.5vw, 2.75rem) auto 0; }
-  .way {
-    display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem;
-    padding: 1.75rem 1.75rem 1.625rem; border-radius: 20px; text-decoration: none; color: var(--text);
-    background: rgba(255, 255, 255, 0.035); border: 1.5px solid rgba(255, 255, 255, 0.1);
-    transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease);
-  }
-  .way:hover { transform: translateY(-3px); border-color: rgba(233, 163, 61, 0.6); }
-  .way:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
-  .way-book { border-color: rgba(233, 163, 61, 0.75); background: rgba(233, 163, 61, 0.09); box-shadow: 0 20px 50px -28px rgba(233, 163, 61, 0.5); }
-  .way-icon { width: 50px; height: 50px; border-radius: 14px; background: rgba(233, 163, 61, 0.12); display: grid; place-items: center; margin-bottom: 0.5rem; }
-  .way-title { font-family: var(--display); font-size: 1.3rem; font-weight: 700; }
-  .way-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.55; flex: 1; }
-  .way-btn { margin-top: 0.875rem; pointer-events: none; }
-  .way-outline { border: 1.5px solid rgba(233, 163, 61, 0.55); color: var(--gold-light); background: transparent; }
-  .msg-head { font-family: var(--display); font-size: clamp(1.35rem, 2.4vw, 1.75rem); font-weight: 700; text-align: center; margin-top: clamp(3rem, 6vw, 4.5rem); scroll-margin-top: 6.5rem; }
-  .msg-head + .contact-grid { margin-top: 1.75rem; }
-
-  /* "About" pills inside the message form (optional topic) */
-  .about-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; margin-bottom: 0.875rem; }
-  .about-label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
-  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
-  .pill {
-    font-family: var(--body); font-size: 0.875rem; font-weight: 500; color: var(--text); cursor: pointer;
-    padding: 0.5rem 1rem; min-height: 40px; border-radius: 999px; background: rgba(255, 255, 255, 0.04);
-    border: 1.5px solid rgba(255, 255, 255, 0.14); transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
-  }
-  .pill:hover { border-color: rgba(233, 163, 61, 0.6); }
-  .pill:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-  .pill[aria-checked="true"] { background: var(--gold); border-color: var(--gold); color: #2A1D05; font-weight: 600; }
-
-  /* Form + sidebar */
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1.55fr 1fr;
-    gap: clamp(1.5rem, 3vw, 2.5rem);
-    align-items: start;
-    padding-top: clamp(1.75rem, 3.5vw, 2.5rem);
-  }
-  .form-card {
-    border-radius: 22px;
-    padding: clamp(1.5rem, 3vw, 2.5rem);
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-  }
-  .form-title-row { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
-  .form-title-row .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex: none; }
-  .form-title-row h2 { font-family: var(--display); font-size: 1.5rem; font-weight: 700; }
-  .form-blurb { color: var(--muted); font-size: 0.9375rem; margin-bottom: 1.875rem; }
-  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .field label { display: block; color: #C4D0E5; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.03em; margin-bottom: 8px; }
-  .cx-in {
-    width: 100%;
-    padding: 14px 16px;
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    color: #EEF3FA;
-    font-family: var(--body);
-    font-size: 0.9375rem;
-    outline: none;
-    transition: border-color 0.18s ease, background 0.18s ease;
-  }
-  .cx-in::placeholder { color: #6F83A6; }
-  .cx-in:focus { border-color: rgba(233, 163, 61, 0.7); background: rgba(233, 163, 61, 0.06); }
-  .cx-in.invalid { border-color: rgba(224, 96, 96, 0.7); }
-  textarea.cx-in { resize: vertical; min-height: 130px; }
-  .form-foot { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 1.75rem; flex-wrap: wrap; }
-  .prefer { display: flex; align-items: center; gap: 10px; color: #7F92B3; font-size: 0.8125rem; }
-  .prefer strong { color: #CFD8E6; font-weight: 600; }
-  .form-status { font-size: 0.85rem; margin-top: 0.875rem; }
-  .form-status.err { color: #E06060; }
-  .success-card { text-align: center; padding: 3rem 1.5rem; }
-  .success-card .big-tick {
-    width: 64px; height: 64px; border-radius: 50%;
-    background: var(--gold);
-    display: grid; place-items: center;
-    margin: 0 auto 1.25rem;
-  }
-  .success-card h2 { font-family: var(--display); font-weight: 700; font-size: 1.5rem; margin-bottom: 0.5rem; }
-  .success-card p { color: var(--muted); max-width: 44ch; margin: 0 auto 1.5rem; }
-
-  /* Sidebar */
-  .sidebar { display: flex; flex-direction: column; gap: 20px; }
-  .expect-card {
-    border-radius: 20px; padding: 1.875rem;
-    background: linear-gradient(150deg, rgba(233, 163, 61, 0.1), rgba(74, 110, 180, 0.05));
-    border: 1px solid rgba(233, 163, 61, 0.2);
-  }
-  .expect-card h2, .host-card h2, .expect-card h3, .host-card h3 { font-family: var(--display); font-size: 1.1rem; font-weight: 700; margin-bottom: 1.25rem; }
-  .expect-row { display: flex; align-items: flex-start; gap: 13px; margin-bottom: 1rem; }
-  .expect-row:last-child { margin-bottom: 0; }
-  .expect-row .tile {
-    flex: none; width: 30px; height: 30px; border-radius: 9px;
-    background: rgba(233, 163, 61, 0.14);
-    display: grid; place-items: center;
-    margin-top: 0.15rem;
-  }
-  .expect-row .t { color: #EEF3FA; font-size: 0.9rem; font-weight: 600; }
-  .expect-row .d { color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
-  .host-card {
-    border-radius: 20px; padding: 1.875rem;
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-  }
-  .host-id { display: flex; align-items: center; gap: 15px; margin-bottom: 1.375rem; }
-  .host-id img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(233, 163, 61, 0.5); }
-  .host-id .n { font-family: var(--display); font-size: 1rem; font-weight: 700; }
-  .host-id .r { color: var(--gold); font-size: 0.8125rem; font-weight: 600; }
-  .host-fact { display: flex; align-items: center; gap: 11px; color: var(--muted); font-size: 0.875rem; margin-bottom: 0.8rem; }
-  .host-fact strong { color: #EEF3FA; font-weight: 600; }
-  .pk-mini { display: flex; align-items: center; gap: 14px; margin: 0.4rem 0 1rem; padding: 12px 14px; border-radius: 14px; text-decoration: none; color: #EEF3FA;
-    background: rgba(233,163,61,0.08); border: 1px solid rgba(233,163,61,0.35); transition: border-color 0.2s, background 0.2s; }
-  .pk-mini:hover { border-color: var(--gold); background: rgba(233,163,61,0.14); }
-  .pk-mini img { width: 44px; height: auto; border-radius: 6px; box-shadow: 0 0 0 2px #131B40; flex: none; }
-  .pk-mini span { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
-  .pk-mini strong { font-size: 0.95rem; }
-  .pk-mini small { color: var(--muted); font-size: 0.78rem; }
-  .pk-mini svg { color: var(--gold-light); flex: none; }
-  .host-socials { display: flex; gap: 12px; margin-top: 1.375rem; }
-  .host-socials a {
-    width: 42px; height: 42px; border-radius: 50%;
-    border: 1px solid rgba(233, 163, 61, 0.45);
-    display: grid; place-items: center;
-    color: var(--gold);
-    transition: background 0.25s var(--ease), color 0.25s var(--ease), transform 0.2s var(--ease);
-  }
-  .host-socials a:hover { background: var(--gold); color: var(--midnight); transform: translateY(-2px); }
-  .host-socials a[hidden] { display: none; }
-
-  .footer { background: var(--midnight-deep); border-top: 1px solid var(--hairline); padding: 2rem 0; margin-top: clamp(2rem, 4vw, 3rem); }
+  .footer { background: var(--midnight-deep); border-top: 1px solid var(--hairline); padding: 2rem 0; }
   .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
   .footer a { color: var(--muted); text-decoration: none; font-family: var(--display); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
   .footer a:hover { color: var(--gold-light); }
-  .footer .copy { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--muted); }
-
-  @media (max-width: 720px) {
-    .ways { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 1024px) {
-    .contact-grid { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 640px) {
-    .fields { grid-template-columns: 1fr; }
-    .field { grid-column: 1 / -1 !important; }
-  }
-  .faq { padding-bottom: clamp(3rem, 7vw, 5.5rem); scroll-margin-top: 6.5rem; }
-  .faq-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(2rem, 5vw, 4.5rem); margin-top: clamp(1.75rem, 4vw, 2.75rem); border-top: 1px solid var(--hairline); }
-  .qa { padding: 1.4rem 0; border-bottom: 1px solid var(--hairline); }
-  .qa h3 { font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: 0.5rem; }
-  .qa p { color: var(--muted); line-height: 1.7; max-width: 62ch; }
-  .qa a { color: var(--gold); }
-
-  .faq .sec-title { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.02em; margin-top: 0.75rem; }
-  @media (max-width: 960px) { .faq-list { grid-template-columns: minmax(0, 1fr); } }
+  .footer .copy { font-size: 0.72rem; letter-spacing: 0.12em; color: var(--muted); }
 
   @media (max-width: 960px) {
     .site-nav { display: none; }
     .site-nav.open {
-      display: flex;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-      height: calc(100dvh - 5.25rem);
-      overflow-y: auto;
+      display: flex; position: absolute; top: 100%; left: 0; right: 0;
+      height: calc(100dvh - var(--header-h)); overflow-y: auto;
       background: var(--midnight-deep);
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-      padding-top: 3rem;
-      gap: 0;
-      z-index: 80;
+      flex-direction: column; align-items: center; justify-content: flex-start;
+      padding-top: 3rem; gap: 0; z-index: 80;
     }
-    .site-nav.open a {
-      font-size: 1.25rem;
-      padding: 1.125rem 0;
-      width: 80%;
-      text-align: center;
-      border-bottom: 1px solid var(--hairline);
-    }
+    .site-nav.open a { font-size: 1.25rem; padding: 1.125rem 0; width: 80%; text-align: center; border-bottom: 1px solid var(--hairline); }
     .header-subscribe { display: none; }
     .mobile-toggle {
-      display: grid;
-      place-items: center;
-      width: 44px; height: 44px;
-      background: transparent;
-      border: 1.5px solid var(--hairline-gold);
-      border-radius: 12px;
-      color: var(--gold);
-      cursor: pointer;
+      display: grid; place-items: center; width: 44px; height: 44px;
+      background: transparent; border: 1.5px solid var(--hairline-gold); border-radius: 12px;
+      color: var(--gold); cursor: pointer;
     }
+
   }
-  @media (prefers-reduced-motion: reduce) {
-    .btn-gold:hover, .host-socials a:hover { transform: none; }
-  }
+
+
+/* ---------- Contact: the host, a soundwave, and one panel to write or book ---------- */
+main{--ink:#070B1E;--navy:#0C1128;--hi:#F5C26B;--soft:#C3CAE4;--muted:#A9B3D6;--dim:#7480A3;--osw:'Oswald',Impact,sans-serif;--ser:'Instrument Serif',Georgia,serif;--pop:var(--body);--ease:cubic-bezier(.2,.8,.2,1);--gut:var(--gutter);display:block;background:var(--navy);color:var(--text);line-height:1.6}
+main img{max-width:100%;display:block}main button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+main a:focus-visible,main button:focus-visible{outline:2px solid var(--hi);outline-offset:4px;border-radius:10px}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:var(--gut)}
+.l1{display:block;font-family:var(--osw);font-weight:600;text-transform:uppercase;line-height:1.04;color:#F4F6FC}
+.l2{display:block;font-family:var(--ser);font-style:italic;font-weight:400;line-height:.92;color:var(--gold);padding-bottom:.08em}
+main a{color:var(--hi);text-underline-offset:4px}
+.scene{position:relative;overflow:hidden;isolation:isolate;height:calc(100svh - 5.25rem);min-height:640px;max-height:860px;
+ background:linear-gradient(180deg,transparent 62%,var(--navy)),radial-gradient(46% 78% at 24% 42%,#1D59B8,transparent 100%),radial-gradient(36% 74% at 84% 42%,#C27C22,transparent 100%),var(--navy)}
+#wv{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.me{position:absolute;z-index:-1;bottom:0;left:46%;height:96%;width:auto;transform:translateX(-50%);max-width:none;-webkit-mask:linear-gradient(#000 74%,transparent 99%);mask:linear-gradient(#000 74%,transparent 99%)}
+.scene .wrap{max-width:1360px;height:100%;display:flex;justify-content:space-between;align-items:center;gap:40px}
+.hi{width:310px;flex:none}
+h1 .l1{font-size:clamp(36px,3.5vw,52px)}h1 .l2{font-size:clamp(66px,6.6vw,98px)}
+.hi p{margin:18px 0 24px;font-size:16px;line-height:1.65;color:#E3E8F7}
+.hi li{list-style:none;font-size:15px;color:#E3E8F7;min-height:36px;display:flex;align-items:center;gap:10px}
+.hi button{color:var(--hi);font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:36px}
+
+.pk{display:flex;align-items:center;gap:16px;max-width:310px;margin-top:16px;padding:12px 16px 12px 12px;border-radius:18px;border:1.5px solid var(--gold);background:rgba(11,16,40,.62);color:#E3E8F7;font-size:14px;line-height:1.45;text-decoration:none;transition:background .3s,box-shadow .3s,transform .3s var(--ease)}
+.pk img{width:54px;height:auto;flex:none;border-radius:6px;transform:rotate(-4deg);box-shadow:0 0 0 1px rgba(195,202,228,.45),0 8px 18px -6px #000;transition:transform .4s var(--ease)}.pk b{display:block;color:var(--hi);font-size:16.5px;font-weight:600;margin-bottom:2px}
+.pk:hover{background:rgba(11,16,40,.86);box-shadow:0 14px 36px -10px rgba(233,163,61,.55);transform:translateY(-2px)}.pk:hover img{transform:rotate(0) scale(1.06)}.pk2{display:none}
+.panel{width:432px;flex:none;border-radius:26px;background:rgba(11,16,40,.86);backdrop-filter:blur(18px);box-shadow:0 40px 80px -40px #000;padding:10px 30px 28px}
+.tabs{display:flex;gap:28px;border-bottom:1px solid rgba(195,202,228,.16);margin-bottom:22px}
+.tabs button{position:relative;min-height:54px;font-size:16px;font-weight:600;color:var(--muted);transition:color .2s}
+.tabs button:hover{color:#fff}.tabs [aria-selected=true]{color:#fff}
+.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .4s var(--ease)}.tabs [aria-selected=true]::after{transform:none}
+.view{min-height:400px;display:flex;flex-direction:column;animation:in .45s var(--ease)}@keyframes in{from{transform:translateY(8px)}}
+.view>p{font-size:15px;color:var(--soft);margin-bottom:18px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:20px}
+.days button{padding:8px 0 10px;border-radius:16px;font-size:14px;color:var(--muted);line-height:1.3;transition:background .2s,color .2s}
+.days b{display:block;font-family:var(--osw);font-weight:500;font-size:24px;color:#fff}
+.days button:hover{background:rgba(195,202,228,.09)}.days [aria-pressed=true]{background:rgba(233,163,61,.18);color:var(--hi)}
+.times{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}
+.times button{min-height:46px;border-radius:99px;background:rgba(195,202,228,.09);font-size:15px;font-weight:500;transition:background .2s,color .2s}
+.times button:hover{background:var(--gold);color:var(--navy)}
+.foot{margin-top:auto;padding-top:20px;font-size:14.5px;color:var(--soft)}
+.slot{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:20px;font-size:17px;font-weight:600;color:#fff}
+.slot button{font-size:14.5px;color:var(--hi);text-decoration:underline;text-underline-offset:4px;min-height:30px;white-space:nowrap}
+.topics{display:flex;flex-wrap:wrap;gap:4px 13px;border:0;margin-bottom:18px}
+.topics label{position:relative;cursor:pointer;font-size:14.5px;color:var(--soft);min-height:34px;display:flex;align-items:center;gap:6px}
+.topics input{appearance:none;width:15px;height:15px;border-radius:50%;border:1.5px solid var(--dim);transition:.2s;cursor:pointer}.topics input:checked{border:5px solid var(--gold)}
+.topics label:hover,.topics label:has(:checked){color:#fff}.topics input:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+/* writing lines: a label and a thin line, nothing around it */
+.ln{display:block;margin-bottom:16px}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ln span{display:block;font-size:14px;color:var(--muted)}
+.ln input,.ln textarea{display:block;width:100%;font:400 16px/1.5 var(--pop);color:#fff;background:none;border:0;border-bottom:1px solid rgba(195,202,228,.34);border-radius:0;padding:5px 0 8px;resize:none;transition:border-color .2s,box-shadow .2s}
+.ln input:hover,.ln textarea:hover{border-color:var(--soft)}
+.ln input:focus,.ln textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 1px 0 var(--gold)}.ln:focus-within span{color:var(--hi)}
+.ln input:-webkit-autofill{-webkit-text-fill-color:#fff;transition:background-color 99999s}
+.ln em{display:none;font-style:normal;font-size:13.5px;color:#FFB0A3;margin-top:5px}.ln.bad em{display:block}.ln.bad input,.ln.bad textarea{border-color:#FF9B8C}
+.go{width:100%;min-height:52px;border-radius:99px;background:var(--gold);color:var(--navy);font-weight:600;font-size:16px;margin-top:auto;transition:box-shadow .3s}.go:hover{box-shadow:0 10px 30px rgba(233,163,61,.35)}
+.done{justify-content:center}.done h2{font-family:var(--ser);font-weight:400;font-size:44px;line-height:1.05;margin-bottom:12px;outline:0}.done img{width:220px;margin:6px 0 24px}.done button{align-self:flex-start;color:var(--hi);font-weight:600;font-size:15px;min-height:44px;text-decoration:underline;text-underline-offset:4px}.done small{color:var(--muted);font-size:13.5px}
+
+.more{background:linear-gradient(180deg,var(--navy),var(--ink));padding-block:clamp(48px,6vw,84px)}
+.more .wrap{max-width:1360px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(28px,5vw,80px)}
+.more h2 .l1{font-size:clamp(28px,2.7vw,40px)}.more h2 .l2{font-size:clamp(42px,4.2vw,62px)}
+details{border-bottom:1px solid rgba(169,179,214,.16)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:58px;font-size:16px;font-weight:500;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:10px;height:10px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s}details[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
+summary:hover{color:var(--hi)}details p{color:var(--soft);font-size:15.5px;line-height:1.65;padding:0 40px 20px 0;max-width:46em}
+@media(max-width:1240px){.hi{width:250px}.panel{width:400px;padding-inline:24px}.me{left:44%}}
+@media(max-width:1100px) and (min-width:861px){.hi{width:200px}.pk{padding:10px;gap:11px}.pk img{width:42px}.pk b{font-size:15px;line-height:1.25}.hi li{flex-wrap:wrap;gap:0 10px}.me{left:43%;height:82%}}
+@media(max-width:860px){
+ .scene{height:auto;max-height:none;min-height:0;background:radial-gradient(90% 300px at 0 190px,#1D59B8,transparent),radial-gradient(80% 300px at 100% 210px,#B9731C,transparent),var(--navy)}
+ .scene .wrap{display:block;padding-block:24px 34px}.me{height:350px;top:14px;bottom:auto;left:66%}.view{min-height:0}.tabs{gap:20px}.tabs button{font-size:15px;white-space:nowrap}.go{margin-top:8px}#wv{height:420px}
+ .hi{width:auto}.hi h1{min-height:262px}.hi p,.hi ul,.hi .pk{display:none}.pk2{display:block}.pk{max-width:none}h1 .l1{font-size:36px}h1 .l2{font-size:70px}
+ .panel{position:relative;width:auto;padding:4px 22px 24px;margin-inline:-6px;background:rgba(11,16,40,.94);backdrop-filter:none}
+ .note2{display:block!important}.more .wrap{grid-template-columns:minmax(0,1fr)}
+}
+.note2{display:none;margin-top:22px;font-size:15px;line-height:1.65;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
+.lk{color:var(--hi)!important;font-weight:600!important;text-decoration:underline;text-underline-offset:4px}
+.foot .lk{font-size:14.5px}.pg{display:flex;justify-content:space-between;margin:-10px 4px 14px}.pg .lk{font-size:14px;min-height:36px}.pg .lk:disabled{opacity:.32;cursor:default}
+.none{font-size:15px;color:var(--soft);padding:26px 0}.none.err{color:#FFB0A3;padding:0 0 14px}.st{font-size:14px;line-height:1.5;color:#FFB0A3}.st:not(:empty){margin-bottom:12px}
+.go:disabled{opacity:.65;cursor:wait}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+main .pk:focus-visible{border-radius:18px}#faq{scroll-margin-top:4rem}
+@media(max-width:1180px) and (min-width:961px){.site-nav{gap:1rem}.site-nav a{font-size:.75rem;letter-spacing:.07em;white-space:nowrap}}
+@media(min-width:1241px){.hi{width:296px}.pk{padding-right:12px;gap:13px}.me{left:47%}.panel{width:420px;padding-inline:26px}}
 </style>
-<script src="/assets/img.js"></script>
 </head>
 <body>
 
@@ -431,130 +324,27 @@
   </div>
 </header>
 
-<main class="container">
-  <div class="contact-head">
-    <p class="kicker">Get in touch</p>
-    <h1>Let's create something worth talking about</h1>
-    <p class="sub">Book a quick call, or send a message about speaking, coming on the show or partnering.</p>
+<main id="top">
+<section class="scene"><canvas id="wv" aria-hidden="true"></canvas><img class="me" fetchpriority="high" src="/assets/host/cut.webp" alt="Dr Eslam Afifi" width="1000" height="1000">
+ <div class="wrap">
+  <div class="hi"><h1><span class="l1">Let's</span><span class="l2">talk.</span></h1>
+   <p>About a talk, the show, or an idea we could work on together. I read every message myself and reply within 2 business days.</p>
+   <ul><li><span id="mail" class="mail">hello@thecxalgorithm.com</span> <button id="cp" type="button">Copy</button></li></ul><a class="pk" href="/press-kit" target="_blank" rel="noopener"><img src="/assets/press-kit-cover.jpg" alt="" width="560" height="793"><span><b>Open the press kit</b>My bio, talk topics and guests</span></a></div>
+  <div class="panel" id="talk">
+   <div class="tabs" role="tablist"><button role="tab" id="t1" aria-controls="v">Write to me</button><button role="tab" id="t0" aria-controls="v">Book some time to talk</button></div>
+   <div id="v" role="tabpanel"></div>
   </div>
-
-  <div class="ways">
-    <a class="way way-book" href="/book">
-      <span class="way-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 9h16M8 3v4M16 3v4"/></svg></span>
-      <span class="way-title">Book a 30-minute call</span>
-      <span class="way-desc">Pick a time that suits you, shown in your own time zone.</span>
-      <span class="btn btn-gold way-btn">See open times <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
-    </a>
-    <a class="way" href="#message">
-      <span class="way-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></span>
-      <span class="way-title">Send a message</span>
-      <span class="way-desc">Speaking, guesting or a partnership. I reply within 2 business days.</span>
-      <span class="btn way-btn way-outline">Write a message <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></span>
-    </a>
-  </div>
-
-  <h2 class="msg-head" id="message">Send a message</h2>
-
-  <div class="contact-grid">
-    <div class="form-card" id="formCard"></div>
-
-    <aside class="sidebar">
-      <div class="expect-card">
-        <h2>What to expect</h2>
-        <div class="expect-row">
-          <span class="tile"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <div><div class="t">A real reply</div><div class="d">Every message is read by me, not a bot or an agency.</div></div>
-        </div>
-        <div class="expect-row">
-          <span class="tile"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 9h16M8 3v4M16 3v4"/></svg></span>
-          <div><div class="t">Clear next steps</div><div class="d">If it's a fit, you'll get availability and practical details fast.</div></div>
-        </div>
-        <div class="expect-row">
-          <span class="tile"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg></span>
-          <div><div class="t">The right fit</div><div class="d">If I'm not the right person, I'll say so and point you to someone better.</div></div>
-        </div>
-      </div>
-
-      <div class="host-card">
-        <div class="host-id">
-          <img id="hostPhoto" src="/_vercel/image?url=%2Fassets%2Fdr-eslam-afifi.png&amp;w=128&amp;q=75" data-src="/assets/dr-eslam-afifi.png" alt="Dr Eslam Afifi" />
-          <div>
-            <div class="n" id="hostName">Dr Eslam Afifi</div>
-            <div class="r">Host · Speaker · CX &amp; AI</div>
-          </div>
-        </div>
-        <div class="host-fact">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6FA8DC" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <span>Typical reply within <strong>2 business days</strong></span>
-        </div>
-        <div class="host-fact">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6FA8DC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          <span>Available worldwide · in-person &amp; virtual</span>
-        </div>
-        <a class="pk-mini" href="/book">
-          <span class="tile" style="width:44px;height:44px;border-radius:10px;background:rgba(233,163,61,0.14);display:grid;place-items:center;flex:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9A33D" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 9h16M8 3v4M16 3v4"/></svg></span>
-          <span><strong>Book a 30-minute call</strong><small>Pick a time in your own time zone</small></span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="pk-mini" href="/press-kit" target="_blank" rel="noopener">
-          <img src="/assets/press-kit-cover.jpg" alt="" width="56" height="79" loading="lazy" />
-          <span><strong>Press kit</strong><small>Host bio, show facts, guests &amp; logos · PDF</small></span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 20h14"/></svg>
-        </a>
-        <div class="host-socials">
-          <a href="#" id="soLinkedin" hidden aria-label="LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path d="M4.98 3.5 C4.98 4.6 4.1 5.5 3 5.5 C1.9 5.5 1 4.6 1 3.5 C1 2.4 1.9 1.5 3 1.5 C4.1 1.5 4.98 2.4 4.98 3.5 Z M1.2 7.2 H4.8 V19 H1.2 Z M7.4 7.2 H10.8 V8.8 C11.3 7.9 12.6 6.9 14.5 6.9 C18 6.9 19 9.1 19 12.3 V19 H15.4 V13 C15.4 11.4 15 10.2 13.5 10.2 C12 10.2 11.2 11.3 11.2 13 V19 H7.4 Z"/></svg>
-          </a>
-          <a href="#" id="soX" hidden aria-label="X (Twitter)">
-            <svg width="16" height="16" viewBox="0 0 18 18" fill="currentColor"><path d="M10.7 7.6 L17.3 0 H15.7 L10 6.6 L5.4 0 H0.1 L7 10 L0.1 18 H1.7 L7.7 11 L12.5 18 H17.8 L10.7 7.6 Z"/></svg>
-          </a>
-          <a href="#" id="soInstagram" hidden aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="1.5" y="1.5" width="17" height="17" rx="5"/><circle cx="10" cy="10" r="4"/><circle cx="15.2" cy="4.8" r="1" fill="currentColor" stroke="none"/></svg>
-          </a>
-          <a href="mailto:hello@thecxalgorithm.com" id="soMail" aria-label="Email">
-            <svg width="18" height="18" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="1" y="1" width="18" height="14" rx="3"/><path d="M2 3 L10 9.5 L18 3"/></svg>
-          </a>
-        </div>
-      </div>
-    </aside>
-  </div>
-
-  <section class="faq" id="faq" aria-labelledby="faq-title">
-    <header>
-      <p class="kicker">Questions</p>
-      <h2 class="sec-title" id="faq-title">Frequently asked questions</h2>
-    </header>
-    <div class="faq-list">
-      <div class="qa">
-        <h3>What is The CX Algorithm?</h3>
-        <p class="note">A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 35 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript.</p>
-      </div>
-      <div class="qa">
-        <h3>Who hosts The CX Algorithm?</h3>
-        <p class="note">Dr Eslam Afifi: a customer experience, Voice of Customer and AI leader with over 15 years of experience across Australia, Europe and the GCC. He holds a PhD from Monash University on developing customer experience and marketing strategies using AI and machine learning, and an Executive MBA from IE Business School, and has won three Australian CX Awards: Best Use of Customer Data &amp; Insights 2022; Best CX Transformation 2022 and 2023.</p>
-      </div>
-      <div class="qa">
-        <h3>Where can I listen?</h3>
-        <p class="note">Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn, Castbox, and any podcast app through the RSS feed. Video episodes are on Spotify and YouTube.</p>
-      </div>
-      <div class="qa">
-        <h3>How can I be a guest on the show?</h3>
-        <p class="note">Send a pitch through <a href="/contact#guest">the contact page</a> or email <a href="mailto:hello@thecxalgorithm.com">hello@thecxalgorithm.com</a>. The show looks for leaders with a real story about customer experience, data or AI: the decisions made, the lessons learned and the results.</p>
-      </div>
-      <div class="qa">
-        <h3>Does Dr Eslam Afifi speak at events?</h3>
-        <p class="note">Yes: keynotes, panels, fireside chats and workshops for CX and insights leaders, in person or live on screen. <a href="/contact#speak">Book a talk</a>.</p>
-      </div>
-      <div class="qa">
-        <h3>Is there a press kit?</h3>
-        <p class="note">Yes, a 4-page PDF about the podcast, its guests and the host: <a href="/press-kit" target="_blank" rel="noopener">download the press kit</a>.</p>
-      </div>
-      <div class="qa">
-        <h3>How do I get in touch?</h3>
-        <p class="note">Email <a href="mailto:hello@thecxalgorithm.com">hello@thecxalgorithm.com</a> or use the form on <a href="/contact">the contact page</a> for speaking, guest pitches, partnerships and press.</p>
-      </div>
-    </div>
-  </section>
+  <p class="note2">I read every message myself and reply within 2 business days. You can also email <span class="mail">hello@thecxalgorithm.com</span>.</p>
+  <div class="pk2"><a class="pk" href="/press-kit" target="_blank" rel="noopener"><img src="/assets/press-kit-cover.jpg" alt="" width="560" height="793"><span><b>Open the press kit</b>My bio, talk topics and guests</span></a></div>
+ </div></section>
+<section class="more" id="faq"><div class="wrap"><h2><span class="l1">Quick</span><span class="l2">answers.</span></h2><div>
+  <details><summary>What is The CX Algorithm?</summary><p>A video and audio podcast about customer experience, data and AI, hosted by Dr Eslam Afifi. Each episode is a long-form conversation (about 20 to 45 minutes) with a leader who has made real decisions in CX, data or AI. Every episode has its own page on this site with notes, chapters and key takeaways, and most episodes have a full transcript.</p></details>
+  <details><summary>Who hosts The CX Algorithm?</summary><p>Dr Eslam Afifi: a customer experience, Voice of Customer and AI leader with over 15 years of experience across Australia, Europe and the GCC. He holds a PhD from Monash University on developing customer experience and marketing strategies using AI and machine learning, and an Executive MBA from IE Business School, and has won three Australian CX Awards: Best Use of Customer Data &amp; Insights 2022; Best CX Transformation 2022 and 2023.</p></details>
+  <details><summary>Where can I listen?</summary><p>Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn, Castbox, and any podcast app through the RSS feed. Video episodes are on Spotify and YouTube.</p></details>
+  <details><summary>How can I be a guest on the show?</summary><p>Send a pitch through <a href="/contact#guest">the contact page</a> or email <a href="mailto:hello@thecxalgorithm.com">hello@thecxalgorithm.com</a>. The show looks for leaders with a real story about customer experience, data or AI: the decisions made, the lessons learned and the results.</p></details>
+  <details><summary>Does Dr Eslam Afifi speak at events?</summary><p>Yes: keynotes, panels, fireside chats and workshops for CX and insights leaders, in person or live on screen. <a href="/contact#speak">Book a talk</a>.</p></details>
+  <details><summary>Is there a press kit?</summary><p>Yes, a 4-page PDF about the podcast, its guests and the host: <a href="/press-kit" target="_blank" rel="noopener">download the press kit</a>.</p></details>
+ </div></div></section>
 </main>
 
 <footer class="footer">
@@ -565,255 +355,92 @@
 </footer>
 
 <script>
-  const esc = s => { const d = document.createElement('div'); d.textContent = String(s ?? ''); return d.innerHTML; };
-  const escAttr = s => esc(s).replace(/"/g, '&quot;');
+(function(){
+var $=function(i){return document.getElementById(i)},v=$('v'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,val={},topic='speak',tab=1,busy=false,formKey='',mail='hello@thecxalgorithm.com';
+var esc=function(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+// topic: [label, extra line, its key, the intent saved in admin → Messages, the email subject]
+var T={speak:['Speaking','Event, date and city','event','speak','Speaking enquiry'],guest:['Be a guest','LinkedIn or website','link','guest','Guest pitch'],partner:['Partner','Company','company','other','Partnership enquiry'],ask:['Other','','','general','Message']};
+var MEL='Australia/Melbourne',zone='UTC';try{zone=Intl.DateTimeFormat().resolvedOptions().timeZone||zone}catch(e){}
+var city=zone.indexOf('/')>0?', '+zone.split('/').pop().replace(/_/g,' '):'';
+var F=function(ms,o,z){o.timeZone=z||zone;return new Intl.DateTimeFormat('en-AU',o).format(new Date(ms)).replace(/\s/g,' ')};
+var tm=function(ms,z){return F(ms,{hour:'numeric',minute:'2-digit',hour12:true},z).toLowerCase()},full=function(ms,z){return F(ms,{weekday:'long',day:'numeric',month:'long'},z).replace(',','')};
 
-  // Optional topic pills; with none picked the message goes in as a general enquiry
-  const TOPICS = [
-    { key: 'speak', label: 'Speaking' },
-    { key: 'guest', label: 'The show' },
-    { key: 'other', label: 'Partnership' }
-  ];
+/* ---- the panel ---- */
+function ln(k,l,o){o=o||{};return '<label class="ln" data-k="'+k+'"><span>'+l+'</span>'+(o.area?'<textarea rows="3" maxlength="3000">'+esc(val[k])+'</textarea>':'<input type="'+(o.type||'text')+'" autocomplete="'+(o.ac||'off')+'" maxlength="'+(o.max||200)+'" value="'+esc(val[k])+'">')+'<em></em></label>'}
+var who=function(){return '<div class="two">'+ln('name','Your name',{ac:'name',max:120})+ln('email','Your email',{type:'email',ac:'email'})+'</div>'};
+var extra=function(){var t=T[topic];return t[1]?ln(t[2],t[1]+' (optional)'):''};
+var st='<p class="st" id="st" role="alert"></p>';
+var slot=null,asking=false,days=null,day=0,from=0,paused=false,failed=false;
+function draw(foc){[0,1].forEach(function(i){$('t'+i).setAttribute('aria-selected',i===tab);$('t'+i).tabIndex=i===tab?0:-1});v.setAttribute('aria-labelledby','t'+tab);
+ if(tab===0&&!slot&&!asking){v.innerHTML='<div class="view"><p>A 30-minute call on Google Meet, in your time'+esc(city)+'.</p><div id="cal"></div><p class="foot">None of these work? <button type="button" class="lk" id="ask">Ask for another time</button></p></div>';cal();
+  $('ask').onclick=function(){asking=true;draw(true)};return}
+ var h;
+ if(tab===0)h='<div class="slot"><span>'+(slot?full(slot)+'<br>'+tm(slot):'Ask for another time')+'</span><button type="button" class="lk" id="ch">'+(slot?'Change time':'Back to the times')+'</button></div>'+who()+(slot?'':ln('when','When suits you? (your time)',{max:300}))+ln('msg','What would you like to talk about?',{area:1})+st+'<button class="go">'+(slot?'Book this call':'Send request')+'</button>';
+ else h='<fieldset class="topics"><legend class="sr">What is it about?</legend>'+Object.keys(T).map(function(k){return '<label><input type="radio" name="t" value="'+k+'"'+(k===topic?' checked':'')+'>'+T[k][0]+'</label>'}).join('')+'</fieldset>'+who()+'<div id="x">'+extra()+'</div>'+ln('msg','Your message',{area:1})+st+'<button class="go">Send message</button>';
+ v.innerHTML='<form class="view" novalidate>'+h+'</form>';var f=v.firstChild;
+ f.oninput=function(e){var l=e.target.closest('.ln');if(!l)return;val[l.dataset.k]=e.target.value;l.classList.remove('bad');e.target.removeAttribute('aria-invalid');kick()};
+ f.onchange=function(e){if(e.target.name==='t'){topic=e.target.value;$('x').innerHTML=extra()}};f.onsubmit=submit;
+ if($('ch'))$('ch').onclick=function(){slot=null;asking=false;draw()};if(foc)f.querySelector('.ln input').focus({preventScroll:true})}
 
-  const CONFIG = {
-    general: {
-      formTitle: 'Message',
-      formBlurb: "Pick a topic if one fits, or just write. I read every message myself.",
-      submitLabel: 'Send message',
-      messageLabel: 'Your message',
-      messagePh: 'What you have in mind…',
-      fields: [
-        { label: 'Your name', ph: 'Your full name', col: '1 / 2', required: true },
-        { label: 'Email', ph: 'you@company.com', col: '2 / 3', required: true, email: true }
-      ]
-    },
-    speak: {
-      formTitle: 'Speaking enquiry',
-      formBlurb: 'A few lines is plenty. We can cover the details on a call.',
-      submitLabel: 'Send enquiry',
-      messageLabel: 'What would you like me to speak about?',
-      messagePh: 'The topic, the format (keynote, panel, workshop) and roughly how many people.',
-      fields: [
-        { label: 'Your name', ph: 'Your full name', col: '1 / 2', required: true },
-        { label: 'Email', ph: 'you@company.com', col: '2 / 3', required: true, email: true },
-        { label: 'Event, date and city', ph: 'e.g. CX Summit, 14 May 2027, Sydney (or virtual)', col: '1 / -1' }
-      ]
-    },
-    guest: {
-      formTitle: 'Guest pitch',
-      formBlurb: 'Tell me who you are and the conversation we could have. Your LinkedIn covers the rest.',
-      submitLabel: 'Send pitch',
-      messageLabel: 'What would you like to talk about on the show?',
-      messagePh: "The story, idea or strong view you'd bring, and why it matters to CX leaders now.",
-      fields: [
-        { label: 'Your name', ph: 'Your full name', col: '1 / 2', required: true },
-        { label: 'Email', ph: 'you@company.com', col: '2 / 3', required: true, email: true },
-        { label: 'LinkedIn or website', ph: 'linkedin.com/in/…', col: '1 / -1' }
-      ]
-    },
-    other: {
-      formTitle: 'Partnership enquiry',
-      formBlurb: 'Sponsorship, media or anything else. Tell me what you have in mind.',
-      submitLabel: 'Send message',
-      messageLabel: 'Your message',
-      messagePh: 'What you have in mind, and what a good result looks like for you.',
-      fields: [
-        { label: 'Your name', ph: 'Your full name', col: '1 / 2', required: true },
-        { label: 'Email', ph: 'you@company.com', col: '2 / 3', required: true, email: true },
-        { label: 'Company', ph: 'Company or outlet', col: '1 / -1' }
-      ]
-    }
-  };
+/* ---- open times, from the real calendar ---- */
+function cal(note){var c=$('cal');if(!c)return;
+ if(!days){c.innerHTML='<p class="none">'+(failed?'The times could not load. Please ask for another time below.':'Loading open times…')+'</p>';return}
+ if(!days.length){c.innerHTML='<p class="none">'+(paused?'Bookings are paused at the moment. ':'No open times right now. ')+'Please ask for another time below.</p>';return}
+ day=Math.min(day,days.length-1);from=Math.floor(day/5)*5;
+ c.innerHTML=(note?'<p class="none err" role="alert">'+esc(note)+'</p>':'')+'<div class="days" role="group" aria-label="Day">'+days.slice(from,from+5).map(function(a,i){var d=a[0];return '<button type="button" data-i="'+(from+i)+'" aria-pressed="'+(from+i===day)+'">'+F(d,{weekday:'short'})+'<b>'+F(d,{day:'numeric'})+'</b>'+F(d,{month:'short'})+'</button>'}).join('')+'</div>'+
+ (days.length>5?'<div class="pg"><button type="button" class="lk" data-p="-5"'+(from?'':' disabled')+'>Earlier days</button><button type="button" class="lk" data-p="5"'+(from+5<days.length?'':' disabled')+'>Later days</button></div>':'')+
+ '<div class="times" role="group" aria-label="Time">'+days[day].map(function(d){return '<button type="button" data-ms="'+d+'">'+tm(d)+'</button>'}).join('')+'</div>';
+ c.querySelector('.days').onclick=function(e){var b=e.target.closest('button');if(b){day=+b.dataset.i;cal();c.querySelector('[data-i="'+day+'"]').focus({preventScroll:true})}};
+ if(c.querySelector('.pg'))c.querySelector('.pg').onclick=function(e){var b=e.target.closest('button');if(!b||b.disabled)return;day=from+ +b.dataset.p;cal();c.querySelector('[data-i="'+day+'"]').focus({preventScroll:true})};
+ c.querySelector('.times').onclick=function(e){var b=e.target.closest('button');if(b){slot=+b.dataset.ms;kick();draw(true)}}}
+function load(note){return fetch('/api/booking',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(o){var g={},k=[];paused=!!o.paused;(o.slots||[]).slice().sort(function(a,b){return a-b}).forEach(function(ms){var d=F(ms,{year:'numeric',month:'2-digit',day:'2-digit'});if(!g[d]){g[d]=[];k.push(d)}g[d].push(ms)});days=k.map(function(d){return g[d]});failed=false}).catch(function(){failed=true;days=null}).then(function(){cal(note)})}
 
-  // Deep links: #speak (Book me to speak), #guest (Pitch yourself), #other / #partner,
-  // and #press (the Host page's "Request press kit"), which opens the general form pre-filled
-  const deepLink = (location.hash || '').replace('#', '');
-  let selected = ['speak', 'guest', 'other'].includes(deepLink) ? deepLink : deepLink === 'partner' ? 'other' : 'general';
-  let contactEmail = 'hello@thecxalgorithm.com';
-  let values = {}; // typed values, kept when the topic changes
-  if (deepLink && deepLink !== 'message') requestAnimationFrame(() => document.getElementById('message').scrollIntoView());
-  if (deepLink === 'press') {
-    values.__message = "Hi Eslam, could you send me your press kit? It's for: ";
-  }
+/* ---- sending ---- */
+function post(url,body){return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().catch(function(){return {}}).then(function(o){if(!r.ok||!o.ok){var e=new Error(o.error||'Something went wrong');e.status=r.status;throw e}return o})})}
+// An email copy to hello@ (Web3Forms key from admin → Links); the visitor becomes the reply-to
+function copy(subject,lines){if(!formKey)return Promise.reject(new Error('no key'));return fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:formKey,subject:subject,from_name:'The CX Algorithm website',name:val.name.trim(),email:val.email.trim(),message:lines.join('\n')+'\n\n'+val.msg.trim()})}).then(function(r){return r.json()}).then(function(o){if(!o.success)throw new Error(o.message||'Email copy failed')})}
+function submit(e){e.preventDefault();if(busy)return;var bad=null;
+ [['name','Please add your name'],['email','Please add a valid email'],['when','Please say when suits you'],['msg','Please add a few words']].forEach(function(r){var l=v.querySelector('[data-k='+r[0]+']');if(!l)return;var i=l.querySelector('input,textarea'),x=i.value.trim();val[r[0]]=i.value;var ok=r[0]==='email'?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x):x;l.classList.toggle('bad',!ok);l.querySelector('em').textContent=ok?'':r[1];if(!ok){i.setAttribute('aria-invalid','true');bad=bad||i}});
+ if(bad){bad.focus();return}
+ busy=true;var b=v.querySelector('.go'),was=b.textContent;b.disabled=true;b.textContent=slot&&!tab?'Booking…':'Sending…';$('st').textContent='';
+ var n=val.name.trim(),em=val.email.trim(),m=val.msg.trim(),who=['Name: '+n,'Email: '+em],job;
+ if(tab===1){var t=T[topic],fields={'Your name':n,Email:em};if(t[1])fields[t[1]]=(val[t[2]]||'').trim();
+  // the visitor sees "sent" if either the saved message or the email copy gets through
+  var saved=post('/api/contact',{intent:t[3],fields:fields,message:m});
+  var mailed=copy(t[4]+' from '+n,who.concat(t[1]&&fields[t[1]]?[t[1]+': '+fields[t[1]]]:[]));
+  job=Promise.all([saved.then(function(){return null},function(x){return x}),mailed.then(function(){return null},function(x){return x})]).then(function(r){if(r[0]&&r[1])throw r[0];return {t:'Thank you',p:'I read every message myself and will reply within 2 business days, to '}});
+ }else if(!slot){job=post('/api/booking',{ask:true,when:val.when.trim(),name:n,email:em,message:m,tz:zone}).then(function(){copy('Time request from '+n,['When suits them: '+val.when.trim()+' ('+zone+')'].concat(who)).catch(function(){});return {t:'Thank you',p:'I will reply with a time that works for both of us, to '}});
+ }else{var s=slot;job=post('/api/booking',{start:s,name:n,email:em,message:m,tz:zone}).then(function(o){var iso=function(ms){return new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g,'')};
+  copy('New booking: '+n+', '+full(s,MEL)+' '+tm(s,MEL),['When (Melbourne): '+full(s,MEL)+', '+tm(s,MEL),'When (their time): '+full(s)+', '+tm(s)+' ('+zone+')',o.invite?'Calendar invite: sent automatically by Google Calendar'+(o.meet?' ('+o.meet+')':''):'Add it to your calendar and invite them: https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('The CX Algorithm · call with '+n)+'&dates='+iso(s)+'/'+iso(s+18e5)+'&add='+encodeURIComponent(em)+'&details='+encodeURIComponent(m)].concat(who)).catch(function(){});
+  return {t:'See you then',p:full(s)+' at '+tm(s)+'. '+(o.invite?'Your invite with the Google Meet link is on its way to ':'I will send your invite with the meeting link to ')}})}
+ job.then(function(r){busy=false;done(r,n,em)},function(x){busy=false;
+  if(x.status===409&&slot){slot=null;days=null;draw();load('Sorry, that time was just taken. Please pick another.');return}
+  b.disabled=false;b.textContent=was;$('st').textContent=(x.status?x.message.replace(/\.?$/,'. '):'Could not send. ')+'You can also email '+mail+'.'})}
+function done(r,n,em){kick(2600);v.innerHTML='<div class="view done"><h2 tabindex="-1">'+r.t+', '+esc(n.split(/\s+/)[0])+'.</h2><p>'+esc(r.p)+esc(em)+'.</p><img src="/assets/host/signature-gold.svg" alt="Dr Eslam Afifi"><button type="button" class="lk">'+(tab?'Write another message':'Book another time')+'</button></div>';
+ v.querySelector('h2').focus({preventScroll:true});v.querySelector('button').onclick=fresh;if(!tab)load()}
+function fresh(){val={};slot=null;asking=false;draw()}
+function show(i){if(busy)return;if(v.querySelector('.done')){val={};slot=null;asking=false}else if(tab===i)return;tab=i;draw()}
+[0,1].forEach(function(i){$('t'+i).onclick=function(){show(i)};$('t'+i).onkeydown=function(e){if(/Arrow(Left|Right)/.test(e.key)){show(1-tab);$('t'+tab).focus()}}});
+// "Book a call" and "Contact us" in the header open the matching side of the panel
+document.querySelector('.site-header').addEventListener('click',function(e){var a=e.target.closest('.btn,.header-book');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();show(/book/.test(a.getAttribute('href'))?0:1);scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+// links from other pages: #speak #guest #partner #other #press #book
+function hash(){var h=location.hash.slice(1);if(h==='other')h='partner';if(h==='press'){topic='ask';tab=1;val.msg=val.msg||"Hi Dr Eslam, could you send me your press kit? It's for: "}else if(T[h]){topic=h;tab=1}else if(h==='book')tab=0;else return false;return true}
+hash();addEventListener('hashchange',function(){if(!busy&&hash()){slot=null;asking=false;draw();scrollTo(0,0)}});
 
-  function saveValues() {
-    document.querySelectorAll('#formCard [data-field]').forEach(el => { values[el.dataset.field] = el.value; });
-    const msg = document.getElementById('msgField');
-    if (msg) values.__message = msg.value;
-  }
+/* the soundwave behind the portrait: calm by default, livelier while someone types or books */
+var c=$('wv'),x=c.getContext('2d'),amp=0,until=0;function kick(ms){until=performance.now()+(ms||700)}
+function wave(t){var w=c.clientWidth,H=c.clientHeight,d=Math.min(2,devicePixelRatio||1);if(c.width!==Math.round(w*d)||c.height!==Math.round(H*d)){c.width=Math.round(w*d);c.height=Math.round(H*d)}
+ x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,H);amp+=((t<until?1:0)-amp)*.06;var g=x.createLinearGradient(0,0,w,0);[[0,'111,178,255,.1'],[.24,'111,178,255,.16'],[.36,'150,196,255,.5'],[.5,'230,236,255,.38'],[1,'245,194,107,.55']].forEach(function(s){g.addColorStop(s[0],'rgba('+s[1]+')')});x.fillStyle=g;
+ var step=w<700?11:17,bw=w<700?4:6,y=H*(w<700?.52:.47);for(var i=0;i*step<w;i++){var p=i*step/w,e=.25+.75*Math.pow(Math.sin(Math.PI*p),1.2),r=.5+.28*Math.sin(i*.83+t/1500)+.22*Math.sin(i*.31-t/1100),q=Math.max(6,H*(.26+.2*amp)*e*r);x.beginPath();x.roundRect?x.roundRect(i*step,y-q/2,bw,q,bw/2):x.rect(i*step,y-q/2,bw,q);x.fill()}}
+var seen=true,raf=0;function run(t){raf=0;if(!seen||document.hidden)return;wave(t);raf=requestAnimationFrame(run)}function wake(){if(!raf&&!reduce)raf=requestAnimationFrame(run)}
+if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;wake()}).observe(c);
+document.addEventListener('visibilitychange',wake);if(reduce){wave(0);addEventListener('resize',function(){wave(0)})}else wake();
 
-  function renderForm() {
-    const c = CONFIG[selected];
-    const v = values;
-    document.getElementById('formCard').innerHTML = `
-      <div class="about-row">
-        <span class="about-label" id="aboutLabel">About</span>
-        <div class="pills" role="radiogroup" aria-labelledby="aboutLabel">
-          ${TOPICS.map(t => `<button type="button" class="pill" role="radio" aria-checked="${t.key === selected}" data-key="${t.key}">${t.label}</button>`).join('')}
-        </div>
-      </div>
-      <p class="form-blurb">${c.formBlurb}</p>
-      <form id="contactForm" novalidate>
-        <div class="fields">
-          ${c.fields.map(f => `
-            <div class="field" style="grid-column:${f.col}">
-              <label>${f.label}${f.required ? ' *' : ''}</label>
-              <input class="cx-in" type="${f.email ? 'email' : 'text'}" data-field="${escAttr(f.label)}" ${f.required ? 'data-required' : ''} ${f.email ? 'data-email' : ''} placeholder="${escAttr(f.ph)}" value="${escAttr(v[f.label] || '')}" />
-            </div>`).join('')}
-          <div class="field" style="grid-column:1/-1">
-            <label>${c.messageLabel} *</label>
-            <textarea class="cx-in" id="msgField" rows="4" placeholder="${escAttr(c.messagePh)}">${esc(v.__message || '')}</textarea>
-          </div>
-        </div>
-        <div class="form-foot">
-          <div class="prefer">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6FA8DC" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>
-            <span>Prefer email?&nbsp;<strong id="preferEmail">${esc(contactEmail)}</strong></span>
-          </div>
-          <button class="btn btn-gold" type="submit" id="submitBtn">
-            ${c.submitLabel}
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-          </button>
-        </div>
-        <p class="form-status" id="formStatus" role="status"></p>
-      </form>`;
-    document.getElementById('contactForm').addEventListener('submit', onSubmit);
-    // Tap a topic to pick it; tap it again to go back to a general message
-    document.querySelectorAll('#formCard .pill').forEach(b => b.addEventListener('click', () => {
-      saveValues();
-      selected = b.dataset.key === selected ? 'general' : b.dataset.key;
-      renderForm();
-      const p = document.querySelector('#formCard .pill[data-key="' + b.dataset.key + '"]');
-      if (p) p.focus();
-    }));
-  }
-
-  async function onSubmit(e) {
-    e.preventDefault();
-    const c = CONFIG[selected];
-    const statusEl = document.getElementById('formStatus');
-    statusEl.className = 'form-status';
-    statusEl.textContent = '';
-
-    const fields = {};
-    let firstBad = null;
-    document.querySelectorAll('#formCard [data-field]').forEach(el => {
-      el.classList.remove('invalid');
-      const val = el.value.trim();
-      fields[el.dataset.field] = val;
-      const needsValue = el.hasAttribute('data-required') && !val;
-      const badEmail = el.hasAttribute('data-email') && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
-      if (needsValue || badEmail) {
-        el.classList.add('invalid');
-        if (!firstBad) firstBad = { el, msg: needsValue ? 'Please fill in the required fields.' : 'That email address doesn\'t look right.' };
-      }
-    });
-    const msgEl = document.getElementById('msgField');
-    msgEl.classList.remove('invalid');
-    if (!firstBad && !msgEl.value.trim()) { msgEl.classList.add('invalid'); firstBad = { el: msgEl, msg: 'Please add a short message.' }; }
-    if (firstBad) {
-      statusEl.className = 'form-status err';
-      statusEl.textContent = firstBad.msg;
-      firstBad.el.focus();
-      return;
-    }
-
-    const btn = document.getElementById('submitBtn');
-    btn.disabled = true;
-    btn.firstChild.textContent = 'Sending… ';
-    try {
-      const message = document.getElementById('msgField').value.trim();
-      const res = fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ intent: selected, fields, message })
-      }).then(async r => {
-        const out = await r.json().catch(() => ({}));
-        if (!r.ok || !out.ok) throw new Error(out.error || 'Something went wrong');
-      });
-      // Saved for the admin Messages tab, and (with a key set) emailed to hello@ as well;
-      // the visitor sees success if either one gets through
-      const results = await Promise.allSettled(formKey ? [res, emailCopy(fields, message)] : [res]);
-      if (!results.some(r => r.status === 'fulfilled')) throw results[0].reason;
-      values = {};
-      document.getElementById('formCard').innerHTML = `
-        <div class="success-card">
-          <div class="big-tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#12203C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg></div>
-          <h2>Message sent</h2>
-          <p>Thanks for reaching out. I read every message myself and typically reply within 2 business days.</p>
-          <button class="btn btn-gold" type="button" onclick="renderForm()">Send another message</button>
-        </div>`;
-    } catch (err) {
-      btn.disabled = false;
-      btn.firstChild.textContent = c.submitLabel + ' ';
-      statusEl.className = 'form-status err';
-      statusEl.textContent = 'Could not send: ' + err.message + '. You can also email ' + contactEmail + '.';
-    }
-  }
-
-  // Email copy of a message via Web3Forms (key set in admin → Links). The visitor's email
-  // becomes the reply-to, so replying from the hello@ inbox answers them directly.
-  let formKey = '';
-  function emailCopy(fields, message) {
-    const c = CONFIG[selected];
-    const pick = re => (Object.entries(fields).find(([k]) => re.test(k)) || [])[1] || '';
-    const name = pick(/^(your |full )?name$/i);
-    const email = pick(/email/i);
-    const details = Object.entries(fields).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
-    return fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        access_key: formKey,
-        subject: `${c.formTitle} from ${name || 'the website'}`,
-        from_name: 'The CX Algorithm website',
-        name, email,
-        message: `${details}\n\n${message || '(no message)'}`
-      })
-    }).then(async r => {
-      const out = await r.json().catch(() => ({}));
-      if (!out.success) throw new Error(out.message || 'Email copy failed');
-    });
-  }
-
-  renderForm();
-
-  (async function hydrate() {
-    try {
-      const res = await fetch('/api/content', { cache: 'no-store' });
-      const c = await res.json();
-      if (c.host) {
-        if (c.host.photo) CXImg.set(document.getElementById('hostPhoto'), c.host.photo, 64);
-        if (c.host.name) document.getElementById('hostName').textContent = c.host.name;
-      }
-      if (c.links) {
-        formKey = String(c.links.formKey || '').trim();
-        if (c.links.email) {
-          contactEmail = c.links.email;
-          const pe = document.getElementById('preferEmail');
-          if (pe) pe.textContent = c.links.email;
-          document.getElementById('soMail').href = 'mailto:' + c.links.email;
-        }
-        const map = { soLinkedin: c.links.linkedin, soX: c.links.x, soInstagram: c.links.instagram };
-        Object.entries(map).forEach(([id, url]) => {
-          if (url) { const el = document.getElementById(id); el.href = url; el.hidden = false; }
-        });
-      }
-    } catch (e) { /* defaults stay */ }
-  })();
-
-  const navToggle = document.getElementById('navToggle');
-  if (navToggle) {
-    const siteNav = document.getElementById('siteNav');
-    navToggle.addEventListener('click', () => {
-      const open = siteNav.classList.toggle('open');
-      navToggle.setAttribute('aria-expanded', String(open));
-    });
-    siteNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      siteNav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    }));
-  }
+$('cp').onclick=function(){var b=this,sel=function(){getSelection().selectAllChildren($('mail'))};try{navigator.clipboard.writeText(mail).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)},sel)}catch(e){sel()}};
+draw();load();
+fetch('/api/content',{cache:'no-store'}).then(function(r){return r.json()}).then(function(o){var l=o.links||{};formKey=String(l.formKey||'').trim();if(l.email){mail=l.email;[].forEach.call(document.querySelectorAll('.mail'),function(e){e.textContent=mail})}}).catch(function(){});
+var t=$('navToggle');if(t)t.addEventListener('click',function(){t.setAttribute('aria-expanded',String($('siteNav').classList.toggle('open')))});
+})();
 </script>
 
 <script src="/assets/nav.js"></script>

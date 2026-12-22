@@ -10,7 +10,9 @@ const opt = (u, w) => 'https://www.thecxalgorithm.com/_vercel/image?url=' + enco
 
 const guests = c.guests.items;
 const g = name => guests.find(x => x.name === name) || {};
-const logoOf = ref => { const m = c.marquee.items.find(x => x.name === ref); return m ? m.logo : ''; };
+// Companies not in the admin list yet use the site's built-in full-colour logos (assets/guest-identity.js)
+const BUILTIN = { 'PASHA Bank': 'assets/companies/pasha-bank-colour.svg', 'Otin.ai': 'assets/companies/otin-logo.png' };
+const logoOf = ref => { const m = c.marquee.items.find(x => x.name === ref); return m ? m.logo : BUILTIN[ref] || ''; };
 const eps = c.episodes.map((e, i) => ({ n: String(i + 1).padStart(2, '0'), title: e.title, guest: e.guest, role: g(e.guest).role, company: g(e.guest).company, photo: g(e.guest).photo, logo: logoOf(g(e.guest).companyRef) })).reverse();
 const lenses = [
   ['Human behaviour', 'The psychology behind why customers choose, stay, or walk away.'],
@@ -23,9 +25,13 @@ const lenses = [
 const logos = c.marquee.items;
 
 const short = {
+  '12': 'Engineering Better Decisions',
+  '11': 'Beyond the Loan Application',
+  '10': 'Trust Is Not a Score',
+  '09': 'Is Your Business Growing, or Is the Market Doing the Work?',
   '08': 'Before You Think, the Room Has Already Spoken',
   '07': "You Don't Remember Your Last Payment",
-  '06': 'Channels Are Delivery Mechanisms. Journeys Are the Product.',
+  '06': 'Journeys Are the Product',
   '05': 'Everything Is an Optimisation Problem',
   '04': 'The Three Pillars of Unbeatable CX',
   '03': 'Beyond the AI Hype',
@@ -241,7 +247,7 @@ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:
 .lg img{position:absolute;max-width:none;display:block}
 
 /* v8 cover options */
-.c-stats{display:grid;grid-template-columns:repeat(4,1fr)}
+.c-stats{display:grid;grid-template-columns:repeat(3,1fr)}
 .c-stats b{display:block;font-family:Oswald;font-weight:400;font-size:24pt;line-height:1;color:var(--gold)}
 .c-stats span{font-size:8pt;color:#C9CEE3}
 .c-host b{display:block;font-size:11.5pt;font-weight:600;margin:1mm 0 1mm}
@@ -270,10 +276,16 @@ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:
 .bq figcaption i{font-style:normal;font-family:Oswald;letter-spacing:.18em;color:var(--gold);margin-left:2mm;font-size:7.5pt}
 .b-bottom{position:absolute;left:18mm;right:18mm;top:236mm;display:grid;grid-template-columns:1.6fr 1fr;gap:8mm;align-items:end;border-top:1px solid var(--rule);padding-top:6mm}
 .b-bottom .c-host{text-align:right}
+
+/* page 2 holds up to 12 guests (3 rows) */
+.p2-wrap{padding-top:12mm}.p2-wrap h2{font-size:22pt;margin:2mm 0 4.5mm}.p2-wrap h2 .serif{font-size:26pt}
+.guests{gap:4mm 5mm}.pl-img{display:block;height:5.4mm;width:auto;max-width:21mm;object-fit:contain}.pl-img[src*="otin"]{height:6.7mm}.gimg{aspect-ratio:1/.74;margin-bottom:1.8mm;background-position:center 18%}.gimg::before{background-position:center 18%}
+.gimg{overflow:visible}.gimg::before{border-radius:2mm}.plate{height:7mm;left:1.6mm;bottom:-3.6mm;padding:0 1.8mm;max-width:27mm}.lg{zoom:.86}.gep{font-size:7pt;text-align:right;height:3.9mm;line-height:3.9mm}.gcard b{font-size:8.8pt;margin:.4mm 0 .4mm}.grole{font-size:6.7pt;line-height:1.3}.gt{font-size:9.2pt;margin-top:1mm;line-height:1.15}
+.facts4{margin-top:4mm;padding-top:3.5mm}.facts4 p{font-size:7.8pt;line-height:1.45;margin-top:1.2mm}.invite{margin-top:3.5mm;padding:3.5mm 5mm}.invite p{font-size:8pt;margin-top:1mm}
 </style></head><body>
 
 <section class="page navy"${show(1)}>
-  <div class="top4"><div class="mark"><img src="${f('assets/logo.png')}" alt=""><div><b>THE CX ALGORITHM</b><small>PODCAST</small></div></div><span class="kick" style="color:#fff;opacity:.85">Press kit · 2026</span></div>
+  <div class="top4"><div class="mark"><img src="${f('assets/logo.png')}" alt=""><div><b>THE CX ALGORITHM</b><small>PODCAST</small></div></div><span class="kick" style="color:#fff;opacity:.85">Press kit</span></div>
   <div class="a-glow"></div>
   <div class="a-art"><img src="${f('assets/logo.png')}" alt=""></div>
   <div class="a-text">
@@ -283,11 +295,10 @@ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:
   </div>
   <div class="a-bottom"><div class="c-stats">
       <div><b>40K+</b><span>Listeners</span></div>
-      <div><b>${c.episodes.length}</b><span>Episodes</span></div>
-      <div><b>7</b><span>Countries</span></div>
+      <div><b>8</b><span>Countries</span></div>
       <div><b>7+</b><span>Industries</span></div>
     </div>
-    <div class="c-host"><span class="kick">Hosted by</span><b>Dr Eslam Afifi</b><span>Featuring leaders from Samsung, Mastercard, Openbank by Santander, IE University, COX Architecture and more</span></div>
+    <div class="c-host"><span class="kick">Hosted by</span><b>Dr Eslam Afifi</b><span>Featuring leaders from Samsung, Mastercard, Openbank by Santander, PASHA Bank, IE University and more</span></div>
   </div>
   <div class="folio"><span>The CX Algorithm · Press kit</span><span>01</span></div>
 </section>
@@ -298,9 +309,9 @@ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;font-family:
     <h2>Conversations with the people building <span class="serif">better experiences.</span></h2>
     <div class="guests">${eps.map(e => `<div class="gcard"><div class="gimg" style="background-image:url('${opt(e.photo, 384)}')">${plate(e.guest, e.logo)}</div><span class="gep">EP ${e.n}</span><b>${esc(e.guest)}</b><span class="grole">${esc(e.role || '')}${e.company ? ', ' + esc(e.company) : ''}</span><span class="gt serif">${esc(short[e.n] || e.title)}</span></div>`).join('')}</div>
     <div class="facts4">
-      <div><span class="kick">The format</span><p>Long-form video conversations, 20 to 35 minutes, built around one big idea and the decisions behind it.</p></div>
-      <div><span class="kick">Everywhere</span><p>Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn and Pandora.</p></div>
-      <div><span class="kick">Every episode</span><p>Its own page at thecxalgorithm.com with the full transcript, chapters, key takeaways and resources.</p></div>
+      <div><span class="kick">The format</span><p>Long-form video conversations, 20 to 45 minutes, built around one big idea and the decisions behind it.</p></div>
+      <div><span class="kick">Everywhere</span><p>Spotify, Apple Podcasts, YouTube, Amazon Music, iHeartRadio, Audible, Pocket Casts, Deezer, TuneIn and Castbox.</p></div>
+      <div><span class="kick">Every episode</span><p>Its own page at thecxalgorithm.com with notes, chapters and key takeaways, and a full transcript for most.</p></div>
     </div>
     <div class="invite">
       <div><span class="kick">Be a guest · Partner with the show</span><p>Leaders with a real story about CX, data or AI, and partners who want to reach CX, insights, digital and product leaders.</p></div>

@@ -18,8 +18,16 @@
     [/world journeys/i, '#8FBFD0'],
     [/game ?changers/i, '#7CC4E4'],
     [/master ?card|^master\b/i, '#FFA62B'],
-    [/\bcox\b/i, '#E6D3B8']
+    [/\bcox\b/i, '#E6D3B8'],
+    [/pasha/i, '#5FD3A8'],
+    [/\botin\b/i, '#FBD02D']
   ];
+  // Logos kept in the site itself, used when the company isn't in admin → Companies (or has no logo there)
+  const LOGOS = [
+    [/pasha bank/i, '/assets/companies/pasha-bank.svg'],
+    [/\botin\b/i, '/assets/companies/otin.png']
+  ];
+  const builtIn = text => { const hit = LOGOS.find(([re]) => re.test(String(text || ''))); return hit ? hit[1] : ''; };
   const PALETTE = ['#4FB3FF', '#FF8A3D', '#7CC4E4', '#FFA62B', '#B79CFF', '#5FD3A8', '#FF6F91', '#E6D3B8'];
 
   const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -76,7 +84,7 @@
     return {
       title,
       company,
-      logo: co && co.logo ? co.logo : '',
+      logo: co && co.logo ? co.logo : builtIn(company || g.companyRef),
       accent: (co && co.color) || accentFor(company || (co && co.name) || g.name)
     };
   }
